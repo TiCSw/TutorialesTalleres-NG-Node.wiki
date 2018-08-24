@@ -166,10 +166,10 @@ text-align: center
 
 ## Ejemplo 2: Tablas y Grillas:
 
-Una tabla HTML se define con la **<table>** etiqueta.
+Una tabla HTML se define con la **`<table>`** etiqueta.
 
-Cada fila de la tabla se define con la **<tr>** etiqueta. Un encabezado de la tabla se define con la **<th>** etiqueta. Por defecto, encabezados de la tabla están en negrita y centrado. 
-A los datos  de cada celda/fila de la tabla se define con la **<td>** etiqueta.
+Cada fila de la tabla se define con la **`<tr>`** etiqueta. Un encabezado de la tabla se define con la **`<th>`** etiqueta. Por defecto, encabezados de la tabla están en negrita y centrado. 
+A los datos  de cada celda/fila de la tabla se define con la **`<td>`** etiqueta.
 
 Copiar el código en StackBlitz.
 
