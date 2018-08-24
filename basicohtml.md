@@ -152,6 +152,7 @@ text-align: center
 }
 ```
 ### Ejemplo de la solución
+
 [Ver](https://stackblitz.com/edit/basic-tutorial-ex1)
 
 
@@ -164,6 +165,7 @@ text-align: center
 
 
 ## Ejemplo 2: Tablas y Grillas:
+
 Una tabla HTML se define con la **<table>** etiqueta.
 
 Cada fila de la tabla se define con la **<tr>** etiqueta. Un encabezado de la tabla se define con la **<th>** etiqueta. Por defecto, encabezados de la tabla están en negrita y centrado. 
