@@ -2,7 +2,7 @@
 
 Para ejecutar el ejemplo, debe clonar el repositorio en su computador. Recomendamos utilizar Visual Studio Code para ver y editar los archivos.
 
-Abra la ventana de comandos o el terminal y dírijase al directorio donde desea clonar la aplicación.
+Abra la ventana de comandos o el terminal y diríjase al directorio donde desea clonar la aplicación.
 
 Una vez allí, ejecute el siguiente comando:
 
