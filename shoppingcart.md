@@ -78,7 +78,7 @@ Si no existiera el modelo, el código perdería claridad con respecto a qué es 
 
 El constructor del componente inicializa la factura como una lista vacía, y le agrega un nuevo item utilizando el modelo.
 
-|![ShoppingCartComponent-1.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/resources/img/Captura%20de%20pantalla%202018-08-22%20a%20la%28s%29%2011.18.53.png)|
+|![ShoppingCartComponent-1.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/EstructuraBa%CC%81sicaComponente.png)|
 |:---:|
 |Figura 6: "Estructura básica del componente"|
 
@@ -91,7 +91,7 @@ El componente cuenta con 4 métodos:
 * `subTotal` que calcula y mantiene actualizada la variable del subtotal de cada item (su precio * su cantidad)
 * `total` que calcula y mantiene actualizado el valor de la factura
 
-|![ShoppingCartComponent-2.png](//media.corilla.com/uniandes-csw/Captura%20de%20pantalla%202018-08-22%20a%20la%28s%29%2011.25.10.png)|
+|![ShoppingCartComponent-2.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/Me%CC%81todosComponente.png)|
 |:---:|
 |Figura 7: "Métodos del componente"|
 
