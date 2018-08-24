@@ -24,7 +24,7 @@ Al iniciar la aplicación se despliega  una barra de menús con las opciones `Bo
 
 Cuando el usuario selecciona `Books` se despliegan los libros en formato galería donde cada libro es presentado por la imagen de su portada.
 
-|![Paso1 Galeria books](//media.corilla.com/uniandes-csw/p1_books.PNG)|
+|![Paso1 Galeria books](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/BookListPaso1.png)|
 |:---:|
 |Figura 1: lista de libros |
 
