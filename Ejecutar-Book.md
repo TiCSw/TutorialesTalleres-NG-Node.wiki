@@ -39,7 +39,7 @@ Finalmente, para ejecutar la aplicación ejecute el siguiente comando:
 |:---:|
 |Figura 2: ng serve en Visual Studio Code |
 
-La aplicación será desplegada en `localhost:42000`. Acceda desde su navegador a esa dirección y verá el BookStore.
+La aplicación será desplegada en `localhost:4200`. Acceda desde su navegador a esa dirección y verá el BookStore.
 
 |![BookStore.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/BookStore.png)|
 |:---:|
