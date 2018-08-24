@@ -17,7 +17,7 @@ Para poder modificar el ejercicio, cree una cuenta en Stackblitz, y haga click e
 
 Primero definimos un prototipo de cómo debería verse la aplicación: 
 
-|![ui-shoppincart.PNG](//media.corilla.com/uniandes-csw/ui-shoppincart.PNG)|
+|![ui-shoppincart.PNG](TutorialesTalleres-NG-Node/resources/img/ui-shoppincart.PNG)|
 |:---:|
 |Figura 1: Interfaz usuario applicación shopping cart|
 
