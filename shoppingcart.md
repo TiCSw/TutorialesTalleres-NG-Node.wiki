@@ -19,7 +19,7 @@ Primero definimos un prototipo de cómo debería verse la aplicación:
 
 
     
-|![ui-shoppincart.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/resources/img/ui-shoppincart.PNG)|
+|![ui-shoppincart.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ui-shoppincart.PNG)|
 |:---:|
 |Figura 1: Interfaz usuario applicación shopping cart|
 
