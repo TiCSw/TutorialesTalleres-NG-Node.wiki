@@ -14,7 +14,7 @@ Una vez allí ejecute el comando:
 
 Cuando el proyecto se haya creado, abra el directorio en Visual Studio Code y utilice la controla integrada (ver "Ejecutar BookStore") para ejecutar los otros comandos que necesite.
 
-La estructura básica del proyecto que creo parte del AppComponent y AppModule.
+La estructura básica del proyecto que creó parte del AppComponent y AppModule.
 
 El proyecto de base se puede ejecutar con:
 
