@@ -357,7 +357,7 @@ btnfilterByName.onclick = () => applyFilterByName();
 
 #### Solución Simple:
 
-![paso2.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/tb1_paso3.PNG)
+![paso3.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/tb1_paso3.PNG)
 |:---:|
 |Figura 5: Paso 3|
 
