@@ -1,7 +1,9 @@
 
 # HTML y CSS
+
 |**Para realizar este tutorial por favor abra** [stackblitz](https://stackblitz.com/edit/basic-tutorial)|
 |--|
+
 HTML es un lenguaje de marcado estandarizado hipertexto Hypertext Markup Language, un sistema estandarizado para marcar archivos de texto y lograr una apariencia de fuente, color, gráficos y efectos de hipervínculos en las páginas Web.
 
 Con las marcas (Tags) Html definimos la estructura del documento y con CSS definimos el estilo, por ejemplo;un color para el fondo, uno para el título, la font y el tamaño de la letra
