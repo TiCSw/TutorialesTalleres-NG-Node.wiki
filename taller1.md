@@ -91,7 +91,7 @@ Para este paso vamos a utilizar sólo html. Por lo tanto, todos los elementos ag
 
 #### Solución
 
-![paso1.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/tb1_paso1.png)
+![paso1.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/tb1_paso1.PNG)
 |:---:|
 |Figura 2: Paso 1|
 
@@ -203,7 +203,7 @@ Lo cual en bootstrap equivale a:
 ### Solución simple
 
 
-![paso2.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/tb1_paso2.png)
+![paso2.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/tb1_paso2.PNG)
 |:---:|
 |Figura 4: Paso 2|
 
