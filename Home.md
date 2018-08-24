@@ -1,1 +1,1 @@
-Welcome to the TutorialesTalleres-NG-Node wiki!
+Esta wiki contiene los Tutoriales y Talleres relacionados con las tecnologías front para escribir aplicaciones en Angular.
