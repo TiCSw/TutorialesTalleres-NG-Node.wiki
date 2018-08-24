@@ -11,7 +11,9 @@ Al finalizar este taller el estudiante estará en capacidad de
 ## Contexto
 Construcción de la hoja de vida del estudiante. Debe contener la imagen del estudiante, sus datos personales y los cursos que está tomando actualmente. La siguiente figura muestra un mockup final de la hoja de vida  del estudiante.
 
-![mockup](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/tb1_mockup.png)
+|![mockup](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/tb1_mockup.png)|
+|:---:|
+|Figura 1: Mockup Hoja de vida del Estudiante|
 
 ### Paso 1 (Construcción inicial de la hoja de vida del estudiante.)
 
@@ -89,7 +91,9 @@ Para este paso vamos a utilizar sólo html. Por lo tanto, todos los elementos ag
 
 #### Solución
 
-![paso1.PNG](//media.corilla.com/uniandes-csw/paso1.PNG)
+![paso1.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/tb1_paso1.png)
+|:---:|
+|Figura 2: Paso 1|
 
 
 ### Paso 2 (Implementación de Bootstrap 4 al sitio web creado en el paso 1. )
@@ -113,7 +117,10 @@ Para este paso vamos a utilizar sólo html. Por lo tanto, todos los elementos ag
 
 Definamos un contenedor y dentro de éste una fila que contiene dos columnas.
 
-![boxes.png](//media.corilla.com/uniandes-csw/boxes.png)
+![boxes.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/tb1_boxes.png)
+|:---:|
+|Figura 3: Contenedor para la Hoja de vida del Estudiante|
+
 
 Lo cual en bootstrap equivale a:
 
@@ -195,8 +202,10 @@ Lo cual en bootstrap equivale a:
 
 ### Solución simple
 
-![paso2.PNG](//media.corilla.com/uniandes-csw/paso2.PNG)
 
+![paso2.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/tb1_paso2.png)
+|:---:|
+|Figura 4: Paso 2|
 
 
 ### Paso 3 (Manejo de datos con TypeScript)
@@ -347,7 +356,6 @@ btnfilterByName.onclick = () => applyFilterByName();
 
 
 #### Solución Simple:
-![final.PNG](//media.corilla.com/uniandes-csw/final.PNG)
 
 Ver en [StackBlitz](https://stackblitz.com/edit/typescript-paso3?file=index.ts)
 
