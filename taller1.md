@@ -11,7 +11,7 @@ Al finalizar este taller el estudiante estará en capacidad de
 ## Contexto
 Construcción de la hoja de vida del estudiante. Debe contener la imagen del estudiante, sus datos personales y los cursos que está tomando actualmente. La siguiente figura muestra un mockup final de la hoja de vida  del estudiante.
 
-![mockup.png](//media.corilla.com/uniandes-csw/mockup.png)
+![https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/tb1_mockup.png](//media.corilla.com/uniandes-csw/mockup.png)
 
 ### Paso 1 (Construcción inicial de la hoja de vida del estudiante.)
 
