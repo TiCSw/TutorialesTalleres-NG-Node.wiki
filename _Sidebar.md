@@ -7,5 +7,5 @@
 ## Ejemplo Book
 
 ### [Instalaciones Previas](instalaciones)
-### [Ejecutar Aplicación](EjecutarBookStore) 
+### [Ejecutar BookStore](EjecutarBookStore) 
 ### [Tutorial Ejemplo Book NG Paso 1](frontbookpaso1)
