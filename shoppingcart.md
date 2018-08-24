@@ -27,7 +27,7 @@ Primero definimos un prototipo de cómo debería verse la aplicación:
 
 Por ser esta una aplicación simple, vamos a definir un módulo principal y el componente de ShoppingCart. El siguiente diagrama muestra la decisión de diseño. 
 
-|![shoppingcart.jpeg](https://github.com/TiCSw/TutorialesTalleres-NG-Node/resources/img/shoppingcart.jpeg)|
+|![shoppingcart.jpeg](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/shoppingcart.jpeg)|
 |:---:|
 |Figura 2: Diagrama de clases de la applicación shopping cart |
 
@@ -42,7 +42,7 @@ También, en el diagrama estamos mostrando un comentario asociado con cada compo
 
 Este proyecto sigue una estructura estándar de proyectos Angular. Dentro de la carpeta `app`están los módulos (en este caso sólo uno) y los componentes. El componente shopping-cart está dentro de su propia carpeta. En la siguiente figura, los archivos que están encerrados en el cuadro verde corresponden al componente `ShoppingCartComponent`.
 
-|![files-shoppincart.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/resources/img/files-shoppincart.PNG)|
+|![files-shoppincart.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/files-shoppincart.PNG)|
 |:---:|
 |Figura 3: Estructura de archivos de la applicación shopping cart|
 Note que hay un archivo llamado `item.model.ts`, contiene la definición de la clase `item`.
@@ -51,7 +51,7 @@ El archivo que está abierto `index.html`  utiliza el `selector` o tag html que 
 
 Este template se muestra en la siguiente figura: 
 
-|![shoppingcart_html.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/resources/img/shoppingcart_html.PNG)|
+|![shoppingcart_html.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/shoppingcart_html.PNG)|
 |:---:|
 |Figura 4: Template o vista del componente ShoppingCartComponent|
 
@@ -63,7 +63,7 @@ El html anterior utiliza:
 
 Este comportamiento se puede apreciar si ud. cambia los valore sobre la forma de la cuenta del carritos. Este cambio queda reflejado en la variable `invoice`.
 
-|![ui-shoppincart-2.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/resources/img/ui-shoppincart-2.PNG)|
+|![ui-shoppincart-2.PNG](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ui-shoppincart-2.PNG)|
 |:---:|
 |Figura 5: "two-way binding"|
 
