@@ -14,13 +14,13 @@ Una vez allí ejecute el comando:
 
 Cuando el proyecto se haya creado, abra el directorio en Visual Studio Code y utilice la controla integrada (ver "Ejecutar BookStore") para ejecutar los otros comandos que necesite.
 
-La estructura básica del proyecto que creó parte del AppComponent y AppModule.
-
 El proyecto de base se puede ejecutar con:
 
 `ng serve`
 
 Y puede acceder a él desde `localhost:4200`
+
+La estructura básica del proyecto que creó parte del AppComponent y AppModule. Estos son templates así que no dude en modificarlos.
 
 Ahora, usted puede agregar los componentes para desarrollar el taller utilizando el comando
 
