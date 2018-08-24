@@ -9,7 +9,8 @@ Vamos a desarrollar el ejemplo del Shopping Cart en Angular. Los requerimientos:
 
 ## Stackblitz
 
-El código de este ejemplo está en: https://stackblitz.com/edit/shoppingcart-isis
+|El código de este ejemplo está en: |https://stackblitz.com/edit/shoppingcart-isis|
+|--|--|
 
 Para poder modificar el ejercicio, cree una cuenta en Stackblitz, y haga click en "Fork". De esta forma, podrá guardar los cambios que realice al resolver los desafíos.
 
