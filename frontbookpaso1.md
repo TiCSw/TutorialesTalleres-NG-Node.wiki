@@ -46,7 +46,7 @@ A continuación mostramos una versión simplificada del diagrama del diseño glo
 
 **Aclaración**: este diagrama no incluye los elementos relacionados con las pruebas de los componentes. Este tema se abordará más adelante.
 
-|![Paso1-FronfBook-Diagrama.png](//media.corilla.com/uniandes-csw/Paso1-FronfBook.png)|
+|![Paso1-FronfBook-Diagrama.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/DiagramaPaso1.png)|
 |:---:|
 |Figura 4: diagrama del diseño de la aplicación |
 
@@ -64,7 +64,7 @@ Los servicios son los elementos de la aplicación que encargan de comunicar a lo
 
 A continuación se muestra el código del servicio `BookService`:
 
-|![BookServicePaso1aFinal.png](//media.corilla.com/uniandes-csw/Captura%20de%20pantalla%202018-08-23%20a%20la%28s%29%2010.07.18.png)|
+|![BookServicePaso1aFinal.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/BookServicePaso1.png)|
 |:---:|
 |Figura 5: diagrama del diseño de la aplicación |
 
@@ -78,7 +78,7 @@ Para efectos de este `paso 1a`, los servicios no conectan con un verdadero back.
 
 El `AppRoutingModule` es el módulo router de la aplicación, y funciona gracias a los paquetes `Routes` y `RouterModule` de la libería `@angular/router`. 
 
-|![Router1a.png](//media.corilla.com/uniandes-csw/Captura%20de%20pantalla%202018-08-23%20a%20la%28s%29%2010.24.32.png)|
+|![Router1a.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/RoutingModulePaso1.png)|
 |:---:|
 |Figura 6: AppRoutingModule |
 
@@ -90,7 +90,7 @@ Para efectos de organización, el router de esta aplicación define tres paths p
 
 Los demás módulos deben importar el `AppRoutingModule` para utilizar bien sea los métodos que permiten la navegación, o los `routerLink` en los archivos HTML para navegar de un path a otro.
 
-|![AppComponentHtmlPaso1.png](//media.corilla.com/uniandes-csw/Captura%20de%20pantalla%202018-08-23%20a%20la%28s%29%2010.41.14.png)|
+|![AppComponentHtmlPaso1.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/RouterLinkPaso1.png)|
 |:---:|
 |Figura 7: utilización de routerLink en AppComponent.html |
 
@@ -100,7 +100,7 @@ Angular cuenta con paquetes de pruebas que se encuentran en la librería `@angul
 
 La arquitectura de estas pruebas se muestra en un diagrama simplificado (no incluye las pruebas del componente `EditorialListComponent`) a continuación:
 
-|![Paso1-PruebasBook.png](//media.corilla.com/uniandes-csw/Paso1-PruebasBook.png)|
+|![Paso1-PruebasBook.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/EstructuraPruebasPaso1.png)|
 |:---:|
 |Figura 8: diagrama simplificado de pruebas |
 
@@ -108,17 +108,13 @@ Al crear un nuevo componente por medio del CLI de Angular, este le crea a cada c
 
 En estos archivos `.spec.ts` se definen las pruebas para el componente que le corresponde. 
 
-La estructura básica del archivo comienza con los imports de los elementos necesarios para las pruebas. Todas estas estarán escritas dentro de un "contenedor" `describe`.
-
-|![BookServiceDescribe.png](//media.corilla.com/uniandes-csw/Captura%20de%20pantalla%202018-08-23%20a%20la%28s%29%2011.23.35.png)|
-|:---:|
-|Figura 9: book-list.component.spec.ts - imports y describe  |
+La estructura básica del archivo comienza con los imports de los elementos necesarios para las pruebas. Todas estas estarán escritas dentro de un "contenedor" `describe`. 
 
 Antes de comenzar a describir las pruebas, es necesario definir ciertas acciones a realizar antes de cada prueba. Esto se realiza en los métodos `beforeEach`.
 
-|![PruebasBookListComponent0.png](//media.corilla.com/uniandes-csw/Captura%20de%20pantalla%202018-08-23%20a%20la%28s%29%2011.15.21.png)|
+|![BookServiceDescribe.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/PruebasBookList1.png)|
 |:---:|
-|Figura 10: book-list.component.spec.ts - beforeEach|
+|Figura 9: book-list.component.spec.ts - describe y before each  |
 
 El primer `beforeEach` se encarga de hacer las declaraciones necesarias para que las pruebas compilen.
 
@@ -128,7 +124,7 @@ En este ejemplo se definieron 3 pruebas para cada componente.
 
 En el caso de la lista de libros:
 
-|![PruebasBookListComponent.png](//media.corilla.com/uniandes-csw/Captura%20de%20pantalla%202018-08-23%20a%20la%28s%29%2011.11.37.png)|
+|![PruebasBookListComponent.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/PruebasBookList2.png)|
 |:---:|
 |Figura 11: book-list.component.spec.ts - pruebas |
 
@@ -148,3 +144,6 @@ Normalmente, Angular abre una ventana en el navegador `Chrome` si está instalad
 
 Pensando en la integración continua, el proyecto se configuró para que utilice `PhantomJS` (un navegador `headless`) que muestra el resultado de las pruebas en consola. De esta manera, las pruebas se pueden ejecutar por ejemplo en Jenkins.
 
+|![PruebasBookListComponent.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/PruebasPaso1PhantomJS.png)|
+|:---:|
+|Figura 12: ejemplo de la ejecución de las pruebas utilizando PhantomJs |
