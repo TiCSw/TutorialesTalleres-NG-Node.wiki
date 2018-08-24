@@ -30,13 +30,13 @@ Cuando el usuario selecciona `Books` se despliegan los libros en formato galerí
 
 Cuando el usuario selecciona `Authors` se despliega la lista de autores.
 
-|![AutoresPaso1.png](//media.corilla.com/uniandes-csw/Captura%20de%20pantalla%202018-08-22%20a%20la%28s%29%2015.47.06.png)|
+|![AutoresPaso1.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/AuthorListPaso1.png)|
 |:---:|
 |Figura 2: lista de autores |
 
 Cuando el usuario selecciona `Editorials` se despliega la lista de editoriales.
 
-|![EditorialesPaso1.png](//media.corilla.com/uniandes-csw/Captura%20de%20pantalla%202018-08-22%20a%20la%28s%29%2015.46.56.png)|
+|![EditorialesPaso1.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/EditorialListPaso1.png)|
 |:---:|
 |Figura 3: lista de editoriales |
 
