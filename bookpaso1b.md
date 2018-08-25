@@ -66,7 +66,7 @@ El back está desarrollado en Node.js y su estructura es la siguiente:
 
 En el diagrama a continuación se muestra el diseño del back:
 
-|![diagrama]()|
+|![diagrama](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/paso1b-back.png)|
 |:---:|
 |Figura 5: diseño global del back |
 
