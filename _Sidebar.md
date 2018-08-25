@@ -12,4 +12,4 @@
 
 ## Taller Sports
 
-### [Paso 1](Taller Sports)
+### [Paso 1](Taller---Sports)
