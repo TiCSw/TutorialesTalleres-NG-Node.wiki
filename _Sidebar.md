@@ -9,6 +9,7 @@
 ### [Instalaciones Previas](instalaciones)
 ### [Ejecutar BookStore](EjecutarBookStore) 
 ### [Paso 1a](frontbookpaso1)
+### [Paso 1b](bookpaso1b)
 
 ## Taller Sports
 
