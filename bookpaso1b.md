@@ -22,7 +22,7 @@ Si accede a `localhost:4200` verá que el BookStore está vacío, es decir que a
 
 Esto se debe a que la aplicación ya está compuesta únicamente por el proyecto del front en Angular, sino que ahora cuenta con un `back` desarrollado en `Node.js`. Este se encuentra en otro repositorio que deberá clonar en un directorio diferente.
 
-## Clonar el back y ejecutarlo
+## Ejecución del back
 
 | URL: |https://github.com/Uniandes-isis2603/node_backstepbystep|
 |----|----|
@@ -53,5 +53,97 @@ Si refresca el navegador en `localhost:4200` verá que el BookStore vuelve a mos
 |![Paso1bBS](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
 |:---:|
 |Figura 3: el BookStore muestra los datos traídos del back |
+
+## El back
+
+El back está desarrollado en Node.js y su estructura es la siguiente:
+
+|![EstructuraBack](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|:---:|
+|Figura 4: estructura del back |
+
+### Diseño global del back
+
+En el diagrama a continuación se muestra el diseño del back:
+
+|![diagrama](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|:---:|
+|Figura 5: diseño global del back |
+
+El back se divide en tres elementos principales: app.js, los controladores y los servicios.
+
+### app.js
+
+El archivo `app.js` es la base del back.
+
+|![appjs](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|:---:|
+|Figura 6: app.js |
+
+El back importa tres paquetes esenciales:
+
+* [`express`](https://www.npmjs.com/package/express): un framework para aplicaciones web
+|![express](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|:---:|
+|Figura 7: express |
+
+* [`body-parser`](https://www.npmjs.com/package/body-parser): que permitirá trabajar con las peticiones que llegan al back 
+|![body-parser](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|:---:|
+|Figura 8: body-parser |
+
+* [`cors`](https://www.npmjs.com/package/cors): que esencialmente se encarga de permitir que se acepten peticiones provenientes de otras direcciones
+|![cors](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|:---:|
+|Figura 9: cors |
+
+Si es de su interés, puede revisar la documentación de cada uno de estos paquetes en npm haciendo click en el nombre de cada uno de ellos.
+
+El puerto para recibir las peticiones se define como `8000`. Puede cambiarlo, pero no debe olvidar cambiarlo también el proyecto del front en los archivos ubicados en el directorio `src/environments`.
+
+En este archivo también se define que 3 controladores atenderán las peticiones que comiencen por `/bookstore/api`.
+
+### Los controladores
+
+Estos están ubicados en el directorio `/app/controllers` y se nombran de acuerdo a `nombre.ctrl.js`.
+
+La estructura de un controlador se muestra a continuación:
+
+|![booksctrl](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|:---:|
+|Figura 10: books.ctrl.js |
+
+El paquete `express` para el manejo de la aplicación, y en especial para utilizar su `router` y poder manejar las rutas.
+
+En este caso, el controlador solo cuenta con una ruta y es la que devuelve la lista de libros.
+
+Para hacerlo, utiliza la estructura básica de una petición get asignando la dirección a la que corresponde este tipo de petición `/books` (es decir que para poder pedir la lista de libros se debe hacer una petición a la dirección base (que se definió en app.js) unida con esta, es decir `/bookstore/api/books`).
+
+El `router` permite obtener la petición `req` (request - que en este caso no se utiliza) y lo que será la respuesta del back `res`.
+
+Por medio del servicio `booksService`, el controlador obtiene la lista de libros, le asigna el código de estado `200` a la respuesta (que significa que la petición se ejecutó correctamente) y envía la lista.
+
+Nota: para más información sobre los [códigos de estado](https://www.restapitutorial.com/httpstatuscodes.html) puede revisar el link haciendo click.
+
+### Los servicios
+
+Estos están ubicados en el directorio `/app/services` y se nombran de acuerdo a `nombre.srv.js`.
+
+Los servicios se encargan de interactuar con la base de datos y de devolverle a los controladores los datos que estos envían finalmente en sus respuestas.
+
+La estructura básica se muestra en esta imagen:
+
+|![booksctrl](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|:---:|
+|Figura 11: books.srv.js |
+
+Los servicios definen métodos que reciben típicamente los parámetros que necesitan para las búsquedas en la base de datos y dos promesas `success` y `error` que se encargarán de informar al controlador si hubo o no problemas con los `queries` en la base de datos.
+
+Para efectos de simplicidad en este paso, aún no se cuenta con una base de datos, sino que la lista de libros que retorna el servicio es el mismo archivo .json que en el `paso-1a` se obtenía directamente en los servicios del proyecto del front.
+
+## Conexión del front y el back
+
+
+
 
 
