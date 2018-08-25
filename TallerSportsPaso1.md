@@ -1,3 +1,5 @@
+# Taller - paso 1
+
 Al final de este taller se espera que usted haya creado una aplicación que:
 
 * Contenga un componente que muestre una galería de deportes
