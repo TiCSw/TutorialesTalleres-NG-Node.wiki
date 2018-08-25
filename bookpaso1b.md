@@ -58,7 +58,7 @@ Si refresca el navegador en `localhost:4200` verá que el BookStore vuelve a mos
 
 El back está desarrollado en Node.js y su estructura es la siguiente:
 
-|![EstructuraBack](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|![EstructuraBack](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/EstructuraBack.png)|
 |:---:|
 |Figura 4: estructura del back |
 
@@ -66,7 +66,7 @@ El back está desarrollado en Node.js y su estructura es la siguiente:
 
 En el diagrama a continuación se muestra el diseño del back:
 
-|![diagrama](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|![diagrama]()|
 |:---:|
 |Figura 5: diseño global del back |
 
@@ -76,24 +76,24 @@ El back se divide en tres elementos principales: app.js, los controladores y los
 
 El archivo `app.js` es la base del back.
 
-|![appjs](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|![appjs](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/appjs.png)|
 |:---:|
 |Figura 6: app.js |
 
 El back importa tres paquetes esenciales:
 
 * [`express`](https://www.npmjs.com/package/express): un framework para aplicaciones web
-|![express](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|![express](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/express.png)|
 |:---:|
 |Figura 7: express |
 
 * [`body-parser`](https://www.npmjs.com/package/body-parser): que permitirá trabajar con las peticiones que llegan al back 
-|![body-parser](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|![body-parser](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/body-parser.png)|
 |:---:|
 |Figura 8: body-parser |
 
 * [`cors`](https://www.npmjs.com/package/cors): que esencialmente se encarga de permitir que se acepten peticiones provenientes de otras direcciones
-|![cors](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|![cors](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/cors.png)|
 |:---:|
 |Figura 9: cors |
 
@@ -109,7 +109,7 @@ Estos están ubicados en el directorio `/app/controllers` y se nombran de acuerd
 
 La estructura de un controlador se muestra a continuación:
 
-|![booksctrl](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|![booksctrl](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/booksctrl.png)|
 |:---:|
 |Figura 10: books.ctrl.js |
 
@@ -133,7 +133,7 @@ Los servicios se encargan de interactuar con la base de datos y de devolverle a 
 
 La estructura básica se muestra en esta imagen:
 
-|![booksctrl](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/bscompleto.png)|
+|![bookssrv](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/booksrv.png)|
 |:---:|
 |Figura 11: books.srv.js |
 
@@ -143,6 +143,17 @@ Para efectos de simplicidad en este paso, aún no se cuenta con una base de dato
 
 ## Conexión del front y el back
 
+Después de haber hecho el checkout del release `paso-1b` del repositorio del front, verá que los servicios de cada módulo cambiaron ligeramente.
+
+Ahora, los servicios importan el archivo `environment` (ubicado en `src/environments`) para poder obtener la ruta del back (`API_URL`) y tienen una variable para acceder a los recursos correspondientes. En el caso del `book.service.ts`, el cambio se refleja así:
+
+|![booksrv1b](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/cambiofront.png)|
+|:---:|
+|Figura 12: conexión front - back |
+
+De esta forma, el servicio hace la petición de la lista de libros, autores o editoriales al back y la devuelve al componente a través del Observable que se explicó en el `paso-1a`.
+
+En los pasos siguientes, el back contará con una base de datos y los requerimientos avanzarán en su nivel de complejidad.
 
 
 
