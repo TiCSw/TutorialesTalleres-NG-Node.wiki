@@ -83,16 +83,19 @@ El archivo `app.js` es la base del back.
 El back importa tres paquetes esenciales:
 
 * [`express`](https://www.npmjs.com/package/express): un framework para aplicaciones web
+
 |![express](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/express.png)|
 |:---:|
 |Figura 7: express |
 
 * [`body-parser`](https://www.npmjs.com/package/body-parser): que permitirá trabajar con las peticiones que llegan al back 
+
 |![body-parser](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/body-parser.png)|
 |:---:|
 |Figura 8: body-parser |
 
 * [`cors`](https://www.npmjs.com/package/cors): que esencialmente se encarga de permitir que se acepten peticiones provenientes de otras direcciones
+
 |![cors](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/cors.png)|
 |:---:|
 |Figura 9: cors |
