@@ -102,13 +102,15 @@ El back importa tres paquetes esenciales:
 
 Si es de su interés, puede revisar la documentación de cada uno de estos paquetes en npm haciendo click en el nombre de cada uno de ellos.
 
-El puerto para recibir las peticiones se define como `8000`. Puede cambiarlo, pero no debe olvidar cambiarlo también el proyecto del front en los archivos ubicados en el directorio `src/environments`.
+El puerto para recibir las peticiones está definido como el `8000`. Puede cambiarlo, pero no debe olvidar modificarlo también el proyecto del front en los archivos ubicados en el directorio `src/environments`. Esto se explicará en una sección más adelante.
 
-En este archivo también se define que 3 controladores atenderán las peticiones que comiencen por `/bookstore/api`.
+En este archivo también se definen los 3 controladores que atenderán las peticiones REST (`authorsController`, `booksController` y `editorialController`). 
+
+De igual forma, se define una ruta base para las peticiones `/bookstore/api`.
 
 ### Los controladores
 
-Estos están ubicados en el directorio `/app/controllers` y se nombran de acuerdo a `nombre.ctrl.js`.
+Estos están ubicados en el directorio `/app/controllers` y se nombran de acuerdo a `nombre.ctrl.js`. Estos tienen la responsabilidad de implementar el API REST.
 
 La estructura de un controlador se muestra a continuación:
 
@@ -116,11 +118,11 @@ La estructura de un controlador se muestra a continuación:
 |:---:|
 |Figura 10: books.ctrl.js |
 
-El paquete `express` para el manejo de la aplicación, y en especial para utilizar su `router` y poder manejar las rutas.
+El paquete `express` para el manejo de la aplicación, y en especial para utilizar su `router` y poder definir las rutas del API REST.
 
-En este caso, el controlador solo cuenta con una ruta y es la que devuelve la lista de libros.
+En este caso, cada controlador solo cuenta con una ruta que se encarga de devolver las lista de libros, autores y editoriales.
 
-Para hacerlo, utiliza la estructura básica de una petición get asignando la dirección a la que corresponde este tipo de petición `/books` (es decir que para poder pedir la lista de libros se debe hacer una petición a la dirección base (que se definió en app.js) unida con esta, es decir `/bookstore/api/books`).
+Para ello, los controladores definen la ruta de la petición `get`, por ejemplo `/books`, `/authors` y `/editorials`. Es decir que para hacer un `get` de la lista de libros se debe hacer una petición `/bookstore/api/books` (la ruta base del app.js + la definida en el controlador). 
 
 El `router` permite obtener la petición `req` (request - que en este caso no se utiliza) y lo que será la respuesta del back `res`.
 
@@ -132,7 +134,7 @@ Nota: para más información sobre los [códigos de estado](https://www.restapit
 
 Estos están ubicados en el directorio `/app/services` y se nombran de acuerdo a `nombre.srv.js`.
 
-Los servicios se encargan de interactuar con la base de datos y de devolverle a los controladores los datos que estos envían finalmente en sus respuestas.
+Los servicios se encargan de la lógica y la persistencia, es decir de realizar las operaciones en la base de datos y de devolver a los controladores los resultados de estas.
 
 La estructura básica se muestra en esta imagen:
 
@@ -146,7 +148,7 @@ Para efectos de simplicidad en este paso, aún no se cuenta con una base de dato
 
 ## Conexión del front y el back
 
-Después de haber hecho el checkout del release `paso-1b` del repositorio del front, verá que los servicios de cada módulo cambiaron ligeramente.
+Después de haber hecho el checkout del release `paso-1b` del repositorio del `front`, verá que los servicios de cada módulo cambiaron ligeramente.
 
 Ahora, los servicios importan el archivo `environment` (ubicado en `src/environments`) para poder obtener la ruta del back (`API_URL`) y tienen una variable para acceder a los recursos correspondientes. En el caso del `book.service.ts`, el cambio se refleja así:
 
@@ -154,7 +156,7 @@ Ahora, los servicios importan el archivo `environment` (ubicado en `src/environm
 |:---:|
 |Figura 12: conexión front - back |
 
-De esta forma, el servicio hace la petición de la lista de libros, autores o editoriales al back y la devuelve al componente a través del Observable que se explicó en el `paso-1a`.
+De esta forma, cada servicio hace la petición al API REST para obtener la lista de libros, autores o editoriales, para luego transmitírsela a los componentes a través del Observable que se explicó en el `paso-1a`.
 
 En los pasos siguientes, el back contará con una base de datos y los requerimientos avanzarán en su nivel de complejidad.
 
