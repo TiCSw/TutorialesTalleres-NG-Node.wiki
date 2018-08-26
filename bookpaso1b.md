@@ -56,7 +56,7 @@ Si refresca el navegador en `localhost:4200` verá que el BookStore vuelve a mos
 
 ## El back
 
-El back está desarrollado en Node.js y su estructura es la siguiente:
+El back está desarrollado en Node.js, funciona como un API REST y su estructura es la siguiente:
 
 |![EstructuraBack](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/EstructuraBack.png)|
 |:---:|
@@ -88,7 +88,7 @@ El back importa tres paquetes esenciales:
 |:---:|
 |Figura 7: express |
 
-* [`body-parser`](https://www.npmjs.com/package/body-parser): que permitirá trabajar con las peticiones que llegan al back 
+* [`body-parser`](https://www.npmjs.com/package/body-parser): que permitirá trabajar con las peticiones que llegan al API REST 
 
 |![body-parser](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/body-parser.png)|
 |:---:|
