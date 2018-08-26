@@ -152,7 +152,7 @@ Después de haber hecho el checkout del release `paso-1b` del repositorio del `f
 
 Ahora, los servicios importan el archivo `environment` (ubicado en `src/environments`) para poder obtener la ruta del back (`API_URL`) y tienen una variable para acceder a los recursos correspondientes. En el caso del `book.service.ts`, el cambio se refleja así:
 
-|![booksrv1b](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/authorService1b.png)|
+|![booksrv1b](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/authorService-1b.png)|
 |:---:|
 |Figura 12: conexión front - back |
 
