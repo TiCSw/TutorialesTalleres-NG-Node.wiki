@@ -10,7 +10,7 @@ Vuelva a ejecutar el comando para instalar los paquetes necesarios:
 
 `npm install`
 
-Puede intentar lanzar la aplicación en este momento con el comando:
+Puede correr la aplicación con el comando:
 
 `ng serve`
 
