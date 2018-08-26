@@ -20,7 +20,7 @@ Si accede a `localhost:4200` verá que el BookStore está vacío, es decir que a
 |:---:|
 |Figura 1: BookStore vacío |
 
-Esto se debe a que la aplicación ya está compuesta únicamente por el proyecto del front en Angular, sino que ahora cuenta con un `back` desarrollado en `Node.js`. Este se encuentra en otro repositorio que deberá clonar en un directorio diferente.
+Esto se debe a que la aplicación ya no está compuesta únicamente por el proyecto del front en Angular, sino que ahora cuenta con un `back` desarrollado en `Node.js`. Este se encuentra en otro repositorio que deberá clonar en un directorio diferente.
 
 ## Ejecución del back
 
