@@ -11,10 +11,10 @@ Para ello debe basarse en el `paso-1a/paso-1b` del ejemplo del Bookstore .
 
 Se recomienda realizar el taller en dos etapas:
 
-* 1a: sin back, es decir enfocarse en el proyecto del front en Angular6 y mostrando los datos en archivos locales como en el paso 1a del ejemplo del Bookstore.
-* 1b: concentrarse en el proyecto del back, el API REST, y conectarlo con el front.
+* 1a: sin back, es decir enfocarse en el proyecto del front en Angular 6. Los datos a mostrar deben estar en archivos .json como en el paso 1a del ejemplo del BookStore.
+* 1b: con back, es decir que una vez finalizado el trabajo en el front, podrá concentrarse en el API REST. Finalice realizando las modificaciones necesarias para conectar el front con el back.
 
-# El front 
+# El front en Angular 6
 
 Para iniciar, utilice el CLI de Angular para crear un proyecto. Para esto abra la ventana de comandos y diríjase al directorio donde desea crear el proyecto.
 
