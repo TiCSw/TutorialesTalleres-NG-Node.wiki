@@ -47,7 +47,7 @@ Este comando lo guiará en la creación de su proyecto. Una vez finalizado el pr
 3. Agregue los paquetes básicos `express`, `body-parser` y `cors` por medio de los comandos:
 `npm install --save express`
 `npm install --save body-parser`
-`npm install --save cors`
+`npm install --save cors`.
 La ejecución de estos comandos instalará los paquetes (los agregará a la carpeta `node_modules`), y los agregará al `package.json` como `dependencies`.
 3. Cree el archivo `.gitignore` y asegúrese de especificar que no subirá al repositorio la carpeta `node_modules`.
 4. Cree el archivo `app.js`. Este debería tener una estructura similar al del ejemplo del BookStore.
