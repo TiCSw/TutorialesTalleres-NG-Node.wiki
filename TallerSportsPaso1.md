@@ -8,6 +8,14 @@ Al final de este taller se espera que usted haya creado una aplicación que:
 Para ello debe basarse en el `paso-1a/paso-1b` del ejemplo del Bookstore .
 
 # ¿Cómo comenzar?
+
+Se recomienda realizar el taller en dos etapas:
+
+* 1a: sin back, es decir enfocarse en el proyecto del front en Angular6 y mostrando los datos en archivos locales como en el paso 1a del ejemplo del Bookstore.
+* 1b: concentrarse en el proyecto del back, el API REST, y conectarlo con el front.
+
+# El front 
+
 Para iniciar, utilice el CLI de Angular para crear un proyecto. Para esto abra la ventana de comandos y diríjase al directorio donde desea crear el proyecto.
 
 Una vez allí ejecute el comando:
@@ -27,11 +35,6 @@ La estructura básica del proyecto que creó parte del AppComponent y AppModule.
 Ahora, usted puede agregar los componentes para desarrollar el taller utilizando el comando
 
 `ng generate component nombre-de-su-componente`
-
-Se recomienda realizar el taller en dos etapas:
-
-* 1a: sin back, es decir enfocarse en el proyecto del front en Angular6 y mostrando los datos en archivos locales como en el paso 1a del ejemplo del Bookstore.
-* 1b: concentrarse en el proyecto del back, el API REST, y conectarlo con el front.
 
 # El back en Node.js
 
