@@ -42,7 +42,7 @@ Para construir su API REST, le sugerimos los siguientes pasos:
 
 1. Desde el terminal de comandos, diríjase al directorio donde va a ubicar su proyecto.
 2. Ejecute el comando:
-`npm init`
+`npm init`.
 Este comando lo guiará en la creación de su proyecto. Una vez finalizado el proceso de creación, tendrá un package.json que será la base de su back.
 3. Agregue los paquetes básicos `express`, `body-parser` y `cors` por medio de los comandos:
 `npm install --save express`
