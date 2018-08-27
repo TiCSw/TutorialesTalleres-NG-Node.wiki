@@ -27,3 +27,26 @@ La estructura básica del proyecto que creó parte del AppComponent y AppModule.
 Ahora, usted puede agregar los componentes para desarrollar el taller utilizando el comando
 
 `ng generate component nombre-de-su-componente`
+
+Se recomienda realizar el taller en dos etapas:
+
+* 1a: sin back, es decir enfocarse en el proyecto del front en Angular6 y mostrando los datos en archivos locales como en el paso 1a del ejemplo del Bookstore.
+* 1b: concentrarse en el proyecto del back, el API REST, y conectarlo con el front.
+
+# El back en Node.js
+
+Para construir su API REST, le sugerimos los siguientes pasos:
+
+1. Desde el terminal de comandos, diríjase al directorio donde va a ubicar su proyecto.
+2. Ejecute el comando:
+`npm init`
+Este comando lo guiará en la creación de su proyecto. Una vez finalizado el proceso de creación, tendrá un package.json que será la base de su back.
+3. Agregue los paquetes básicos `express`, `body-parser` y `cors` por medio de los comandos:
+`npm install --save express`
+`npm install --save body-parser`
+`npm install --save cors`
+La ejecución de estos comandos instalará los paquetes (los agregará a la carpeta `node_modules`), y los agregará al `package.json` como `dependencies`.
+3. Cree el archivo `.gitignore` y asegúrese de especificar que no subirá al repositorio la carpeta `node_modules`.
+4. Cree el archivo `app.js`. Este debería tener una estructura similar al del ejemplo del BookStore.
+5. Cree la carpeta `assets` y ubique allí los archivos `.json` que creó para el `paso-1a` del taller.
+6. Cree la carpeta `app` y dentro de ella dos carpetas `controllers` y `services` donde ubicará los controladores y servicios que correspondan al desarrollo del taller.
