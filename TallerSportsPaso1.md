@@ -50,6 +50,6 @@ Este comando lo guiará en la creación de su proyecto. Una vez finalizado el pr
 `npm install --save cors`.
 La ejecución de estos comandos instalará los paquetes (los agregará a la carpeta `node_modules`), y los agregará al `package.json` como `dependencies`.
 3. Cree el archivo `.gitignore` y asegúrese de especificar que no subirá al repositorio la carpeta `node_modules`. Para más información sobre este archivo encontrará información [aquí](https://git-scm.com/docs/gitignore), y puede revisar los archivos `.gitignore` de los proyectos del BookStore.
-4. Cree el archivo `app.js`. Este debería tener una estructura similar al del ejemplo del BookStore.
+4. Cree el archivo `app.js`. Este archivo debería tener una estructura similar al del ejemplo del BookStore.
 5. Cree la carpeta `assets` y ubique allí los archivos `.json` que creó para el `paso-1a` del taller.
 6. Cree la carpeta `app` y dentro de ella dos carpetas `controllers` y `services` donde ubicará los controladores y servicios que correspondan al desarrollo del taller.
