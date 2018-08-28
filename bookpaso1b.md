@@ -158,7 +158,7 @@ Ahora, los servicios importan el archivo `environment` (ubicado en `src/environm
 
 De esta forma, cada servicio hace la petición al API REST para obtener la lista de libros, autores o editoriales, para luego transmitírsela a los componentes a través del Observable que se explicó en el `paso-1a`.
 
-En los pasos siguientes, el back contará con una base de datos y los requerimientos avanzarán en su nivel de complejidad.
+En el paso siguiente `paso-1c` se empezará a utilizar una base de datos `mysql`.
 
 
 
