@@ -119,11 +119,21 @@ Haga click en next hasta que le pida ejecutar la configuración y ejecútela. Al
 
 Haga click en Finish y en Next. Al final se abrirá MySQL Workbench.
 
-|![book1c-mysqlworkbench](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqlworkbench.png)|
+|![book1c-mysqlworkbench1](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqlworkbench1.png)|
 |:---:|
 |Figura 12: MySQL Workbench |
 
-Ingrese por esa conexión
+Cree una nueva conexión, lo único que debe asignar es el nombre (no importa cuál elija)
+
+|![book1c-mysqlwbcon](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqlwbcon.png)|
+|:---:|
+|Figura 13: creación de una conexión en MySQL Workbench |
+
+Haga click en la conexión luego de creada, ingrese la contraseña `admin` y conéctese:
+
+|![book1c-con](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-wbcon.png)|
+|:---:|
+|Figura 14: conexión entablada MySQL Workbench |
 
 Ahora sí, si corra el back con el comando `npm start` verá que el BookStore muestra los libros, autores y editoriales que contiene la base de datos que acaba de crear.
 
