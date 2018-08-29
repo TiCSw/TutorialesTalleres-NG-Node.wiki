@@ -97,6 +97,31 @@ Puede observar que los servicios ya no devuelven los archivos json de la carpeta
 
 En la variable `query` se define la consulta que se va a realizar en la base de datos, y ésta se ejecuta por medio del método `db.connection.query` que recibe 3 parámetros (la petición, la lista de parámetros de la petición, la promesa que devolverá bien sea los datos o un error). Si se produce un error, se registra en el log y se devuelve al controlador un error. Si todo sale bien, se entrega al controlador los datos devueltos por la base de datos.
 
+## El log
+
+En esta iteración, se agrega un log al back para registrar los eventuales problemas que se podrían presentar.
+Para ello se hace uso de [winston](https://www.npmjs.com/package/winston).
+
+La configuración del log se define en el archivo `logger.js`.
+
+|![book1c-loggerjs](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-loggerjs.png)|
+|:---:|
+|Figura 7: logger.js |
+
+Se crea un logger que es por defecto de info, pero se definen dos transportes. Uno para un log combinado (donde se registrarán tanto los errores, como los logs de información) y otro exclusivo para errores. Estos archivos estarán ubicados en el directorio `logs`.
+
+Este logger se importa después desde cada uno de los servicios y se utilizan dos métodos para realizar los registros:
+
+* logger.info('El log') -> se escribirá en el log combinado
+* logger.error('El error') -> se escribirá en el log de errores
+
+|![book1c-combinedlog](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-combinedlog.png)|
+|:---:|
+|Figura 8: log combinado |
+
+|![book1c-errorlog](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-errorlog.png)|
+|:---:|
+|Figura 9: log de errores |
 
 
 
