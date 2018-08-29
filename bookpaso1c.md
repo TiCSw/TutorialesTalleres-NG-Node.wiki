@@ -41,28 +41,50 @@ No corra aún el back. Primero es necesario configurar la base de datos `mysql` 
 
 La máquina virtual no tiene instalado MySQL. Usted deberá realizar la instalación.
 
-Primero deberá instalar Visual C++. Descárguelo aquí: [https://www.microsoft.com/en-us/download/details.aspx?id=48145](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
+Primero deberá instalar Visual C++ 2015. Descárguelo aquí: [https://www.microsoft.com/en-us/download/details.aspx?id=48145](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
 
-Descargue la versión `vc_redist.x64.exe`. Ejecute el instalador y siga las instrucciones.
+|![book1c-visualc++](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-visualc%2B%2B.png)|
+|:---:|
+|Figura 2: descarga de Visual C++ 2015 |
 
-Luego deberá instalar MySQL Workbench. La descarga la puede realizar aquí: [https://www.mysql.com/products/workbench/](https://www.mysql.com/products/workbench/)
+Descargue el archivo `vc_redist.x64.exe`.
 
-Tendrá que registrarse o usar su cuenta de Oracle para poder realizar la descarga. 
+|![book1c-visualins](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-visualins.png)|
+|:---:|
+|Figura 3: selección descarga de Visual C++ 2015 |
 
-Cuando haya descargado el instalador, ejecútelo y siga las instrucciones.
+Ejecute el instalador y siga las instrucciones.
 
-Finalmente, deberá instalar MySQL Server. Para ello, descargue MySQL Installer aquí: [https://dev.mysql.com/downloads/mysql/](https://dev.mysql.com/downloads/mysql/)
+Para instalar MySQL Server y MySQL Workbench, primero deberá instalar MySQL Installer aquí: [https://dev.mysql.com/downloads/mysql/](https://dev.mysql.com/downloads/mysql/). Para hacer la descarga deberá crear una cuenta en Oracle.
+
+Descargue el instalador y ejecútelo.
+
+Al abrirlo, haga click en add:
+
+|![book1c-mysqlinsadd](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqlinsadd.png)|
+|:---:|
+|Figura 4: seleccione add para realizar las instalaciones |
+
+Luego, seleccione la opción custom:
+
+|![book1c-mysqlinscustom](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqlcustom.png)|
+|:---:|
+|Figura 5: instalación custom de productos Oracle |
+
+Seleccione `MySQL Server` y `MySQL Workbench` de la lista:
+
+|![book1c-mysqlselect](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqlselect.png)|
+|:---:|
+|Figura 5: selección de los programas a instalar |
+
+Siga los pasos hasta que se instalen los productos:
+
+|![book1c-mysqinstallfin](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqlinstallfin.png)|
+|:---:|
+|Figura 6: productos instalados |
 
 
-Volver a mysql workbench Instalación completa
-
-mysqlserver
-
-Abra MySQL Workbench
-
-
-
-Ahora sí, si corre el back con el comando `npm start` verá que el BookStore muestra los libros, autores y editoriales que contiene la base de datos que acaba de crear.
+Ahora sí, si corra el back con el comando `npm start` verá que el BookStore muestra los libros, autores y editoriales que contiene la base de datos que acaba de crear.
 
 ## La conexión a la base de datos desde el back
 
