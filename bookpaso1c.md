@@ -35,7 +35,7 @@ Actualice la instalación de paquetes con:
 
 `npm install`
 
-No corra aún el back. Primero es necesario configurar la base de datos `mysql` del proyecto.
+**No corra aún el back. Primero es necesario configurar la base de datos `mysql` del proyecto.**
 
 ## Configuración de MySQL
 
@@ -134,6 +134,26 @@ Haga click en la conexión luego de creada, ingrese la contraseña `admin` y con
 |![book1c-con](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-wbcon.png)|
 |:---:|
 |Figura 14: conexión entablada MySQL Workbench |
+
+Ahora, deberá crear e importar la base de datos que está en el dump en la carpeta `assets` del back. Para ello, en la barra lateral, haga click en `Data Import/Restore`.
+
+**Seleccione la opción para importar desde un archivo, seleccione el dump en la carpeta `assets` del back y haga click en `new` junto a la base de datos y nombrela `bookstore`.**
+
+|![book1c-import1](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-import.png)|
+|:---:|
+|Figura 15: creación e import de la base de datos |
+
+Haga click en `start import` y espere a que la importación finalice
+
+|![book1c-import2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-import2.png)|
+|:---:|
+|Figura 16: importación finalizada |
+
+Cierre esa pestaña y haga click en el botón de refrescar en la sección `Schemas` en la barra lateral. Verá que la base de datos ha sido creada e importada satisfactoriamente.
+
+|![book1c-db](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-db.png)|
+|:---:|
+|Figura 17: base de datos del BookStore |
 
 Ahora sí, si corra el back con el comando `npm start` verá que el BookStore muestra los libros, autores y editoriales que contiene la base de datos que acaba de crear.
 
