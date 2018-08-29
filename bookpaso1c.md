@@ -21,7 +21,7 @@ Actualice la instalación de paquetes con:
 
 Si ejecuta el comando `ng serve` e ingresa a `localhost:4200` con el `back` apagado, verá que la aplicación muestra un mensaje de error:
 
-|![Paso1bBSVacio](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/BookStoreVacio.png)|
+|![book1c-backapagado](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/BookStoreVacio.png)|
 |:---:|
 |Figura 1: ejecución del front con el back apagado |
 
@@ -43,9 +43,11 @@ Ahora sí, si corre el back con el comando `npm start` verá que el BookStore mu
 
 ## La conexión a la base de datos desde el back
 
+### config.json
+
 Para conectar el back a la base de datos se comenzó por crear el archivo `config/config.json` 
 
-|![Paso1bBSVacio](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/BookStoreVacio.png)|
+|![book1c-configjson](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/BookStoreVacio.png)|
 |:---:|
 |Figura 2: archivo config.json |
 
@@ -59,15 +61,45 @@ Al mismo nivel que el `app.js`, se encuentran dos nuevos archivos (`config.js` y
 
 Este archivo hace uso de uno de los nuevos paquetes de esta iteración [nconf](https://www.npmjs.com/package/nconf). Este paquete se utiliza para reunir todos los aspectos de la configuración del back. En este caso, todos están en el archivo `config.json`.
 
-|![Paso1bBSVacio](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/BookStoreVacio.png)|
+|![book1c-configjs](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/BookStoreVacio.png)|
 |:---:|
 |Figura 3: archivo config.js |
 
 ### db.js
 
-El archivo 
+El archivo `db.js` hace uso del nuevo paquete `mysql` que facilita la comunicación con la base de datos, y crea y configura la conexión a partir de los parámetros definidos en el archivo `config.js`.
 
+|![book1c-dbjs](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/BookStoreVacio.png)|
+|:---:|
+|Figura 4: archivo db.js |
 
+### app.js
+
+Una vez creados estos archivos, se deben realizar modificaciones en el `app.js` para iniciar la conexión a la base de datos.
+
+Para ello, se deben importar los archivos `config.js` y `db.js`.
+
+Puede notar que la definición del puerto donde corre el back ya no está escrito en el `app.js`, sino que es el que se define en el `config.json` y se recupera a través del servidor de `conf`.
+
+|![book1c-dbjs](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/BookStoreVacio.png)|
+|:---:|
+|Figura 5: archivo app.js |
+
+La conexión a base de datos se inicia en el método `connectToDatabase`, que utiliza la conexión del `db.js`.
+
+### Los servicios
+
+Puede observar que los servicios ya no devuelven los archivos json de la carpeta assets, sino que utilizan la conexión del `db.js`.
+
+|![book1c-booksrv](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/BookStoreVacio.png)|
+|:---:|
+|Figura 6: books.srv.js |
+
+En la variable `query` se define la consulta que se va a realizar en la base de datos, y ésta se ejecuta por medio del método `db.connection.query` que recibe 3 parámetros (la petición, la lista de parámetros de la petición, la promesa que devolverá bien sea los datos o un error). Si se produce un error, se registra en el log y se devuelve al controlador un error. Si todo sale bien, se entrega al controlador los datos devueltos por la base de datos.
+
+** Explicación logger
+
+Para registrar los eventos del back, se utiliza el paquete `winston`
 
 
 
