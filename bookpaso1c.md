@@ -99,11 +99,29 @@ Deje las opciones seleccionadas por defecto para las primeras dos secciones:
 |:---:|
 |Figura 9: opción "Type and Networking" |
 
-Para la opción "Authentication method" CAMBIE la opción seleccionada a "Use Legacy Authentication Method"
+**Para la opción "Authentication method" CAMBIE la opción seleccionada a "Use Legacy Authentication Method"**
 
 |![book1c-mysqauthmet](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqauthmet.png)|
 |:---:|
 |Figura 9: opción "Authentication method" |
+
+Para efectos de simplicidad, en "Accounts and Roles" configure la contraseña como `admin`
+
+|![book1c-mysqaccounts](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqlaccounts.png)|
+|:---:|
+|Figura 10: opción "Accounts and Roles" |
+
+Haga click en next hasta que le pida ejecutar la configuración y ejecútela. Al final debería ver esto:
+
+|![book1c-mysqserverfin](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqlserverfin.png)|
+|:---:|
+|Figura 11: configuración de MySQL Server finalizada |
+
+Haga click en Finish y en Next. Al final se abrirá MySQL Workbench y ya tendrá una conexión por defecto.
+
+|![book1c-mysqlworkbench](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqlworkbench.png)|
+|:---:|
+|Figura 12: MySQL Workbench |
 
 Ahora sí, si corra el back con el comando `npm start` verá que el BookStore muestra los libros, autores y editoriales que contiene la base de datos que acaba de crear.
 
