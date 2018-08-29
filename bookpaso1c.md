@@ -95,7 +95,11 @@ Puede observar que los servicios ya no devuelven los archivos json de la carpeta
 |:---:|
 |Figura 6: books.srv.js |
 
-En la variable `query` se define la consulta que se va a realizar en la base de datos, y ésta se ejecuta por medio del método `db.connection.query` que recibe 3 parámetros (la petición, la lista de parámetros de la petición, la promesa que devolverá bien sea los datos o un error). Si se produce un error, se registra en el log y se devuelve al controlador un error. Si todo sale bien, se entrega al controlador los datos devueltos por la base de datos.
+En la variable `query` se define la consulta que se va a realizar en la base de datos, y ésta se ejecuta por medio del método `db.connection.query` que recibe 3 parámetros (la petición, la lista de parámetros de la petición, la promesa que devolverá bien sea los datos o un error). 
+
+Si se produce un error, se registra en el log y se devuelve al controlador un error. Para esto, se define un mensaje de error que el controlador enviará al front y que será mostrado al usuario (este proceso se explicará más adelante).
+
+Si todo sale bien, se entrega al controlador los datos devueltos por la base de datos.
 
 ## El log
 
@@ -123,7 +127,32 @@ Este logger se importa después desde cada uno de los servicios y se utilizan do
 |:---:|
 |Figura 9: log de errores |
 
+## Los mensajes de error en el front
 
+Para capturar los mensajes de error enviados desde el API REST y mostrarlos al usuario, se hace uso de `ngx-toastr`. Esta dependencia ha sido agregada y se importa tanto en el `app.module.ts` como en los componentes.
 
+|![book1c-handle](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-errorlog.png)|
+|:---:|
+|Figura 10: método de manejo de errores |
+
+Para capturar el error, en los servicios se ha agregado el método `handleError`, que es llamado por medio de un `catch` en las peticiones. El mensaje de error que se definió
+
+|![book1c-catch](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-errorlog.png)|
+|:---:|
+|Figura 11: captura de la excepción |
+
+De esta forma, si el servicio recibe un error del API REST, puede transmitírselo al componente para informar al usuario. 
+
+En el componente, la suscripción ha sido actualizada para manejar los errores. En caso de recibir uno, el componente utiliza `toastrService` para mostrárselo al usuario.
+
+|![book1c-toastr](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-handle.png)|
+|:---:|
+|Figura 12: captura del error en la componente |
+
+Puede probarlo modificando el back de modo que genere un error intencionalmente (por ejemplo cambiando el nombre de una tabla). En este caso, se hizo una modificación para que se produjera un error al intentar obtener la lista de autores. El mensaje que se le muestra al usuario se presenta a continuación:
+
+|![book1c-authorListError](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-errorinterface.png)|
+|:---:|
+|Figura 12: ejemplo de mensaje de error |
 
 
