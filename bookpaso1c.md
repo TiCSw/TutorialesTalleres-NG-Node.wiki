@@ -141,13 +141,17 @@ Para capturar el error, en los servicios se ha agregado el método `handleError`
 |:---:|
 |Figura 11: captura de la excepción |
 
-De esta forma, si el servicio recibe un error del API REST, puede transmitírselo al componente para informar al usuario. 
+De esta forma, si el servicio recibe un error del API REST, puede capturarlo en el `catch` y transmitírselo al componente para informar al usuario. 
+
+|![book1c-catch](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-catch.png)|
+|:---:|
+|Figura 12: envío del error del servicio al componente |
 
 En el componente, la suscripción ha sido actualizada para manejar los errores. En caso de recibir uno, el componente utiliza `toastrService` para mostrárselo al usuario.
 
-|![book1c-toastr](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-handle.png)|
+|![book1c-toastr](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-errcomponent.png)|
 |:---:|
-|Figura 12: captura del error en la componente |
+|Figura 13: captura del error en la componente |
 
 Puede probarlo modificando el back de modo que genere un error intencionalmente (por ejemplo cambiando el nombre de una tabla). En este caso, se hizo una modificación para que se produjera un error al intentar obtener la lista de autores. El mensaje que se le muestra al usuario se presenta a continuación:
 
