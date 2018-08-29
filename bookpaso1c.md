@@ -165,7 +165,7 @@ Para conectar el back a la base de datos se comenzó por crear el archivo `confi
 
 |![book1c-configjson](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-configjson.png)|
 |:---:|
-|Figura 2: archivo config.json |
+|Figura 18: archivo config.json |
 
 En él se registran los datos necesarios para comunicarse y acceder a la base de datos. Si al crear la base de datos usted la configuró con un nombre distinto, o con nombre de usuario/contraseña diferentes, debe actualizar este archivo para que el back pueda acceder a ella.
 
@@ -179,7 +179,7 @@ Este archivo hace uso de uno de los nuevos paquetes de esta iteración [nconf](h
 
 |![book1c-configjs](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-configjs.png)|
 |:---:|
-|Figura 3: archivo config.js |
+|Figura 19: archivo config.js |
 
 ### db.js
 
@@ -187,7 +187,7 @@ El archivo `db.js` hace uso del nuevo paquete `mysql` que facilita la comunicaci
 
 |![book1c-dbjs](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-dbjs.png)|
 |:---:|
-|Figura 4: archivo db.js |
+|Figura 20: archivo db.js |
 
 ### app.js
 
@@ -199,7 +199,7 @@ Puede notar que la definición del puerto donde corre el back ya no está escrit
 
 |![book1c-appjs](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-appjs.png)|
 |:---:|
-|Figura 5: archivo app.js |
+|Figura 21: archivo app.js |
 
 La conexión a base de datos se inicia en el método `connectToDatabase`, que utiliza la conexión del `db.js`.
 
@@ -209,7 +209,7 @@ Puede observar que los servicios ya no devuelven los archivos json de la carpeta
 
 |![book1c-booksrv](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-booksrv.png)|
 |:---:|
-|Figura 6: books.srv.js |
+|Figura 22: books.srv.js |
 
 En la variable `query` se define la consulta que se va a realizar en la base de datos, y ésta se ejecuta por medio del método `db.connection.query` que recibe 3 parámetros (la petición, la lista de parámetros de la petición, la promesa que devolverá bien sea los datos o un error). 
 
@@ -226,7 +226,7 @@ La configuración del log se define en el archivo `logger.js`.
 
 |![book1c-loggerjs](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-loggerjs.png)|
 |:---:|
-|Figura 7: logger.js |
+|Figura 23: logger.js |
 
 Se crea un logger que es por defecto de info, pero se definen dos transportes. Uno para un log combinado (donde se registrarán tanto los errores, como los logs de información) y otro exclusivo para errores. Estos archivos estarán ubicados en el directorio `logs`.
 
@@ -237,7 +237,7 @@ Este logger se importa después desde cada uno de los servicios y se utilizan do
 
 |![book1c-combinedlog](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-combinedlog.png)|
 |:---:|
-|Figura 8: log combinado |
+|Figura 24: log combinado |
 
 |![book1c-errorlog](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-errorlog.png)|
 |:---:|
@@ -249,30 +249,30 @@ Para capturar los mensajes de error enviados desde el API REST y mostrarlos al u
 
 |![book1c-handle](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-errorlog.png)|
 |:---:|
-|Figura 10: método de manejo de errores |
+|Figura 25: método de manejo de errores |
 
 Para capturar el error, en los servicios se ha agregado el método `handleError`, que es llamado por medio de un `catch` en las peticiones. El mensaje de error que se definió
 
 |![book1c-catch](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-errorlog.png)|
 |:---:|
-|Figura 11: captura de la excepción |
+|Figura 26: captura de la excepción |
 
 De esta forma, si el servicio recibe un error del API REST, puede capturarlo en el `catch` y transmitírselo al componente para informar al usuario. 
 
 |![book1c-catch](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-catch.png)|
 |:---:|
-|Figura 12: envío del error del servicio al componente |
+|Figura 27: envío del error del servicio al componente |
 
 En el componente, la suscripción ha sido actualizada para manejar los errores. En caso de recibir uno, el componente utiliza `toastrService` para mostrárselo al usuario.
 
 |![book1c-toastr](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-errcomponent.png)|
 |:---:|
-|Figura 13: captura del error en la componente |
+|Figura 28: captura del error en la componente |
 
 Puede probarlo modificando el back de modo que genere un error intencionalmente (por ejemplo cambiando el nombre de una tabla). En este caso, se hizo una modificación para que se produjera un error al intentar obtener la lista de autores. El mensaje que se le muestra al usuario se presenta a continuación:
 
 |![book1c-authorListError](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-errorinterface.png)|
 |:---:|
-|Figura 14: ejemplo de mensaje de error |
+|Figura 29: ejemplo de mensaje de error |
 
 
