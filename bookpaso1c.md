@@ -153,6 +153,6 @@ Puede probarlo modificando el back de modo que genere un error intencionalmente 
 
 |![book1c-authorListError](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-errorinterface.png)|
 |:---:|
-|Figura 12: ejemplo de mensaje de error |
+|Figura 13: ejemplo de mensaje de error |
 
 
