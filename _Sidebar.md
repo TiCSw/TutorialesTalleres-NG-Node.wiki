@@ -10,7 +10,7 @@
 * [Ejecutar BookStore](EjecutarBookStore) 
 * [Paso 1a: Listar libros, autores, editoriales (sin back)](frontbookpaso1)
 * [Paso 1b: Listar libros, autores, editoriales (con back sin BD)](bookpaso1b)
-* [Paso 1b: Listar libros, autores, editoriales (con back con BD)](bookpaso1c)
+* [Paso 1c: Listar libros, autores, editoriales (con back con BD)](bookpaso1c)
 
 ## Taller Sports
 
