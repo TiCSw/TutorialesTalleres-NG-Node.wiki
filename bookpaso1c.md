@@ -37,7 +37,30 @@ Actualice la instalación de paquetes con:
 
 No corra aún el back. Primero es necesario configurar la base de datos `mysql` del proyecto.
 
-** Explicación mysql
+## Configuración de MySQL
+
+La máquina virtual no tiene instalado MySQL. Usted deberá realizar la instalación.
+
+Primero deberá instalar Visual C++. Descárguelo aquí: [https://www.microsoft.com/en-us/download/details.aspx?id=48145](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
+
+Descargue la versión `vc_redist.x64.exe`. Ejecute el instalador y siga las instrucciones.
+
+Luego deberá instalar MySQL Workbench. La descarga la puede realizar aquí: [https://www.mysql.com/products/workbench/](https://www.mysql.com/products/workbench/)
+
+Tendrá que registrarse o usar su cuenta de Oracle para poder realizar la descarga. 
+
+Cuando haya descargado el instalador, ejecútelo y siga las instrucciones.
+
+Finalmente, deberá instalar MySQL Server. Para ello, descargue MySQL Installer aquí: [https://dev.mysql.com/downloads/mysql/](https://dev.mysql.com/downloads/mysql/)
+
+
+Volver a mysql workbench Instalación completa
+
+mysqlserver
+
+Abra MySQL Workbench
+
+
 
 Ahora sí, si corre el back con el comando `npm start` verá que el BookStore muestra los libros, autores y editoriales que contiene la base de datos que acaba de crear.
 
