@@ -83,6 +83,27 @@ Siga los pasos hasta que se instalen los productos:
 |:---:|
 |Figura 6: productos instalados |
 
+El instalador le dirá que puede configurar MySQL Server:
+
+|![book1c-mysqconfigure](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqconfigure.png)|
+|:---:|
+|Figura 7: configuración de MySQL Server |
+
+Deje las opciones seleccionadas por defecto para las primeras dos secciones:
+
+|![book1c-mysqgrouprep](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqgrouprep.png)|
+|:---:|
+|Figura 8: opción "Group replication" |
+
+|![book1c-mysqtypenet](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqtypenet.png)|
+|:---:|
+|Figura 9: opción "Type and Networking" |
+
+Para la opción "Authentication method" CAMBIE la opción seleccionada a "Use Legacy Authentication Method"
+
+|![book1c-mysqauthmet](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqauthmet.png)|
+|:---:|
+|Figura 9: opción "Authentication method" |
 
 Ahora sí, si corra el back con el comando `npm start` verá que el BookStore muestra los libros, autores y editoriales que contiene la base de datos que acaba de crear.
 
