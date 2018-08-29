@@ -28,12 +28,17 @@ Para comenzar, desde el Terminal en Visual Studio Code ejecute el siguiente coma
 
 `git checkout -f paso-1a`
 
+El terminal de Visual Studio Code no reconoce por defecto los comando ng, debe ejecutar primero:
+
+`npm link @angular/cli` 
+
+Instale las dependencias del front:
+
+`npm install` 
+
 Finalmente, para ejecutar la aplicación ejecute el siguiente comando:
 
 `ng serve`
-
-**Importante:** si el terminal de Visual Studio Code no reconoce el comando ng, debe ejecutar primero:
-`npm link @angular/cli` (es probable que deba ejecutar este comando como administrador `sudo npm link @angular/cli`
 
 |![ngservevisual.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ngserve.png)|
 |:---:|
