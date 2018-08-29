@@ -117,11 +117,13 @@ Haga click en next hasta que le pida ejecutar la configuración y ejecútela. Al
 |:---:|
 |Figura 11: configuración de MySQL Server finalizada |
 
-Haga click en Finish y en Next. Al final se abrirá MySQL Workbench y ya tendrá una conexión por defecto.
+Haga click en Finish y en Next. Al final se abrirá MySQL Workbench.
 
 |![book1c-mysqlworkbench](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqlworkbench.png)|
 |:---:|
 |Figura 12: MySQL Workbench |
+
+Ingrese por esa conexión
 
 Ahora sí, si corra el back con el comando `npm start` verá que el BookStore muestra los libros, autores y editoriales que contiene la base de datos que acaba de crear.
 
