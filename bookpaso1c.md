@@ -59,7 +59,7 @@ Para instalar MySQL Server y MySQL Workbench, primero deberá instalar MySQL Ins
 
 Descargue el instalador y ejecútelo.
 
-Al abrirlo, haga click en add:
+Al abrirlo, haga click en `add`:
 
 |![book1c-mysqlinsadd](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqlinsadd.png)|
 |:---:|
