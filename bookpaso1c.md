@@ -65,7 +65,7 @@ Al abrirlo, haga click en add:
 |:---:|
 |Figura 4: seleccione add para realizar las instalaciones |
 
-Luego, seleccione la opción custom:
+Luego, seleccione la opción `custom`:
 
 |![book1c-mysqlinscustom](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqlcustom.png)|
 |:---:|
