@@ -137,7 +137,7 @@ Haga click en la conexión que acaba de crear, ingrese la contraseña `admin` y 
 
 Ahora, deberá crear e importar la base de datos que está en el dump en la carpeta `assets` del back. Para ello, en la barra lateral, haga click en `Data Import/Restore`.
 
-**Seleccione la opción para importar desde un archivo, seleccione el dump en la carpeta `assets` del back y haga click en `new` junto a la base de datos y nombrela `bookstore`.**
+**Seleccione la opción para importar desde un archivo, ubique el dump en la carpeta `assets` del back y haga click en `new` junto a la base de datos. Llámela `bookstore`.**
 
 |![book1c-import1](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-import.png)|
 |:---:|
