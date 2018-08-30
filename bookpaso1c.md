@@ -129,7 +129,7 @@ Cree una nueva conexión, lo único que debe asignar es el nombre (no importa cu
 |:---:|
 |Figura 13: creación de una conexión en MySQL Workbench |
 
-Haga click en la conexión luego de creada, ingrese la contraseña `admin` y conéctese:
+Haga click en la conexión que acaba de crear, ingrese la contraseña `admin` y conéctese:
 
 |![book1c-con](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-wbcon.png)|
 |:---:|
