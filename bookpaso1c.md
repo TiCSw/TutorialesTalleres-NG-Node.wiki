@@ -89,7 +89,7 @@ El instalador le dirá que puede configurar MySQL Server:
 |:---:|
 |Figura 7: configuración de MySQL Server |
 
-Deje las opciones seleccionadas por defecto para las primeras dos secciones:
+No cambie las opciones seleccionadas por defecto para las primeras dos secciones:
 
 |![book1c-mysqgrouprep](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-mysqgrouprep.png)|
 |:---:|
