@@ -113,6 +113,8 @@ Los nuevos componentes fueron creados a través del CLI de Angular con los coman
 
 ### Detalles de un libro
 
+#### La nueva ruta
+
 Para mostrar los detalles de un libro, se agregó una nueva ruta al router.
 
 |![book2-bookdetailroute](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-routebookdetail.png)|
@@ -125,8 +127,44 @@ En ella se especifica que:
 
 Para obligar que en una misma URL siempre se vuelva a cargar el componente, se debe hacer una especificación al RouterModule:
 
+`{onSameUrlNavigation: 'reload'}`
+
 |![book2-onsameroute](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-onsameurl.png)|
 |:---:|
 |Figura 11: especificación en el router para forzar que el componente sea cargado cada vez que se accede a la URL |
 
 Sin esta especificación, si por ejemplo, usted hiciera click en uno de los "Otros libros" en la sección inferior de los detalle de un libro, la visualización no cambiaría. Esto porque por defecto, el componente no volvería a inicializarse y esto es necesario para que busque los detalles del nuevo libro.
+
+#### El nuevo componente
+
+Este componente presenta varios cambios con respecto a los componentes que fueron implementados en el paso 1.
+
+Fíjese en la definición del componente y en su constructor:
+
+|![book2-bookdetailconstructor](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-onsameurl.png)|
+|:---:|
+|Figura 12: constructor del book-detail.component.ts |
+
+Se pueden observar 3 nuevos elementos o cambios con respecto a lo que se había hecho en el paso 1:
+
+1. El componente implemente `OnDestroy`.
+2. Dos nuevos parámetros para el constructor (la ruta de tipo ActivatedRoute y el router router de tipo Router)
+3. Una suscripción de navegación (`navigationSubscription`) que permite conocer cuándo se debe refrescar el componente.
+
+Esta suscripción es destruida cuando hay un cambio de controlador a través del método `ngOnDestoy`.
+
+|![book2-oninitondestroy](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-onsameurl.png)|
+|:---:|
+|Figura 13: ngOnInit() y ngOnDestroy() book-detail.component.ts |
+
+El método `ngOnInit` también es más complejo que en los casos anteriores:
+
+* A través de `+this.route.snapshot.paramMap.get('id');` se obtiene el id del libro que está en la URL.
+* Una vez identificado el id, éste se guarda en la variable `book_id`. La función `getBook()` lo utiliza para pasarlo por parámetro al servicio.
+* La función `getAllBooks()` trae todos los libros y los guarda en la variable `other_books`. De esa lista se elimina el libro cuyos detalles se están mostrando, y se pasa por parámetro al `BookSidebarComponent` (el componente compartido).
+
+ 
+
+
+
+
