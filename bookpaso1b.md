@@ -132,7 +132,7 @@ Nota: para más información sobre los [códigos de estado](https://www.restapit
 
 ### Los servicios
 
-Estos están ubicados en el directorio `/app/services` y se nombran de acuerdo a `nombre.srv.js`.
+Estos están ubicados en el directorio `/app/services` y se nombran de acuerdo con `nombre.srv.js`.
 
 Los servicios se encargan de la lógica y la persistencia, es decir de realizar las operaciones en la base de datos y de devolver a los controladores los resultados de estas.
 
@@ -144,7 +144,7 @@ La estructura básica se muestra en esta imagen:
 
 Los servicios definen métodos que reciben típicamente los parámetros que necesitan para las búsquedas en la base de datos y dos promesas `success` y `error` que se encargarán de informar al controlador si hubo o no problemas con los `queries` en la base de datos.
 
-Para efectos de simplicidad en este paso, aún no se cuenta con una base de datos, sino que la lista de libros que retorna el servicio es el mismo archivo .json que en el `paso-1a` se obtenía directamente en los servicios del proyecto del front.
+Para efectos de simplicidad en este paso, aún no se cuenta con una base de datos, sino que la lista de libros que retorna el servicio es el mismo archivo `.json` que en el `paso-1a` se obtenía directamente en los servicios del proyecto del front.
 
 ## Conexión del front y el back
 
