@@ -12,7 +12,7 @@ Deberá realizar el checkout tanto del proyecto del front como del back.
 
 Ejecute en cada directorio los comandos:
 
-`git fecth`
+`git fetch`
 
 `git checkout paso-2`
 
