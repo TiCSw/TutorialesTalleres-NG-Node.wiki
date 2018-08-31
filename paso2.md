@@ -167,7 +167,9 @@ El método `ngOnInit` también es más complejo que en los casos anteriores:
 |:---:|
 |Figura 14: funciones getBook() y getAllBooks() |
 
- 
+Los componentes `EditorialDetailComponent` y `AuthorDetailComponent` funcionan de la misma manera. 
+
+Obtienen el id del autor o de la editorial de la ruta, y utilizan los servicios correspondientes para obtener los detalles y los libros a mostrar en el componente compartido (los libros publicados por el autor, o los libros publicados por la editorial). 
 
 
 
