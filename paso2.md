@@ -30,15 +30,15 @@ Acceda a `localhost:4200` y verá los cambios.
 
 ## Los nuevos requerimientos
 
-|![book2-detalleautor](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-backapagado.png)|
+|![book2-detalleautor](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-detalleautor.png)|
 |:---:|
 |Figura 1: el detalle de un autor |
 
-|![book2-detallelibro](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-backapagado.png)|
+|![book2-detallelibro](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-detallelibro.png)|
 |:---:|
 |Figura 2: el detalle de un libro |
 
-|![book2-detalleeditorial](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-backapagado.png)|
+|![book2-detalleeditorial](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-detalleeditorial.png)|
 |:---:|
 |Figura 3: el detalle de una editorial |
 
@@ -46,7 +46,7 @@ Acceda a `localhost:4200` y verá los cambios.
 
 Podrá darse cuenta que el html del componente `BookListComponent` ha cambiado:
 
-|![book2-booklistcomponent](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book1c-backapagado.png)|
+|![book2-booklistcomponent](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-booklistcomponent.png)|
 |:---:|
 |Figura 4: book-list.component.html |
 
