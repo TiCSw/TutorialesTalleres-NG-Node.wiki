@@ -141,7 +141,7 @@ Este componente presenta varios cambios con respecto a los componentes que fuero
 
 Fíjese en la definición del componente y en su constructor:
 
-|![book2-bookdetailconstructor](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-onsameurl.png)|
+|![book2-bookdetailconstructor](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-bookdetailconstuctor.png)|
 |:---:|
 |Figura 12: constructor del book-detail.component.ts |
 
@@ -153,7 +153,7 @@ Se pueden observar 3 nuevos elementos o cambios con respecto a lo que se había 
 
 Esta suscripción es destruida cuando hay un cambio de controlador a través del método `ngOnDestoy`.
 
-|![book2-oninitondestroy](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-onsameurl.png)|
+|![book2-oninitondestroy](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-oninitondestroy.png)|
 |:---:|
 |Figura 13: ngOnInit() y ngOnDestroy() book-detail.component.ts |
 
@@ -162,6 +162,10 @@ El método `ngOnInit` también es más complejo que en los casos anteriores:
 * A través de `+this.route.snapshot.paramMap.get('id');` se obtiene el id del libro que está en la URL.
 * Una vez identificado el id, éste se guarda en la variable `book_id`. La función `getBook()` lo utiliza para pasarlo por parámetro al servicio.
 * La función `getAllBooks()` trae todos los libros y los guarda en la variable `other_books`. De esa lista se elimina el libro cuyos detalles se están mostrando, y se pasa por parámetro al `BookSidebarComponent` (el componente compartido).
+
+|![book2-bookdetailconstructor](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-getbooksgetall.png)|
+|:---:|
+|Figura 14: funciones getBook() y getAllBooks() |
 
  
 
