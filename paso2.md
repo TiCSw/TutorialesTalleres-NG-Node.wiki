@@ -14,7 +14,7 @@ Ejecute en cada directorio los comandos:
 
 `git fecth`
 
-`git checkout -f paso-2`
+`git checkout paso-2`
 
 `npm install`
 
