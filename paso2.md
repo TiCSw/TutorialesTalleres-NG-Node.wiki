@@ -64,7 +64,7 @@ Para poder utilizar un componente que hace parte de otro módulo, el módulo del
 
 Esto quiere decir que deberá importar el módulo `SharedModule` en los demás módulos (incluyendo el `AppModule`) para que los demás componentes puedan usarlo.
 
-|![book2-sharedstructure](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-sharedstructure.png)|
+|![book2-sharedstructure](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-importshare.png)|
 |:---:|
 |Figura 6: `BookModule` importa `SharedModule` |
 
