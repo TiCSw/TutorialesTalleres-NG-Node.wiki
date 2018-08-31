@@ -13,7 +13,9 @@ Deberá realizar el checkout tanto del proyecto del front como del back.
 Ejecute en cada directorio los comandos:
 
 `git fecth`
+
 `git checkout -f paso-2`
+
 `npm install`
 
 Luego, ejecute el back con:
