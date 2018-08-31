@@ -58,6 +58,27 @@ Este componente se encuentra en el nuevo módulo de componentes compartidos (`Sh
 |:---:|
 |Figura 5: el módulo `SharedModule` |
 
+### ¿Cómo funciona un componente compartido?
+
+Para poder utilizar un componente que hace parte de otro módulo, el módulo del `componente padre` debe importar el módulo que contiene el `componente hijo`.
+
+Esto quiere decir que deberá importar el módulo `SharedModule` en los demás módulos (incluyendo el `AppModule`) para que los demás componentes puedan usarlo.
+
+|![book2-sharedstructure](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-sharedstructure.png)|
+|:---:|
+|Figura 6: `BookModule` importa `SharedModule` |
+
+Una vez importado el módulo, basta con hacer uso de la directiva del `componente compartido` para incluirlo en cualquier otro componente.
+
+### ¿Cómo pasar parámetros al componente compartido?
+
+En esta nueva iteración, el componente compartido es utilizado 4 veces:
+
+* En el `BookListComponent` (la lista de todos los libros del paso 1)
+
+
+
+
 
 
 
