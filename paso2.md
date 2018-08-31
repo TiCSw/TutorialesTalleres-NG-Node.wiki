@@ -50,7 +50,13 @@ Podrá darse cuenta que el html del componente `BookListComponent` ha cambiado:
 |:---:|
 |Figura 4: book-list.component.html |
 
+Esto se debe a que un nuevo componente genérico para mostrar una lista de libros cualquiera fue creado (`book-sidebar`).
 
+Este componente se encuentra en el nuevo módulo de componentes compartidos (`SharedModule`).
+
+|![book2-sharedstructure](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-sharedstructure.png)|
+|:---:|
+|Figura 5: el módulo `SharedModule` |
 
 
 
