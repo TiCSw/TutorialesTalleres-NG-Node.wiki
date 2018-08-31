@@ -163,7 +163,7 @@ El método `ngOnInit` también es más complejo que en los casos anteriores:
 * Una vez identificado el id, éste se guarda en la variable `book_id`. La función `getBook()` lo utiliza para pasarlo por parámetro al servicio.
 * La función `getAllBooks()` trae todos los libros y los guarda en la variable `other_books`. De esa lista se elimina el libro cuyos detalles se están mostrando, y se pasa por parámetro al `BookSidebarComponent` (el componente compartido).
 
-|![book2-bookdetailconstructor](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-getbooksgetall.png)|
+|![book2-bookdetailconstructor](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-getBook.png)|
 |:---:|
 |Figura 14: funciones getBook() y getAllBooks() |
 
