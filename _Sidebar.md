@@ -11,6 +11,7 @@
 * [Paso 1a: listar libros, autores, editoriales (sin back)](frontbookpaso1)
 * [Paso 1b: listar libros, autores, editoriales (con back sin BD)](bookpaso1b)
 * [Paso 1c: listar libros, autores, editoriales (con back con BD)](bookpaso1c)
+* [Paso 2:  Detalle elementos varios componentes](paso2)
 
 ## Taller Sports
 
