@@ -1,8 +1,8 @@
 # Ejemplo Book NG Paso 1
 
-Angular es un framework para desarrollar aplicaciones web de una sola página \(Single Page applications\) en _typescript_. Una aplicación web en Angular está conformada por un conjunto de componentes donde cada uno representa una interacción concreta del usuario con la aplicación. Por ejemplo un componente que despliegue una galería de fotos, o una lista de elementos que se pueden seleccionar, una forma para ingresar información etc.
+Angular es un framework para desarrollar aplicaciones web de una sola página \(Single Page applications\) en _typescript_. Una aplicación web en Angular está conformada por un conjunto de componentes donde cada uno representa una interacción concreta del usuario con la aplicación. Por ejemplo, un componente que despliegue una galería de fotos, o una lista de elementos que se pueden seleccionar, una forma para ingresar información etc.
 
-Los componentes de Angular pueden agruparse en _Módulos_. Una aplicación Angular tendrá módulos, componentes y servicios que son responsables por la funcionalidad especifica de la aplicación como por ejemplo invocar el backend, traer información de una cookies etc.
+Los componentes de Angular pueden agruparse en _Módulos_. Una aplicación Angular tendrá módulos, componentes y servicios que son responsables por la funcionalidad específica de la aplicación como por ejemplo invocar el backend, traer información de una cookie, etc.
 
 Vamos a ir desarrollando el ejemplo de Book paso por paso introduciendo conceptos nuevos cada vez.
 
@@ -60,7 +60,7 @@ En las siguientes secciones vamos a explicar los elementos de la aplicación que
 
 ## Servicios
 
-Los servicios son los elementos de la aplicación que encargan de comunicar a los componentes con el `back` de la aplicación. Es decir que a través de ellos, los componentes reciben aquello que van a mostrar, o realizan las transacciones.
+Los servicios son los elementos de la aplicación que se encargan de comunicar a los componentes con el `back` de la aplicación. Es decir, que a través de ellos, los componentes reciben aquello que van a mostrar, o realizan las transacciones.
 
 A continuación se muestra el código del servicio `BookService`:
 
@@ -70,7 +70,7 @@ A continuación se muestra el código del servicio `BookService`:
 
 El servicio importa el marcador `Injectable` (que le sirve a Angular para identificar que es una clase disponible para creación e instanciación) y una instacia de `Observable`.
 
-Este último facilita la transmisión de datos de los servicios a los componentes, por medio de una `suscripción` con el servicio (a través del método suscribe). Esa suscripción se convierte en el canal por el que llegan los datos al componente de manera asíncrona (https://angular.io/guide/observables). 
+Este último facilita la transmisión de datos de los servicios a los componentes, por medio de una `suscripción` con el servicio (a través del método subscribe). Esa subscripción se convierte en el canal por el que llegan los datos al componente de manera asíncrona (https://angular.io/guide/observables). 
 
 Para efectos de este `paso 1a`, los servicios no conectan con un verdadero back. Lo que en el `paso 1b` se convertirá en la dirección del `back`, en este caso es la dirección de los jsons en local (`API_URL` + `books` || `authors` || `editorials`) que contienen las listas de autores, libros y editoriales. Estos jsons están ubicados en la carpeta `assets`.
 
@@ -98,7 +98,7 @@ Los demás módulos deben importar el `AppRoutingModule` para utilizar bien sea 
 
 Angular cuenta con paquetes de pruebas que se encuentran en la librería `@angular/core/testing`. Las pruebas que se pueden realizar con esos paquetes varían desde pruebas unitarias, hasta pruebas más interesantes de interfaz.
 
-La arquitectura de estas pruebas se muestra en un diagrama simplificado (no incluye las pruebas del componente `EditorialListComponent`) a continuación:
+La arquitectura de estas pruebas se muestra en un diagrama simplificado a continuación (no incluye las pruebas del componente `EditorialListComponent`):
 
 |![Paso1-PruebasBook.png](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/EstructuraPruebasPaso1.png)|
 |:---:|
