@@ -75,7 +75,35 @@ Una vez importado el módulo, basta con hacer uso de la directiva del `component
 En esta nueva iteración, el componente compartido es utilizado 4 veces:
 
 * En el `BookListComponent` (la lista de todos los libros del paso 1)
+* En el `BookDetailComponent` (nuevo componente)
+* En el `AuthorDetailComponent` (nuevo componente)
+* En el `EditorialDetailComponent` (nuevo componente)
 
+Sin embargo, la ventaja del componente compartido es que no se debe agregar una lista diferente en cada uno de esos componentes, sino que se puede utilizar la lista genérica y pasarle por parámetro los libros a mostrar.
+
+Esto se logra así:
+
+1. La lista de libros en el componente compartido es de tipo `@Input`
+
+|![book2-input](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-input.png)|
+|:---:|
+|Figura 7: el parámetro Books en el componente compartido |
+
+2. El componente padre se encarga de pedir los libros que necesita, y se los pasa por parámetro al componente compartido.
+
+Por ejemplo, el `BookListComponent` pide todos los libros al `BookService` y los guarda en la variable `books`.
+
+|![book2-booklistcomponentts](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-booklistcomponentts.png)|
+|:---:|
+|Figura 8: book-list.component.ts |
+
+En el HTML, en el tag de la directiva del componente compartido, entre [] se escribe el nombre del @Input y se define que sea igual que la variable que contiene los libros:
+
+`<app-book-sidebar [books]="books"></app-book-sidebar>`
+
+|![book2-booklistcomponent](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-booklistcomponent.png)|
+|:---:|
+|Figura 4: book-list.component.html |
 
 
 
