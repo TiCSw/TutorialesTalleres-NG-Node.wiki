@@ -103,10 +103,30 @@ En el HTML, en el tag de la directiva del componente compartido, entre [] se esc
 
 |![book2-booklistcomponent](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-booklistcomponent.png)|
 |:---:|
-|Figura 4: book-list.component.html |
+|Figura 9: book-list.component.html |
 
+## Los nuevos componentes
 
+Los nuevos componentes fueron creados a través del CLI de Angular con los comandos:
 
+`ng generate component nombre-del-nuevo-componente`
 
+### Detalles de un libro
 
+Para mostrar los detalles de un libro, se agregó una nueva ruta al router.
 
+|![book2-bookdetailroute](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-routebookdetail.png)|
+|:---:|
+|Figura 10: nueva ruta para ver los detalles de un libro |
+
+En ella se especifica que:
+
+* La ruta "/books/:id" es atendida por el `BookDetailComponent`
+
+Para obligar que en una misma URL siempre se vuelva a cargar el componente, se debe hacer una especificación al RouterModule:
+
+|![book2-onsameroute](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book2-onsameurl.png)|
+|:---:|
+|Figura 11: especificación en el router para forzar que el componente sea cargado cada vez que se accede a la URL |
+
+Sin esta especificación, si por ejemplo, usted hiciera click en uno de los "Otros libros" en la sección inferior de los detalle de un libro, la visualización no cambiaría. Esto porque por defecto, el componente no volvería a inicializarse y esto es necesario para que busque los detalles del nuevo libro.
