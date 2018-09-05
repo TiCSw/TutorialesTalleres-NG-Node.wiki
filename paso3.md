@@ -131,4 +131,30 @@ Puede observar también que para que la paginación funcione, se debe agregar la
 
 En ella se define que el cambio de una página dependerá de la variable `page`.
 
+## Los cambios en el Back
 
+Para obtener las críticas de un libro, el componente `BookReviewListComponent` tiene la función `getReviews()`:
+
+|![book3-componentgetreviews](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-componentgetreviews.png)|
+|:---:|
+|Figura 8: getReviews() - book-review-list.component.ts |
+
+Esta función llama a `BookService` para traer la lista de críticas del libro.
+
+El servicio a su vez, recibe por parámetro el id del libro y se conecta con el API REST para hacer la petición:
+
+|![book3-bookservices](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-bookservice.png)|
+|:---:|
+|Figura 8: getReviews(bookId) - book.service.ts |
+
+Para ello, en el proyecto del `back` se agregó una ruta el controlador `books.ctrl.js` para recibir y tratar la petición:
+
+|![book3-booksctrl](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-bookscrontroller.png)|
+|:---:|
+|Figura 9: ruta '/books/:bookId/reviews' - books.ctrl.js - API REST |
+
+Y la implementación de la lógica de la petición en el servicio `books.srv.js`:
+
+|![book3-booksbacksrv](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-booksbackservice.png)|
+|:---:|
+|Figura 10: getReviews - books.srv.js - API REST |
