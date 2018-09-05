@@ -179,7 +179,7 @@ Para ello se modificó el componente compartido `BookSidebarComponent`.
 
 Como puede observar, al código html del componente se le agregaron dos botones. Uno para avanzar y otro para retroceder. 
 
-|![book3-booklist2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-booksbackservice.png)|
+|![book3-booklist2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-booklist2.png)|
 |:---:|
 |Figura 14: paginación de la galería de libros |
 
@@ -187,13 +187,17 @@ Para paginar efectivamente, en el componente se creó una lista adicional que co
 
 El componente ahora incorpora nuevas funciones para la paginación.
 
+|![book3-paginationbooklist](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-paginationbooklist.png)|
+|:---:|
+|Figura 15: las funciones para la paginación de la galería de libros - book-sidebar.component.ts |
+
 En primer lugar, al inicializarse incluye únicamente máximo los primeros 5 elementos de la lista de libros que recibe en el `@Input`. Ese máximo está controlado por el atributo `maxPerPage` que se definió como 5. 
 
 Si la lista completa de libros tiene contiene más de 5, el componente activa la visualización del botón avanzar por medio del atributo booleano `showRight`. Este atributo determina si el botón se muestra o no, pues como puede observar en el código html, el tag del botón incluye un `*ngIf`:
 
-`<a id="next-item-button" (click)="nextBook()" _*ngIf="showRight"_><i class="fa fa-angle-right fa-4x"></i></a>`
+`<a id="next-item-button" (click)="nextBook()" *ngIf="showRight"><i class="fa fa-angle-right fa-4x"></i></a>`
 
-
+Las funciones `nextBook()` y `previousBook()` son las que se encargan de actualizar la lista a mostrar, y de agregar/eliminar los libros de los extremos según corresponda. Cada vez que un cambio se produce, se valida si los botones se deben mostrar o no (los casos extremos) en la función `hideShowButtons()`.
 
 Este componente también implementa ahora `OnChanges` para actualizar la visualización cada vez que se produce un cambio en la lista de libros a mostrar (cuando un usuario retrocede o avanza en la lista).
 
