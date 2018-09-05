@@ -91,4 +91,40 @@ Para utilizarla correctamente, se debe definir que el componente implementa `OnC
 |:---:|
 |Figura 6: OnChanges |
 
+En este caso, la función `ngOnChanges` indica que se debe reinicializar el componente cada vez que un `change: SimpleChange` se produce.
+
+La función `ngOnInit` inicializa la lista de críticas en una lista vacía, define que la página de las críticas es 1 y el número máximo de críticas por página.
+
+|![book3-oninit](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-reviewOnInit.png)|
+|:---:|
+|Figura 6: OnInit |
+
+### La paginación
+
+Como puede observar, la lista de críticas está paginada. Esto porque llegará un momento en el que el libro tenga muchas críticas, de modo que no podrán presentarse todas al mismo tiempo.
+
+El paquete que se utiliza para ello es [ngx-pagination](https://www.npmjs.com/package/ngx-pagination). Para poder utilizarlo, se debió primero instalar la dependencia por medio del comando `npm install ngx-pagination --save`, y luego importar el módulo en el `AppModule` para que todos los otros módulos lo puedan utilizar.
+
+|![book3-appmodule](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-appmodule.png)|
+|:---:|
+|Figura 7: el paquete de paginación importado en el módulo principal AppModule |
+
+Este define una estructura básica para paginar los elementos en una lista. TypeScript permite mostrar listas utilizando `*ngFor`, para paginar basta con agregar los parámetros de paginación al `*ngFor`. Por ejemplo:
+
+`*ngFor="let item of collection | paginate: { itemsPerPage: 10, currentPage: p }"`
+
+En nuestro caso, podrá observar que en `book-review-list.component.html`, el `*ngFor` se definió como:
+
+*ngFor="let review of reviews | paginate: { itemsPerPage: itemsPerPage, currentPage: page }"
+
+|![book3-bookreviewlisthtml](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-bookreviewlisthtml.png)|
+|:---:|
+|Figura 8: book-review-list.component.html |
+
+El atributo `itemsPerPage` define cuántas críticas puede haber por página, mientras que `page` lleva la cuenta de la página actual. Ambos atributos son inicializados en la función `ngOnInit`. 
+
+**Nota:** si a futuro espera que el usuario pueda elegir cuántos items ver en una página, es importante que desde el principio define que `itemsPerPage` va a depender de una variable, y no un número cerrado como en el ejemplo básico de la documentación de `ngx-pagination`.
+
+
+
 
