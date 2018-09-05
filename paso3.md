@@ -3,8 +3,8 @@
 Los requerimientos de este nuevo paso son los siguientes:
 
 1. Ver las críticas de un libro
-2. Paginar la galería de libros
-3. Paginar la lista de críticas
+2. Paginar la lista de críticas
+3. Paginar la galería de libros
 
 Además de eso, se explicarán ciertos cambios en la interfaz.
 
