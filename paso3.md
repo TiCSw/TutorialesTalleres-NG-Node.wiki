@@ -170,3 +170,30 @@ Y la implementación de la lógica de la petición en el servicio `books.srv.js`
 |![book3-booksbacksrv](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-booksbackservice.png)|
 |:---:|
 |Figura 13: getReviews - books.srv.js - API REST |
+
+## La paginación de la galería de libros
+
+Mientras que la solución propuesta por `ngx-pagination` se adapta a las necesidades para la paginación de las críticas de un libro, se prefirió implementar una paginación diferente para la galería de libros con el fin de hacer la visualización más agradable.
+
+Para ello se modificó el componente compartido `BookSidebarComponent`. 
+
+Como puede observar, al código html del componente se le agregaron dos botones. Uno para avanzar y otro para retroceder. 
+
+|![book3-booklist2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-booksbackservice.png)|
+|:---:|
+|Figura 14: paginación de la galería de libros |
+
+Para paginar efectivamente, en el componente se creó una lista adicional que contiene los 5 libros que se presentan al usuario en determinado momento. Esta lista es la que se utiliza en el `*ngFor` del código html del componente.
+
+El componente ahora incorpora nuevas funciones para la paginación.
+
+En primer lugar, al inicializarse incluye únicamente máximo los primeros 5 elementos de la lista de libros que recibe en el `@Input`. Ese máximo está controlado por el atributo `maxPerPage` que se definió como 5. 
+
+Si la lista completa de libros tiene contiene más de 5, el componente activa la visualización del botón avanzar por medio del atributo booleano `showRight`. Este atributo determina si el botón se muestra o no, pues como puede observar en el código html, el tag del botón incluye un `*ngIf`:
+
+`<a id="next-item-button" (click)="nextBook()" ***ngIf="showRight"**><i class="fa fa-angle-right fa-4x"></i></a>`
+
+
+
+Este componente también implementa ahora `OnChanges` para actualizar la visualización cada vez que se produce un cambio en la lista de libros a mostrar (cuando un usuario retrocede o avanza en la lista).
+
