@@ -115,7 +115,7 @@ Este define una estructura básica para paginar los elementos en una lista. Type
 
 En nuestro caso, podrá observar que en `book-review-list.component.html`, el `*ngFor` se definió como:
 
-*ngFor="let review of reviews | paginate: { itemsPerPage: itemsPerPage, currentPage: page }"
+`*ngFor="let review of reviews | paginate: { itemsPerPage: itemsPerPage, currentPage: page }"`
 
 |![book3-bookreviewlisthtml](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-bookreviewlisthtml.png)|
 |:---:|
