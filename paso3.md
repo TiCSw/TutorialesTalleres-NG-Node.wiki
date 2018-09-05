@@ -191,7 +191,7 @@ En primer lugar, al inicializarse incluye únicamente máximo los primeros 5 ele
 
 Si la lista completa de libros tiene contiene más de 5, el componente activa la visualización del botón avanzar por medio del atributo booleano `showRight`. Este atributo determina si el botón se muestra o no, pues como puede observar en el código html, el tag del botón incluye un `*ngIf`:
 
-`<a id="next-item-button" (click)="nextBook()" ***ngIf="showRight"**><i class="fa fa-angle-right fa-4x"></i></a>`
+`<a id="next-item-button" (click)="nextBook()" _*ngIf="showRight"_><i class="fa fa-angle-right fa-4x"></i></a>`
 
 
 
