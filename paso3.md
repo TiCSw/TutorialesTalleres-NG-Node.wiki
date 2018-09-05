@@ -6,7 +6,10 @@ Los requerimientos de este nuevo paso son los siguientes:
 2. Paginar la lista de críticas
 3. Paginar la galería de libros
 
-Además de eso, se explicarán ciertos cambios en la interfaz.
+Además de eso, se explicarán ciertos cambios en la interfaz:
+
+1. Una nueva barra de navegación
+2. Un nuevo `footer`
 
 ## Checkout del paso 3
 
@@ -205,3 +208,8 @@ Este componente también implementa ahora `OnChanges` para actualizar la visuali
 
 La función `ngOnChanges` es simple. Cada vez que hay un cambio, se desactivan los botones para avanzar y retroceder y se llama la función `initializeList()` para que cree una nueva lista a mostrar, basada en la nueva lista de libros que recibe como `@Input`.
 
+## Los cambios en la interfaz
+
+### La nueva barra de navegación
+
+### El nuevo footer
