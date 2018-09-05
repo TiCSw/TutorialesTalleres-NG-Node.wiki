@@ -143,7 +143,7 @@ Cada opción se utiliza de acuerdo con criterios diferentes:
 
 Para este ejemplo, la opción elegida es la segunda (paginación del lado del cliente). Es por eso que en una sola petición se obtienen todas las críticas de un libro, y que se utiliza el atributo `itemsPerPage` para controlar cuántos se muestran a la vez.
 
-## Los cambios en el Back
+## Los cambios en el `back`
 
 Para obtener las críticas de un libro, el componente `BookReviewListComponent` tiene la función `getReviews()`:
 
