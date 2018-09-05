@@ -210,12 +210,62 @@ La función `ngOnChanges` es simple. Cada vez que hay un cambio, se desactivan l
 
 ## Los cambios en la interfaz
 
-a
+Como puede observar, la barra de navegación cambió para prepararse a los nuevos requerimientos de los pasos 4 y 5.
+También se agregó un `footer` con especificaciones del proyecto.
+
+Ambos cambios se realizaron sobre el archivo `app.component.html`.
 
 ### La nueva barra de navegación
 
-b
+La barra de navegación ahora incorpora una imagen que está ubicada en la carpeta `assets` del proyecto del front.
+Guarda las tres pestañas de navegación (`Books`, `Authors` y `Editorials`), pero agrega 3 nuevos links del lado derecho.
+
+A su vez, también es `responsive`:
+
+|![book3-responsivenavbar](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-responsivenavbar.png)|
+|:---:|
+|Figura 16: barra de navegación responsive |
+
+En primer lugar, para que la barra sea responsive (es decir que aparezca el botón con las tres lineas para abrirla o cerrarla), fue necesario agregar al proyecto `PopperJs` y `JQuery`. Esto porque son estas librerías quienes se encargan de la animación para abrir o cerrar la barra.
+
+Para ello, se instalaron los paquetes: `npm install popper --save` y `npm install jquery --save`, y se agregaron los scripts al archivo `angular.json`:
+
+|![book3-angularjsonscripts](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-angularjsonscripts.png)|
+|:---:|
+|Figura 17: actualización de los scripts del angular.json |
+
+**Nota: **es importante que los scripts queden en ese orden, es decir que estén escritos primero que el de Bootstrap, o de lo contrario la animación puede no funcionar (es decir que el botón no abriría, ni cerraría la barra de navegación responsive)
+
+Además de la funcionalidad del botón, para que la barra funcione correctamente fue necesario hacer uso de las nuevas clases de `Bootstrap 4`:
+
+|![book3-navbar](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-navbar.png)|
+|:---:|
+|Figura 18: código de la nueva barra de navegación |
+
+En primer lugar, está el código del botón que define el `data-target="#navbarSupportedContent"` y su funcionalidad como un `toggle`.
+
+Por su lado, la barra ahora incluye un id `id="navbarSupportedContent"` para que la acción generada por el botón la identifique y la pueda expandir o cerrar. Para ello también es necesario definirle las clases `class="collapse navbar-collapse"` para que "colapse" correctamente.
+
+Los items dentro de ella están organizados por medio de las clases `flex-row` y `flex-column`. Es por ello que los botones de `Log-in ` y `Sign-up` se encuentran por encima del botón de `Checkout`. Para alinearlos a la derecha de la barra se utiliza la clase `ml-auto`.
 
 ### El nuevo footer
 
-c
+El footer está escrito de manera básica. Incluye el logo de la universidad, texto y un link.
+
+|![book3-footer](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-footer.png)|
+|:---:|
+|Figura 19: el código del footer |
+
+Adicional a esto, fue necesario definir una clase en el `.css` para asegurar que el footer esté siempre ubicado al final de la página y no debajo del último componente mostrado.
+
+|![book3-footernotfixed](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-footernotfixed.png)|
+|:---:|
+|Figura 20: footer debajo del último componente presentado |
+
+|![book3-footercss](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-footercss.png)|
+|:---:|
+|Figura 21: la clase css para asegurar la ubicación del footer |
+
+|![book3-footerfixed](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-footerfixed.png)|
+|:---:|
+|Figura 22: footer fijo al final de la página |
