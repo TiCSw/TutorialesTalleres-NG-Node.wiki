@@ -199,5 +199,9 @@ Si la lista completa de libros tiene contiene más de 5, el componente activa la
 
 Las funciones `nextBook()` y `previousBook()` son las que se encargan de actualizar la lista a mostrar, y de agregar/eliminar los libros de los extremos según corresponda. Cada vez que un cambio se produce, se valida si los botones se deben mostrar o no (los casos extremos) en la función `hideShowButtons()`.
 
-Este componente también implementa ahora `OnChanges` para actualizar la visualización cada vez que se produce un cambio en la lista de libros a mostrar (cuando un usuario retrocede o avanza en la lista).
+### OnChanges
+
+Este componente también implementa ahora `OnChanges` para actualizar la visualización cada vez que se produce un cambio en la lista de libros a mostrar (por ejemplo cuando un usuario selecciona uno de los libros de la lista "Otros libros que le podrían interesar" en el `BookDetailComponent`).
+
+La función `ngOnChanges` es simple. Cada vez que hay un cambio, se desactivan los botones para avanzar y retroceder y se llama la función `initializeList()` para que cree una nueva lista a mostrar, basada en la nueva lista de libros que recibe como `@Input`.
 
