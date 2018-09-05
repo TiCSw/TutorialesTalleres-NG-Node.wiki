@@ -123,13 +123,25 @@ En nuestro caso, podrá observar que en `book-review-list.component.html`, el `*
 
 El atributo `itemsPerPage` define cuántas críticas puede haber por página, mientras que `page` lleva la cuenta de la página actual. Ambos atributos son inicializados en la función `ngOnInit`. 
 
-**Nota:** si a futuro espera que el usuario pueda elegir cuántos items ver en una página, es importante que desde el principio define que `itemsPerPage` va a depender de una variable, y no un número cerrado como en el ejemplo básico de la documentación de `ngx-pagination`.
-
 Puede observar también que para que la paginación funcione, se debe agregar la directiva `pagination-controls`:
 
 `<pagination-controls (pageChange)="page = $event"></pagination-controls>`
 
 En ella se define que el cambio de una página dependerá de la variable `page`.
+
+**Nota 1:** si a futuro espera que el usuario pueda elegir cuántos items ver en una página, es importante que desde el principio define que `itemsPerPage` va a depender de una variable, y no un número cerrado como en el ejemplo básico de la documentación de `ngx-pagination`.
+
+**Nota 2:** para paginar, los desarrolladores tienen dos opciones: 
+
+1. Paginar del lado del servidor (es decir el `back`). Esto quiere decir que los datos se envían del `back` al `front` por página.
+2. Paginar del lado del cliente (es decir en el `front`). Esto quiere decir el `front` recibe como respuesta a una sola petición, todos los datos y se encarga él mismo de definir cuántos muestra.
+
+Cada opción se utiliza de acuerdo con criterios diferentes:
+
+1. La paginación del lado del servidor generalmente se prefiere cuando la cantidad de datos es muy grande, y es problemático enviarlos todos como respuesta a una sola petición, y que el navegador los guarde en memoria (puede disminuir su velocidad).
+2. La paginación del lado del cliente generalmente se prefiere cuando la cantidad de datos no es muy grande, es posible enviarlos en una sola respuesta y no va a impactar la memoria del navegador. En este caso, la ventaja es que la paginación puede ser más rápida puesto que como los datos ya están en la memoria del navegador, un cambio solo implica cambiar la visualización y se ahorra el tiempo que consume realizar una petición al API REST.
+
+Para este ejemplo, la opción elegida es la segunda (paginación del lado del cliente). Es por eso que en una sola petición se obtienen todas las críticas de un libro, y que se utiliza el atributo `itemsPerPage` para controlar cuántos se muestran a la vez.
 
 ## Los cambios en el Back
 
