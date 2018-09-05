@@ -210,6 +210,12 @@ La función `ngOnChanges` es simple. Cada vez que hay un cambio, se desactivan l
 
 ## Los cambios en la interfaz
 
-### La nueva barra de navegación
+a
+
+### La nueva barra de navegación
+
+b
 
 ### El nuevo footer
+
+c
