@@ -89,7 +89,7 @@ Para utilizarla correctamente, se debe definir que el componente implementa `OnC
 
 |![book3-onchanges](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-onchanges.png)|
 |:---:|
-|Figura 6: OnChanges |
+|Figura 6: OnChanges - book-review-list.component.ts |
 
 En este caso, la función `ngOnChanges` indica que se debe reinicializar el componente cada vez que un `change: SimpleChange` se produce.
 
@@ -97,7 +97,7 @@ La función `ngOnInit` inicializa la lista de críticas en una lista vacía, def
 
 |![book3-oninit](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-reviewOnInit.png)|
 |:---:|
-|Figura 6: OnInit |
+|Figura 6: OnInit - book-review-list.component.ts |
 
 ### La paginación
 
@@ -125,6 +125,10 @@ El atributo `itemsPerPage` define cuántas críticas puede haber por página, mi
 
 **Nota:** si a futuro espera que el usuario pueda elegir cuántos items ver en una página, es importante que desde el principio define que `itemsPerPage` va a depender de una variable, y no un número cerrado como en el ejemplo básico de la documentación de `ngx-pagination`.
 
+Puede observar también que para que la paginación funcione, se debe agregar la directiva `pagination-controls`:
 
+`<pagination-controls (pageChange)="page = $event"></pagination-controls>`
+
+En ella se define que el cambio de una página dependerá de la variable `page`.
 
 
