@@ -97,7 +97,7 @@ La función `ngOnInit` inicializa la lista de críticas en una lista vacía, def
 
 |![book3-oninit](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-reviewOnInit.png)|
 |:---:|
-|Figura 6: OnInit - book-review-list.component.ts |
+|Figura 7: OnInit - book-review-list.component.ts |
 
 ### La paginación
 
@@ -107,7 +107,7 @@ El paquete que se utiliza para ello es [ngx-pagination](https://www.npmjs.com/pa
 
 |![book3-appmodule](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-appmodule.png)|
 |:---:|
-|Figura 7: el paquete de paginación importado en el módulo principal AppModule |
+|Figura 8: el paquete de paginación importado en el módulo principal AppModule |
 
 Este define una estructura básica para paginar los elementos en una lista. TypeScript permite mostrar listas utilizando `*ngFor`, para paginar basta con agregar los parámetros de paginación al `*ngFor`. Por ejemplo:
 
@@ -119,7 +119,7 @@ En nuestro caso, podrá observar que en `book-review-list.component.html`, el `*
 
 |![book3-bookreviewlisthtml](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-bookreviewlisthtml.png)|
 |:---:|
-|Figura 8: book-review-list.component.html |
+|Figura 9: book-review-list.component.html |
 
 El atributo `itemsPerPage` define cuántas críticas puede haber por página, mientras que `page` lleva la cuenta de la página actual. Ambos atributos son inicializados en la función `ngOnInit`. 
 
@@ -137,7 +137,7 @@ Para obtener las críticas de un libro, el componente `BookReviewListComponent` 
 
 |![book3-componentgetreviews](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-componentgetreviews.png)|
 |:---:|
-|Figura 8: getReviews() - book-review-list.component.ts |
+|Figura 10: getReviews() - book-review-list.component.ts |
 
 Esta función llama a `BookService` para traer la lista de críticas del libro.
 
@@ -145,16 +145,16 @@ El servicio a su vez, recibe por parámetro el id del libro y se conecta con el 
 
 |![book3-bookservices](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-bookservice.png)|
 |:---:|
-|Figura 8: getReviews(bookId) - book.service.ts |
+|Figura 11: getReviews(bookId) - book.service.ts |
 
 Para ello, en el proyecto del `back` se agregó una ruta el controlador `books.ctrl.js` para recibir y tratar la petición:
 
 |![book3-booksctrl](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-bookscrontroller.png)|
 |:---:|
-|Figura 9: ruta '/books/:bookId/reviews' - books.ctrl.js - API REST |
+|Figura 12: ruta '/books/:bookId/reviews' - books.ctrl.js - API REST |
 
 Y la implementación de la lógica de la petición en el servicio `books.srv.js`:
 
 |![book3-booksbacksrv](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-booksbackservice.png)|
 |:---:|
-|Figura 10: getReviews - books.srv.js - API REST |
+|Figura 13: getReviews - books.srv.js - API REST |
