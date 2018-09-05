@@ -60,6 +60,35 @@ En su navegador, diríjase a `localhost:4200` y verá los cambios de este paso:
 |:---:|
 |Figura 4: la lista de libros en el paso 3 |
 
+## Las críticas de un libro
 
+Si hace click en cualquiera de los libros, verá que un nueva directiva se ha agregado a la vista. Ésta corresponde a las críticas del libro.
+
+|![book3-bookreviewlist](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-reviewlist.png)|
+|:---:|
+|Figura 5: las críticas del libro |
+
+## El nuevo componente
+
+A través del CLI de Angular, se creó el componente `BookReviewList`.
+
+Este componente se diferencia de los anteriores en dos aspectos principales:
+
+1. Implementa OnChanges
+2. Hace uso de un paquete para la paginación
+
+### OnChanges
+
+Cada vez que el usuario hace click en uno de los libros de la lista "Otros libros que le podrían interesar", la URL cambia únicamente en el id del libro, pero es el mismo componente `BookDetailComponent` quien procesa los cambios.
+
+Puesto que la directiva de este nuevo componente de críticas es utilizada (`BookReviewListComponent`) como parte del HTML del componente `BookDetailComponent`, es necesario que éste sepa que cuando se produjo un cambio de libro, debe recargar las lista de críticas para ese nuevo libro.
+
+Para ello, se utiliza la funcionalidad OnChanges de `@angular/core`. 
+
+Para utilizarla correctamente, se debe definir que el componente implementa `OnChanges` y agregar la función `ngOnChanges`.
+
+|![book3-onchanges](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-onchanges.png)|
+|:---:|
+|Figura 6: OnChanges |
 
 
