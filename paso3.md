@@ -189,7 +189,7 @@ El componente ahora incorpora nuevas funciones para la paginación.
 
 |![book3-paginationbooklist](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-paginationbooklist.png)|
 |:---:|
-|Figura 15: las funciones para la paginación de la galería de libros - book-sidebar.component.ts |
+|Figura 15: funciones paginación de la galería | book-sidebar.component.ts |
 
 En primer lugar, al inicializarse incluye únicamente máximo los primeros 5 elementos de la lista de libros que recibe en el `@Input`. Ese máximo está controlado por el atributo `maxPerPage` que se definió como 5. 
 
