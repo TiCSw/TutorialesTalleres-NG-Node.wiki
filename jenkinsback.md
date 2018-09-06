@@ -39,8 +39,10 @@ Allí copie y pegue estos comandos:
 * `export PATH=/usr/local/bin`: para que el shell reconozca los comandos npm
 * `npm install -f`: para instalar las dependencias
 * `npm install -f forever`: se utiliza [forever](https://www.npmjs.com/package/forever) para correr el servidor sin bloquear el shell de Jenkins. **Nota**: si ejecuta `npm start` desde este `shell`, la tarea se bloquea y no se ejecutarían ninguno de los comandos posteriores.
-* `node_modules/.bin/forever start app.js`: es necesario ejecutar los comandos precedidos de "node_modules/.bin/" para que el shell de Jenkins los entienda. Con este comando se corre el servidor. El comando normal a ejecutar desde una ventana de comandos es `forever start app.js`,
-* `node_modules/.bin/newman run assets/paso-3.postman_collection.json`: es necesario ejecutar los comandos precedidos de "node_modules/.bin/" para que el shell de Jenkins los entienda. Se utiliza Newman para correr la colección de pruebas de Postman.
+* `node_modules/.bin/forever start app.js`: con este comando se corre el servidor sin bloquear la consola. El comando normal a ejecutar desde una ventana de comandos es `forever start app.js`
+* `node_modules/.bin/newman run assets/paso-3.postman_collection.json`: se utiliza [newman](https://www.npmjs.com/package/newman) para correr la colección de pruebas de Postman desde la consola. El comando normal a ejecutar desde una ventana de comandos es `newman run /ruta/a/la/colección/de/postman`. 
+
+**Nota**: es necesario desde el **shell de Jenkins** correr los comandos de las dependencias (forever, newman, compodoc, etc.) antecedidos de `node_modules/.bin/` para que el shell los reconozca. De lo contrario, Jenkins mostrará un error diciendo que no conoce `newman`, `forever`, `compodoc`, etc.
 
 Guarde los cambios. Esto lo llevará a la página de la tarea. Allí, haga click en "Build now".
 
