@@ -12,7 +12,7 @@ Cree una nueva tarea. Asígnele un nombre, y elija la opción "Free style projec
 |:---:|
 |Figura 2: creación de la nueva tarea en Jenkins |
 
-En la sección "Source Code Management", ingrese los datos del repositorio. En el caso del `paso-3`, la dirección a ingresar es:
+En la sección "Source Code Management", ingrese los datos del repositorio. En el caso del `paso-3` del ejemplo del `BookStore`, la dirección a ingresar es:
 
 `https://github.com/Uniandes-isis2603/node_backstepbystep.git`
 
