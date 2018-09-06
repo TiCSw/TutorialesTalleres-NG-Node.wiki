@@ -28,11 +28,11 @@ En los pasos del "Build", agregue un paso de tipo "Execute shell"
 
 Allí copie y pegue estos comandos:
 
-`export PATH=/usr/local/bin`
-`npm install -f`
-`npm install -f forever`
-`node_modules/.bin/forever start app.js`
-`node_modules/.bin/newman run assets/paso-3.postman_collection.json`
+* `export PATH=/usr/local/bin`
+* `npm install -f`
+* `npm install -f forever`
+* `node_modules/.bin/forever start app.js`
+* `node_modules/.bin/newman run assets/paso-3.postman_collection.json`
  
 -> para que el shell reconozca los comandos npm
 -> se utiliza forever para correr el servidor sin bloquear el shell de Jenkins
