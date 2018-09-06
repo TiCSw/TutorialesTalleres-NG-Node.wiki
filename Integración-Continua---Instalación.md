@@ -12,7 +12,20 @@ Jenkins es servidor de automatización de código abierto que permite ejecutar t
 
 * Al finalizar el instalador Jenkins abrirá un browser en donde se realizará la configuración de la herramienta paso a paso. Como primer paso usted debe colocar el **password inicial**, este password lo encontrarán en `../Jenkins/secrets/initialAdminPassword`
 
-* Luego, usted debe instalar los plugins por defecto más los Plugins **NodeJs** y **SonarQube**. Puede instalar estos plugines después de terminar con la configuración en `Admistrar Jenkins -> Administrar Plugines`.
+* Luego, usted debe instalar los plugins por defecto más los Plugins **Git Plugin**, **NodeJs Plugin** y **SonarQube Plugin**. Puede instalar estos plugines después de terminar con la configuración en `Admistrar Jenkins -> Administrar Plugines`.
+
+* Finalmente, para completar la instalación usted debe permitir que los anteriores plugines sean disponibles para Jenkins. Para esto, ingrese a `Administrar Jenkins -> Global Tool Configuration` y realice la siguiente configuración:
+
+Git Plugin
+NodeJs
+SonarQube
+
+
+...En contrucción :)
+
+
+
+
 
   
 
