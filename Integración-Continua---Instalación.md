@@ -81,7 +81,7 @@ Y finalmente reiniciar el servicio de SonarQube.
 Ahora usted puede configurar la tarea del Backend y del front haciendo click en
 
 1. [Configurar tarea para proyectos NodeJs - Backend](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/jenkinsback).
-2. Configurar tarea para proyecto Angular 6 - Front
+2. [Configurar tarea para proyecto Angular 6 - Front](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/jenkinsfront)
 
 
 
