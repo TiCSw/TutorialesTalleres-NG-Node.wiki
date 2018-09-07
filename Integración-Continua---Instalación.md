@@ -19,17 +19,21 @@ Jenkins es servidor de automatización de código abierto que permite ejecutar t
 * GIT
 
 ![Git Configuration](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-git.png)
+|:---:|
+|Figura 1: Git Configuration |
 
 * SonarQube Runner 
 
-![Git Configuration](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-sonaruner.png)
-
+![SonarRunner Configuration](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-sonaruner.png)
+|:---:|
+|Figura 2: Sonar Runner Configuration |
 
 * NodeJs
 
 
-![Git Configuration](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-nodejs.png)
-
+![NodeJs Configuration](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-nodejs.png)
+|:---:|
+|Figura 3: NodeJs Configuration |
 
 
 ...En contrucción :)
