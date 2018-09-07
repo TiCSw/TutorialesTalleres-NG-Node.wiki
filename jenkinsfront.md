@@ -10,7 +10,7 @@ En este apartado vamos a crear una nueva tarea para la construcción y ejecució
 
 * En la sección **entorno de ejecución** seleccione "Provide Node & npm bin/ folder to PATH" y seleccionamos la instalación de NodeJs previamente configurada en Jenkins en el [guía de instalación del ambiente de integración Continua](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/Integraci%C3%B3n-Continua---Instalaci%C3%B3n).
 
-![Path Node](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-pathnode.png)
+![Path Node](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-nodepath.png)
 |:---:|
 |Figura 2: Node Configuration|
 
