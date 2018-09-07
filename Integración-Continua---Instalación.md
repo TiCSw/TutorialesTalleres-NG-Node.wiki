@@ -16,9 +16,20 @@ Jenkins es servidor de automatización de código abierto que permite ejecutar t
 
 * Finalmente, para completar la instalación usted debe permitir que los anteriores plugines sean disponibles para Jenkins. Para esto, ingrese a `Administrar Jenkins -> Global Tool Configuration` y realice la siguiente configuración:
 
-Git Plugin
-NodeJs
-SonarQube
+* GIT
+
+![Git Configuration](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-git.png)
+
+* SonarQube Runner 
+
+![Git Configuration](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-sonaruner.png)
+
+
+* NodeJs
+
+
+![Git Configuration](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-nodejs.png)
+
 
 
 ...En contrucción :)
