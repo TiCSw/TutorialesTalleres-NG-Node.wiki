@@ -20,7 +20,7 @@ En este apartado vamos a crear una nueva tarea para la construcción y ejecució
         "cibuild": "ng test --code-coverage  && ng build --prod --no-progress"
     },
 ```  
-Observe que el script cibuild se divide en dos fases, la primera ejecuta las pruebas y además genera el archivo de cobertura de pruebas el cual será leído por SonarQube y finalmente realizará una construcción para comprobar la sintaxis del proyecto.
+Observe que el script cibuild se divide en dos fases. La primera ejecuta las pruebas generando el archivo de cobertura de pruebas "el cual será leído por SonarQube" y finalmente realizará la construcción para comprobar la sintaxis del proyecto.
 
 * Ahora vamos añadir otro paso haciendo click en **Añadir nuevo paso** y luego **Ejecutar SonarQube Scaner**. Aparecerá un recuadro donde adicionaremos las siguientes propiedades 
 
@@ -36,6 +36,8 @@ sonar.ts.tslint.configPath=tslint.json
 sonar.typescript.lcov.reportPaths=coverage/lcov.info
 ```
 Las anteriores propiedades establecen la información descriptiva del proyecto en SonarQube junto con la configuración del directorio a analizar, el directorio de los test y el archivo de cubrimiento de pruebas.
+
+Guarde la tarea y ejecutela. Observará en la consola como primero Jenkins hace fetch del proyecto de Github, luego ejecuta los comandos de instalación y ejecución de pruebas, y finalmente ejecuta SonarQube. 
 
  
 
