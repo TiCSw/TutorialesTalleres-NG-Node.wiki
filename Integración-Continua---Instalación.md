@@ -70,10 +70,11 @@ Finalmente, el servidor de sonarQube se lanzará desde [http://localhost:9000](h
 
 Por recomendación de SonarQube es necesario asociar una base de datos para el almacenamiento de los análisis a los proyectos y no usar la base de datos básica. Para ello invitamos al estudiante leer la siguiente [documentación SonarQube](https://docs.sonarqube.org/display/SONAR/Installing+the+Server) en donde se explica como asociar las distintas bases de datos. Como ejemplo para una base de datos Postgresql usted debe cambiar el archivo `<install_directory>/conf/sonar.properties` y agregar la siguiente configuración después de instalar Postgresql:
 
-`sonar.jdbc.username=sonarqube
+```properties
+sonar.jdbc.username=sonarqube
 sonar.jdbc.password=mypassword
-sonar.jdbc.url=jdbc:postgresql://localhost/sonarqube`
-
+sonar.jdbc.url=jdbc:postgresql://localhost/sonarqube
+```
 
 Ahora usted puede configurar la tarea del Backend y del front haciendo click en
 
