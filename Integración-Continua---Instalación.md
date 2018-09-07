@@ -48,18 +48,23 @@ En este punto, usted ya tiene configurado Jenkins para ejecutar la construcción
 SonarQube es una herramienta open source para gestionar la calidad del código. 
 
 * Descargar la version **Comunity Edition** desde el siguiente [Link](https://www.sonarqube.org/downloads/).
-* Una vez descomprimida la carpeta descargada, ejecutamos el siguiente comando desde la consola de windows(Ejecutar como administrador) `%SONARQUBE_HOME%/bin/windows-x86-32/InstallNTService.bat` donde %SONARQUBE_HOME% es la ubicación de la carpeta descargada y descomprimida. El anterior comando instalará el servicio de SonarQube en la máquina windows levantando el servidor de SonarQube cada vez que inicia Windows.
+* Una vez descomprimida la carpeta descargada, ejecutamos el siguiente comando desde la consola de windows(Ejecutar como administrador) `%SONARQUBE_HOME%/bin/windows-x86-32/InstallNTService.bat` donde %SONARQUBE_HOME% es la ubicación de la carpeta descargada y descomprimida. El anterior comando instalará el wrapper del servicio de SonarQube en la máquina windows.
 
 
 ![Cmd Install Service](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-cmdsonarservice.png)
 |:---:|
 |Figura 6: CMD Windows - Instalar servicio SonarQube|
 
+![Cmd Start Service](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-startService.png)
+|:---:|
+|Figura 7: CMD Windows - Ejecutar servicio SonarQube|
 
+Finalmente, el servidor de sonarQube se lanzará desde [http://localhost:9000](http://localhost:9000) y estará listo para recibir información de las tareas de Jenkins.
 
-...En contrucción :)
+Ahora usted puede configurar la tarea del Backend y del front haciendo click en
 
-
+1. [Configurar tarea para proyectos NodeJs - Backend](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/jenkinsback).
+2. Configurar tarea para proyecto Angular 6 - Front
 
 
 
