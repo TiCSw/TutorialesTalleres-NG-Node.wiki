@@ -75,6 +75,8 @@ sonar.jdbc.username=sonarqube
 sonar.jdbc.password=mypassword
 sonar.jdbc.url=jdbc:postgresql://localhost/sonarqube
 ```
+Y finalmente reiniciar el servicio de SonarQube.
+
 
 Ahora usted puede configurar la tarea del Backend y del front haciendo click en
 
