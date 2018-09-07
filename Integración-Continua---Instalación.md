@@ -51,7 +51,7 @@ SonarQube es una herramienta open source para gestionar la calidad del código.
 * Una vez descomprimida la carpeta descargada, ejecutamos el siguiente comando desde la consola de windows(Ejecutar como administrador) `%SONARQUBE_HOME%/bin/windows-x86-32/InstallNTService.bat` donde %SONARQUBE_HOME% es la ubicación de la carpeta descargada y descomprimida. El anterior comando instalará el servicio de SonarQube en la máquina windows levantando el servidor de SonarQube cada vez que inicia Windows.
 
 
-![Cmd Install Service](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-sonarqube.png)
+![Cmd Install Service](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-cmdsonarservice.png)
 |:---:|
 |Figura 6: CMD Windows - Instalar servicio SonarQube|
 
