@@ -35,11 +35,24 @@ Jenkins es servidor de automatización de código abierto que permite ejecutar t
 |:---:|
 |Figura 3: NodeJs Configuration |
 
-* Finalmente, diríjase a `Administrar Jenkins -> Configurar Sistema` y realice la configuración de SonarQuebe. 
+* Finalmente, diríjase a `Administrar Jenkins -> Configurar Sistema` y realice la configuración del servidor SonarQube. Nota: El servidor se instalará posteriormente. 
 
-![SonarQube Configuration](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-nodejs.png)
+![SonarQube Configuration](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-sonarqube.png)
 |:---:|
 |Figura 4: SonarQube Configuration |
+
+En este punto, usted ya tiene configurado Jenkins para ejecutar la construcción y la ejecución de los test de los proyectos front (Angular 6) y back(NodeJs). 
+
+## Instalar SonarQube Windows
+
+SonarQube es una herramienta open source para gestionar la calidad del código. 
+
+* Descargar la version **Comunity Edition ** desde el siguiente [Link](https://www.sonarqube.org/downloads/).
+* Una vez descomprimida la carpeta descargada, ejecutamos el siguiente comando desde la consola de windows(Ejecutar como administrador) `%SONARQUBE_HOME%/bin/windows-x86-32/InstallNTService.bat` donde %SONARQUBE_HOME% es la ubicación de la carpeta descargada y descompromida. El anterior comando instalará el servicio de SonarQube en la máquina windows levantando el servidor de SonarQube cada vez que inicia Windows.
+
+
+
+
 
 
 ...En contrucción :)
