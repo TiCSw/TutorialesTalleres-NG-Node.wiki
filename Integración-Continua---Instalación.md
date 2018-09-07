@@ -61,6 +61,11 @@ SonarQube es una herramienta open source para gestionar la calidad del código.
 
 Finalmente, el servidor de sonarQube se lanzará desde [http://localhost:9000](http://localhost:9000) y estará listo para recibir información de las tareas de Jenkins.
 
+![SonarQube DashBoard](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-sonardashboard.png)
+|:---:|
+|Figura 8: SonarQube DashBoard|
+
+
 Ahora usted puede configurar la tarea del Backend y del front haciendo click en
 
 1. [Configurar tarea para proyectos NodeJs - Backend](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/jenkinsback).
