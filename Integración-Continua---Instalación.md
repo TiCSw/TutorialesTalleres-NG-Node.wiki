@@ -48,12 +48,14 @@ En este punto, usted ya tiene configurado Jenkins para ejecutar la construcción
 SonarQube es una herramienta open source para gestionar la calidad del código. 
 
 * Descargar la version **Comunity Edition** desde el siguiente [Link](https://www.sonarqube.org/downloads/).
-* Una vez descomprimida la carpeta descargada, ejecutamos el siguiente comando desde la consola de windows(Ejecutar como administrador) `%SONARQUBE_HOME%/bin/windows-x86-32/InstallNTService.bat` donde %SONARQUBE_HOME% es la ubicación de la carpeta descargada y descomprimida. El anterior comando instalará el wrapper del servicio de SonarQube en la máquina windows.
+* Una vez descomprimida la carpeta descargada, ejecutamos el siguiente comando desde la consola de windows(Ejecutar como administrador) `%SONARQUBE_HOME%/bin/windows-x86-64/InstallNTService.bat` donde %SONARQUBE_HOME% es la ubicación de la carpeta descargada y descomprimida. El anterior comando instalará el wrapper del servicio de SonarQube en la máquina windows.
 
 
 ![Cmd Install Service](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-cmdsonarservice.png)
 |:---:|
 |Figura 6: CMD Windows - Instalar servicio SonarQube|
+
+Ahora usted debe iniciar el servicio de SonarQube. Para ello ejecute en consola `%SONARQUBE_HOME%/bin/windows-x86-64/StartNTService.bat` esto lanzará el servidor de SonarQube.
 
 ![Cmd Start Service](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-startService.png)
 |:---:|
@@ -61,9 +63,16 @@ SonarQube es una herramienta open source para gestionar la calidad del código.
 
 Finalmente, el servidor de sonarQube se lanzará desde [http://localhost:9000](http://localhost:9000) y estará listo para recibir información de las tareas de Jenkins.
 
+
 ![SonarQube DashBoard](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-sonardashboard.png)
 |:---:|
 |Figura 8: SonarQube DashBoard|
+
+Por recomendación de SonarQube es necesario asociar una base de datos para el almacenamiento de los análisis a los proyectos y no usar la base de datos básica. Para ello invitamos al estudiante leer la siguiente [documentación SonarQube](https://docs.sonarqube.org/display/SONAR/Installing+the+Server) en donde se explica como asociar las distintas bases de datos. Como ejemplo para una base de datos Postgresql usted debe cambiar el archivo `<install_directory>/conf/sonar.properties` y agregar la siguiente configuración después de instalar Postgresql:
+
+`sonar.jdbc.username=sonarqube
+sonar.jdbc.password=mypassword
+sonar.jdbc.url=jdbc:postgresql://localhost/sonarqube`
 
 
 Ahora usted puede configurar la tarea del Backend y del front haciendo click en
