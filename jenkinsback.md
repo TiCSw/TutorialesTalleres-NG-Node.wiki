@@ -20,27 +20,25 @@ En la sección "Source Code Management", ingrese los datos del repositorio. En e
 |:---:|
 |Figura 3: sección "Source Code Management" |
 
+Asegúrese de elegir la opción "Provide Node & npm bin/ folder to PATH" y de seleccionar la instalación de Node que configuró con forever y newman. 
+
 En los pasos del "Build", agregue un paso de tipo "Execute shell"
 
-|![backjenkins-4](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/backjenkins-4.png)|
+|![backjenkins-4](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/backjenkins-build.png)|
 |:---:|
-|Figura 4: agregar un nuevo paso |
+|Figura 4: configuración del Build |
 
 Allí copie y pegue estos comandos:
 
-* `export PATH=/usr/local/bin`
-* `npm install -f`
-* `npm install -f forever`
-* `node_modules/.bin/forever start app.js`
-* `node_modules/.bin/newman run assets/paso-3.postman_collection.json`
+`npm install `
+`forever start app.js`
+`newman run assets/paso-3.postman_collection.json`
 
 ## Explicación comandos:
 
-* `export PATH=/usr/local/bin`: para que el shell reconozca los comandos npm
-* `npm install -f`: para instalar las dependencias
-* `npm install -f forever`: se utiliza [forever](https://www.npmjs.com/package/forever) para correr el servidor sin bloquear el shell de Jenkins. **Nota**: si ejecuta `npm start` desde este `shell`, la tarea se bloquea y no se ejecutarían ninguno de los comandos posteriores.
-* `node_modules/.bin/forever start app.js`: con este comando se corre el servidor sin bloquear la consola. El comando normal a ejecutar desde una ventana de comandos es `forever start app.js`
-* `node_modules/.bin/newman run assets/paso-3.postman_collection.json`: se utiliza [newman](https://www.npmjs.com/package/newman) para correr la colección de pruebas de Postman desde la consola. El comando normal a ejecutar desde una ventana de comandos es `newman run /ruta/a/la/colección/de/postman`. 
+* `npm install`: para instalar las dependencias.
+* `forever start app.js`: para correr el servidor sin bloquear la consola de Jenkins.
+* `newman run assets/paso-3.postman_collection.json`: se utiliza [newman](https://www.npmjs.com/package/newman) para correr la colección de pruebas de Postman desde la consola.
 
 **Nota**: es necesario desde el **shell de Jenkins** correr los comandos de las dependencias (forever, newman, compodoc, etc.) antecedidos de `node_modules/.bin/` para que el shell los reconozca. De lo contrario, Jenkins mostrará un error diciendo que no conoce `newman`, `forever`, `compodoc`, etc.
 
