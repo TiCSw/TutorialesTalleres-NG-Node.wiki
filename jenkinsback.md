@@ -38,8 +38,8 @@ Allí copie y pegue estos comandos:
 
 **Explicación comandos:**
 
-* `npm install`: para instalar las dependencias.
-* `forever start app.js`: para correr el servidor sin bloquear la consola de Jenkins.
+* `npm install`: para instalar las dependencias del proyecto.
+* `forever start app.js`: para correr el servidor sin bloquear la consola de Jenkins. Es necesario correr el servidor porque las pruebas validarán las respuestas de las peticiones.
 * `newman run assets/paso-3.postman_collection.json`: se utiliza [newman](https://www.npmjs.com/package/newman) para correr la colección de pruebas de Postman desde la consola.
 
 **Nota**: es necesario desde el **shell de Jenkins** correr los comandos de las dependencias (forever, newman, compodoc, etc.) antecedidos de `node_modules/.bin/` para que el shell los reconozca. De lo contrario, Jenkins mostrará un error diciendo que no conoce `newman`, `forever`, `compodoc`, etc.
