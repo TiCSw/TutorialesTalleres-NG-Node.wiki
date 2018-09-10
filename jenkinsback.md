@@ -30,8 +30,10 @@ En los pasos del "Build", agregue un paso de tipo "Execute shell"
 
 Allí copie y pegue estos comandos:
 
-`npm install `
+`npm install`
+
 `forever start app.js`
+
 `newman run assets/paso-3.postman_collection.json`
 
 **Explicación comandos:**
