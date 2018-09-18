@@ -20,4 +20,4 @@
 
 ------
 
-* [Integración Continua](Integración-Continua-Instalación)
+* [IC: Instalación Jenkis](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/Integraci%C3%B3n-Continua---Instalaci%C3%B3n)
