@@ -12,5 +12,5 @@ Istanbul genera un resumen de cubrimiento llamado `lcov.info`, el cual es leído
 
 ## La nueva tarea de Jenkins
 
-Si ya ha realizado estas configuraciones, diríjase a la página principal de Jenkins y haga click en 'Nueva tarea'
+Después de haber realizado las configuraciones previas, diríjase a la página principal de Jenkins y haga click en 'Nueva tarea'.
 
