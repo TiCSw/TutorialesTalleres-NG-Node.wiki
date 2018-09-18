@@ -22,4 +22,5 @@
 
 * [IC: Instalación Jenkis](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/Integraci%C3%B3n-Continua---Instalaci%C3%B3n)
 * [Configurar tarea para proyectos NodeJs - Backend](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/jenkinsback).
+* [Configurar tarea para proyectos NodeJs - API](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/jenkinscontinua).
 * [Configurar tarea para proyecto Angular 6 - Front](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/jenkinsfront)
