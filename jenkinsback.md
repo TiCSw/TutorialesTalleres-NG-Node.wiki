@@ -17,3 +17,5 @@ Después de haber realizado las configuraciones previas, diríjase a la página 
 ![Jenkins-back-2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/backjenkins-2.png)
 |:---:|
 |Figura 1: creación de una nueva tarea |
+
+Configure los datos del repositorio. Si quiere probar con el repositorio del ejemplo del BookStore, recuerde que la dirección es 
