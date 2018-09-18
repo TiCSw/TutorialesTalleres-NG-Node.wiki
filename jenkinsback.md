@@ -12,5 +12,8 @@ Istanbul genera un resumen de cubrimiento llamado `lcov.info`, el cual es leído
 
 ## La nueva tarea de Jenkins
 
-Después de haber realizado las configuraciones previas, diríjase a la página principal de Jenkins y haga click en 'Nueva tarea'.
+Después de haber realizado las configuraciones previas, diríjase a la página principal de Jenkins y haga click en 'Nueva tarea'. Asígnele un nombre y elija la opción `Freestyle project`
 
+![Jenkins-back-2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/backjenkins-2.png)
+|:---:|
+|Figura 1: creación de una nueva tarea |
