@@ -14,7 +14,7 @@ Istanbul genera un resumen de cubrimiento llamado `lcov.info`, el cual es leído
 
 Después de haber realizado las configuraciones previas, diríjase a la página principal de Jenkins y haga click en 'Nueva tarea'. Asígnele un nombre y elija la opción `Freestyle project`
 
-![Jenkins-back-2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/backjenkins-2.png)
+![Jenkins-back-nuevatarea](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/backjenkins-2.png)
 |:---:|
 |Figura 1: creación de una nueva tarea |
 
@@ -34,10 +34,60 @@ Defínalo en su `package.json`, o de lo contrario ejecute:
 
 `nyc --reporter=lcov --reporter=text-lcov npm test`
 
-![Jenkins-back-2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/jenkinsback-shell.png)
+![Jenkins-back-shellpruebas](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/jenkinsback-shell.png)
 |:---:|
 |Figura 2: comandos para ejecutar las pruebas |
 
-![Jenkins-back-2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/jenkinsback-coveragescript.png)
+![Jenkins-back-scriptcoverage](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/jenkinsback-coveragescript.png)
 |:---:|
 |Figura 3: especificación del script `coverage` |
+
+Luego agregue un paso de tipo `Execute SonarQube Scanner` y defina su configuración:
+
+![Jenkins-back-confSonar](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/jenkinsback-coveragescript.png)
+|:---:|
+|Figura 4: configuración ejemplo de Sonar |
+
+En el caso del ejemplo, se definen las siguientes propiedades:
+
+`sonar.projectKey=BookStore` (identificador del proyecto, puede elegirlo sin problema)
+
+`sonar.projectName=BookStore` (nombre del proyecto, puede elegirlo sin problema y será el que verá en la interfaz de Sonar)
+
+`sonar.projectVersion=1.0` (la versión de su proyecto)
+
+`sonar.sourceEncoding=UTF-8` (el encoding de su proyecto)
+
+`sonar.language=js` (el lenguage de su proyecto)
+
+`sonar.sources=.` (deje este campo vacío)
+
+`sonar.tests=.` (deje este campo vacío)
+
+`sonar.test.inclusions=test/**` (el `path` hasta la carpeta donde están sus pruebas JavaScript elaboradas con Mocha y Chai)
+
+`sonar.exclusions=test/**, coverage/**,  node_modules/**, assets/**, app/controllers/**, app.js, db.js` (los directorios y archivos que no quiere que Sonar evalúe)
+
+`sonar.javascript.lcov.reportPaths=coverage/lcov.info` (el `path` hasta el archivo lcov generado por Istanbul)
+
+Guarde y ejecute la tarea.
+
+En la consola verá:
+
+Los resultados de las pruebas de Mocha y Chai:
+
+![Jenkins-back-nuevatarea](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/jenkinsback-mochachai.png)
+|:---:|
+|Figura 5: ejecución pruebas de Mocha y Chai |
+
+Los resultados de cubrimiento de Istanbul
+
+![Jenkins-back-istanbul](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/jenkinsback-istanbul.png)
+|:---:|
+|Figura 6: resultados de cubrimiento de Istanbul |
+
+La ejecución de Sonar
+
+![Jenkins-back-sonar](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/jenkinsback-sonnar.png)
+|:---:|
+|Figura 6: ejecución de Sonar |
