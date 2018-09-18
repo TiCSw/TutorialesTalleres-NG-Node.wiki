@@ -90,4 +90,4 @@ La ejecución de Sonar
 
 ![Jenkins-back-sonar](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/jenkinsback-sonnar.png)
 |:---:|
-|Figura 6: ejecución de Sonar |
+|Figura 7: ejecución de Sonar |
