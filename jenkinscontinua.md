@@ -1,4 +1,4 @@
-# Configuración de integración continua con Jenkins para el proyecto del Back
+# Configuración de integración continua con Jenkins (Pruebas del API)
 
 Después de haber instalado Jenkins, dírijase a la página de inicio:
 
