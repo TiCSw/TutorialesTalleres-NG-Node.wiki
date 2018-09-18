@@ -8,7 +8,7 @@ Después de haber instalado Jenkins, dírijase a la página de inicio:
 
 Cree una nueva tarea. Asígnele un nombre, y elija la opción "Free style project"
 
-|![backjenkins-2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/backjenkins-2.png)|
+|![backjenkins-2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/pruebaapi.png)|
 |:---:|
 |Figura 2: creación de la nueva tarea en Jenkins |
 
