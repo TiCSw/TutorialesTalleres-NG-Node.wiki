@@ -31,9 +31,11 @@ Jenkins es servidor de automatización de código abierto que permite ejecutar t
 * NodeJs
 
 
-![NodeJs Configuration](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-nodejs.png)
+![NodeJs Configuration](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/instalacio%CC%81nactualizada.png)
 |:---:|
 |Figura 3: NodeJs Configuration |
+
+El comando completo es `forever@~0.15.3 debug@~2.6.0 newman@~4.1.0 mocha@~5.2.0 nyc@~13.0.1 chai@~4.1.2`
 
 * Finalmente, diríjase a `Administrar Jenkins -> Configurar Sistema` y realice la configuración del servidor SonarQube. Nota: El servidor se instalará posteriormente. 
 
