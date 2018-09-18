@@ -23,11 +23,15 @@ Configure los datos del repositorio que quiere probar.
 Luego, seleccione la instalación de Jenkins que contiene Chai, Mocha e Istanbul y escriba los siguientes códigos a ejecutar en Shell o ventana de comandos de Windows:
 
 `npm install`
-`npm run coverage` **Importante**: `coverage` es un script que se definió en el `package.json` del proyecto para obligar a Istanbul a generar el archivo `lcov.info` que requiere Sonar. 
+
+`npm run coverage` 
+
+**Importante**: `coverage` es un script que se definió en el `package.json` del proyecto para obligar a Istanbul a generar el archivo `lcov.info` que requiere Sonar. 
 
 Defínalo en su `package.json`, o de lo contrario ejecute:
 
 `npm install`
+
 `nyc --reporter=lcov --reporter=text-lcov npm test`
 
 ![Jenkins-back-2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/jenkinsback-shell.png)
