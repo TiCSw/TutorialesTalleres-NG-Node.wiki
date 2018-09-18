@@ -91,3 +91,9 @@ La ejecución de Sonar
 ![Jenkins-back-sonar](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/jenkinsback-sonnar.png)
 |:---:|
 |Figura 7: ejecución de Sonar |
+
+Conéctese a `localhost:9000` o donde haya configurado SonarQube para correr y analice los resultados de cubrimiento de sus pruebas:
+
+![Jenkins-back-interfazsonar](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/jenkinsback-interfazsonar.png)
+|:---:|
+|Figura 8: interfaz de Sonar |
