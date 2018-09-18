@@ -44,7 +44,7 @@ Defínalo en su `package.json`, o de lo contrario ejecute:
 
 Luego agregue un paso de tipo `Execute SonarQube Scanner` y defina su configuración:
 
-![Jenkins-back-confSonar](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/jenkinsback-coveragescript.png)
+![Jenkins-back-confSonar](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/jenkinsback-sonar.png)
 |:---:|
 |Figura 4: configuración ejemplo de Sonar |
 
