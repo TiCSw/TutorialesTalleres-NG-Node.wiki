@@ -24,6 +24,24 @@ En el archivo `package.json`, agregue los siguientes scripts:
 
 `"compodoc": "./node_modules/.bin/compodoc -p src/tsconfig.app.json -w -s"`
 
+`"compodoc-jenkins": "./node_modules/.bin/compodoc -p src/tsconfig.app.json"`
 
+![Git Configuration](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 1: scripts para correr Compodoc |
 
+Estos scripts le permitirán ejecutar los comandos:
 
+`npm run compodoc` para generar la documentación de su código y correrla en local
+
+`npm run compodoc-jenkins` para generar la documentación sin correrla automáticamente (para no bloquear la consola de Jenkins)
+
+### ¿Cómo documentar el código?
+
+Compodoc reconoce la documentación del código que está en este formato:
+
+`
+/**
+ * Supported comment
+ */
+`
