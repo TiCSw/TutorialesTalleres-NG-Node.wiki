@@ -25,3 +25,4 @@
 * [Configurar tarea **Backend** para proyectos NodeJs - ](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/jenkinsback).
 * [Configurar tarea **API** para proyectos NodeJs](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/jenkinscontinua).
 * [Configurar tarea **Front** para proyecto Angular 6](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/jenkinsfront)
+* [Configurar tarea para generar y subir a Github Pages desde Jenkins la documentación del **Front** para proyecto Angular 6](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/jenkinscompodoc)
