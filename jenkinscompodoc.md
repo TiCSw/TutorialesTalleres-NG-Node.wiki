@@ -26,7 +26,7 @@ En el archivo `package.json`, agregue los siguientes scripts:
 
 `"compodoc-jenkins": "./node_modules/.bin/compodoc -p src/tsconfig.app.json"`
 
-![Git Configuration](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![compodoc-scripts](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
 |:---:|
 |Figura 1: scripts para correr Compodoc |
 
@@ -38,10 +38,25 @@ Estos scripts le permitirán ejecutar los comandos:
 
 ### ¿Cómo documentar el código?
 
-Compodoc reconoce la documentación del código que está en este formato:
+Compodoc reconoce la documentación del código que está ÚNICAMENTE en este formato:
 
-`
 /**
  * Supported comment
  */
-`
+
+**No puede estar en**:
+
+// 
+
+/*
+*
+*/
+
+Para ver ejemplos de la documentación puede ver [este link](https://github.com/Uniandes-isis2603/frontstepbystep/tree/paso-3).
+
+![doccompodoc](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 2: ejemplo de la documentación del código |
+
+
+
