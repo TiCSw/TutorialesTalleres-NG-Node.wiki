@@ -26,7 +26,7 @@ En el archivo `package.json`, agregue los siguientes scripts:
 
 `"compodoc-jenkins": "./node_modules/.bin/compodoc -p src/tsconfig.app.json"`
 
-![compodoc-scripts](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![compodoc-scripts](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-1-scripts.png)
 |:---:|
 |Figura 1: scripts para correr Compodoc |
 
@@ -34,13 +34,13 @@ En el archivo `package.json`, agregue los siguientes scripts:
 
 Compodoc reconoce la documentación del código que está ÚNICAMENTE en este formato:
 
-![compodoc-permitida](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![compodoc-permitida](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-2-permitida.png)
 |:---:|
 |Figura 2: documentación permitida por Compodoc |
 
 Para ver ejemplos de la documentación puede ver [este link](https://github.com/Uniandes-isis2603/frontstepbystep/tree/paso-3).
 
-![doccompodoc](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![doccompodoc](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-3-documentacion.png)
 |:---:|
 |Figura 3: ejemplo de la documentación del código |
 
@@ -50,7 +50,7 @@ Para generar la documentación utilizando Compodoc, se utilizan los scripts que 
 
 `npm run compodoc` -> Compodoc creará/actualizará la carpeta /documentation con la documentación del código, y la correrá en local (es decir que si accede a `localhost:8080` (por defecto) podrá verla
 
-![compodoclocal](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![compodoclocal](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-4-local.png)
 |:---:|
 |Figura 4: documentación corriendo en local |
 
@@ -74,13 +74,13 @@ En este caso, se creó un repositorio aparte (opción 2) y dentro de él se cre�
 
 Para habilitar la creación del sitio Web, diríjase a la pestaña `Settings` de su repositorio
 
-![ghpages1](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![ghpages1](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-5-ghpconf.png)
 |:---:|
 |Figura 5: configuración de GitHub Pages - parte 1 |
 
 Y descienda hasta encontrar la sección 'GitHub Pages'. 
 
-![ghpages2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![ghpages2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-6-ghpconf.png)
 |:---:|
 |Figura 6: configuración de GitHub Pages - parte 2 |
 
@@ -88,7 +88,7 @@ Haga click en Source y elija la rama donde va a publicar la documentación (mast
 
 **Atención**: ya debe haber creado manualmente la rama `gh-pages` pues no es creada automáticamente por GitHub.
 
-![ghpages3](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![ghpages3](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-7-ghpconf.png)
 |:---:|
 |Figura 7: configuración de GitHub Pages - parte 3 |
 
@@ -106,13 +106,13 @@ Dentro de la tarea que configuró para las pruebas o la que creó aparte, agregu
 
 `npm run compodoc-jenkins`
 
-![ghpages-gen-doc](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![ghpages-gen-doc](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-8-ghpgendoc.png)
 |:---:|
 |Figura 8: comando generación de la documentación |
 
 Si ejecuta esta tarea debería ver lo siguiente:
 
-![ghpages-builddoc](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![ghpages-builddoc](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-9-builddoc.png)
 |:---:|
 |Figura 9: generación de la documentación en Jenkins |
 
@@ -122,7 +122,7 @@ Una vez se ha ejecutado la tarea anterior, la documentación ha sido generada y 
 
 Puesto que el repositorio donde vamos a albergar la documentación es diferente, debemos instalar el plugin `Copy Artifact Plugin`. Para ello, diríjase a la sección "Manage Jenkins" desde el tablero de control principal de Jenkins, y seleccione la opción "Manage Plugins".
 
-![ghpages-plugins](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![ghpages-plugins](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-10-plugins.png)
 |:---:|
 |Figura 10: 'Manage plugins' |
 
@@ -142,19 +142,19 @@ Configure el repositorio. Esta vez es importante especificar un nombre para este
 * Debe hacer click en "Advanced" y definir un nombre para el repositorio. En este caso se definió 'gh-pages'
 * Debe definir el "Branch Specifier". En este caso, puesto que la documentación va a estar alojada en la rama 'gh-pages' se especifica ese nombre.
 
-![ghpages-git](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![ghpages-git](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-11-git.png)
 |:---:|
 |Figura 11: configuración del repositorio de la tarea 2 |
 
 Luego, en la configuración del Build, agregue un paso de tipo "Copy artifacts from another project" 
 
-![ghpages-copy](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![ghpages-copy](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-12-copy.png)
 |:---:|
 |Figura 12: nuevo paso Copy Artifacts |
 
 Configúre este paso como en la imagen a continuación:
 
-![ghpages-copyconf](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![ghpages-copyconf](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-13-copyconf.png)
 |:---:|
 |Figura 13: configuración del paso Copy artifacts |
 
@@ -164,13 +164,13 @@ Agregue otro paso de tipo "Shell" o "Comando de windows" según sistema operativ
 
 `git commit -m "Update from Jenkins"` (El mensaje del commit lo puede definir usted)
 
-![ghpages-commit](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![ghpages-commit](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-14-commit.png)
 |:---:|
 |Figura 14: comandos para el commit |
 
 Finalmente, agregue una "Post-build action" de tipo "Git publisher" y configúrela de esta forma:
 
-![ghpages-gitpush](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![ghpages-gitpush](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-15-gitpublisher.png)
 |:---:|
 |Figura 15: configuración del Git Publisher |
 
@@ -180,7 +180,7 @@ Debe prestar atención a los nombres de la rama a publicar y del repositorio de 
 
 Regrese a la primera tarea y agregue una "Post-build action" de tipo "Build other projects". Allí escriba y seleccione el nombre que le asignó a la segunda tarea.
 
-![ghpages-postbuildtarea1](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![ghpages-postbuildtarea1](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-16-postbuiltarea1.png)
 |:---:|
 |Figura 16: Post-build action de la tarea 1 |
 
@@ -190,14 +190,13 @@ Ahora, cuando se ejecute la tarea que genera la documentación, automáticamente
 
 La ejecución de esta última tarea debería verse así:
 
-![ghpages-postbuildtarea1](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![ghpages-postbuildtarea1](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-17-ejecucionpush.png)
 |:---:|
 |Figura 17: ejecución de la tarea que publica la documentación|
 
 Después de esto, la documentación estará disponible en su repositorio y, unos minutos después, disponible en el link de GitHub Pages de su repositorio.
 
-
-![ghpages-gitpush](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+![ghpages-gitpush](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/compodoc-18-githubpushkenkins.png)
 |:---:|
 |Figura 18: documentación publicada por Jenkins en GitHub|
 
