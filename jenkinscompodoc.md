@@ -200,4 +200,4 @@ Después de esto, la documentación estará disponible en su repositorio y, unos
 |:---:|
 |Figura 18: documentación publicada por Jenkins en GitHub|
 
-**Nota**: el push no va a funcionar si no hay cambios, así que no puede probar varias veces hacer push si no hay ningún cambio
+**Nota**: el push no va a funcionar si no hay cambios, así que no se puede probar varias veces hacer push si no hay ningún cambio
