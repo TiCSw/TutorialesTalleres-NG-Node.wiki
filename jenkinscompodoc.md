@@ -34,23 +34,15 @@ En el archivo `package.json`, agregue los siguientes scripts:
 
 Compodoc reconoce la documentación del código que está ÚNICAMENTE en este formato:
 
-/**
- * Supported comment
- */
-
-**No puede estar en**:
-
-// 
-
-/*
-*
-*/
+![compodoc-permitida](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 2: documentación permitida por Compodoc |
 
 Para ver ejemplos de la documentación puede ver [este link](https://github.com/Uniandes-isis2603/frontstepbystep/tree/paso-3).
 
 ![doccompodoc](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
 |:---:|
-|Figura 2: ejemplo de la documentación del código |
+|Figura 3: ejemplo de la documentación del código |
 
 ### ¿Cómo generar la documentación?
 
@@ -60,7 +52,7 @@ Para generar la documentación utilizando Compodoc, se utilizan los scripts que 
 
 ![compodoclocal](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
 |:---:|
-|Figura 3: documentación corriendo en local |
+|Figura 4: documentación corriendo en local |
 
 `npm run compodoc-jenkins` -> Compodoc creará/actualizará la carpeta /documentation con la documentación del código (Se utilizará en Jenkins ya que genera la documentación, mas no bloquea la consola)
 
@@ -84,13 +76,13 @@ Para habilitar la creación del sitio Web, diríjase a la pestaña `Settings` de
 
 ![ghpages1](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
 |:---:|
-|Figura 4: configuración de GitHub Pages - parte 1 |
+|Figura 5: configuración de GitHub Pages - parte 1 |
 
 Y descienda hasta encontrar la sección 'GitHub Pages'. 
 
 ![ghpages2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
 |:---:|
-|Figura 5: configuración de GitHub Pages - parte 2 |
+|Figura 6: configuración de GitHub Pages - parte 2 |
 
 Haga click en Source y elija la rama donde va a publicar la documentación (master o gh-pages) 
 
@@ -98,11 +90,29 @@ Haga click en Source y elija la rama donde va a publicar la documentación (mast
 
 ![ghpages3](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
 |:---:|
-|Figura 6: configuración de GitHub Pages - parte 3 |
+|Figura 7: configuración de GitHub Pages - parte 3 |
 
 Guarde los cambios. El repositorio ya está listo.
 
 ## Generación y publicación de la documentación desde Jenkins
 
+**Nota**: Antes de proceder con la configuración, asegúrese de haber seguido los pasos [aquí](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/Integraci%C3%B3n-Continua---Instalaci%C3%B3n) para configurar Jenkins. En particular instalar el plugin de NodeJs y definir los paquetes globales a instalar (entre ellos `@compodoc/compodoc`)
 
+En el [tutorial de pruebas y cubrimiento del Front](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/jenkinsfront) se explicó cómo probar la aplicación en Angular. Lo que se va a explicar a continuación lo puede agregar a esa tarea, o crear una aparte.
+
+### npm run compodoc-jenkins
+
+Dentro de la tarea que configuró para las pruebas o la que creó aparte, agregue este comando:
+
+`npm run compodoc-jenkins`
+
+![ghpages-gen-doc](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 8: comando generación de la documentación |
+
+Si ejecuta esta tarea debería ver lo siguiente:
+
+![ghpages-builddoc](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 9: generación de la documentación en Jenkins |
  
