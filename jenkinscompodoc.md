@@ -64,6 +64,45 @@ Para generar la documentación utilizando Compodoc, se utilizan los scripts que 
 
 `npm run compodoc-jenkins` -> Compodoc creará/actualizará la carpeta /documentation con la documentación del código (Se utilizará en Jenkins ya que genera la documentación, mas no bloquea la consola)
 
-### ¿Qué documenta?
+## GitHub Pages
+
+GitHub Pages es una herramienta de GitHub para crear fácilmente páginas web, por eso es ideal para montar la documentación de la aplicación en línea dentro del proceso de integración continua.
+
+### ¿Cómo funciona?
+
+Para poder crear una página de GitHub Pages para la documentación de su proyecto se cuenta con varias opciones. Las dos más relevantes son:
+
+1. La primera es crear una rama "solitaria" dentro del mismo repositorio del código, la cual **obligatoriamente**
+debe llamarse **gh-pages**. Es esta rama contendría únicamente los archivos generados por Compodoc (es decir los que se encuentran en la carpeta /documentation al mismo nivel del `package.json`).
+2. La segunda, y la que se detallará a profundidad en este tutorial, es crear un repositorio aparte para la documentación. Allí, tiene la opción de ubicar los archivos bien sea en la rama `master` o crear una rama `gh-pages`. 
+
+Para más detalles sobre la configuración de GitHub Pages, haga click [aquí](https://help.github.com/articles/configuring-a-publishing-source-for-github-pages/).
+
+En este caso, se creó un repositorio aparte (opción 2) y dentro de él se creó una rama 'gh-pages'.
+
+Para habilitar la creación del sitio Web, diríjase a la pestaña `Settings` de su repositorio
+
+![ghpages1](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 4: configuración de GitHub Pages - parte 1 |
+
+Y descienda hasta encontrar la sección 'GitHub Pages'. 
+
+![ghpages2](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 5: configuración de GitHub Pages - parte 2 |
+
+Haga click en Source y elija la rama donde va a publicar la documentación (master o gh-pages) 
+
+**Atención**: ya debe haber creado manualmente la rama `gh-pages` pues no es creada automáticamente por GitHub.
+
+![ghpages3](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 6: configuración de GitHub Pages - parte 3 |
+
+Guarde los cambios. El repositorio ya está listo.
+
+## Generación y publicación de la documentación desde Jenkins
 
 
+ 
