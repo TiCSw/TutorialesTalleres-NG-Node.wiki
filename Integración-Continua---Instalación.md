@@ -35,7 +35,7 @@ Jenkins es servidor de automatización de código abierto que permite ejecutar t
 |:---:|
 |Figura 3: NodeJs Configuration |
 
-El comando completo es `forever@~0.15.3 debug@~2.6.0 newman@~4.1.0 mocha@~5.2.0 nyc@~13.0.1 chai@~4.1.2`
+El comando completo es `forever@~0.15.3 debug@~2.6.0 newman@~4.1.0 mocha@~5.2.0 nyc@~13.0.1 chai@~4.1.2 @compodoc/compodoc@~1.1.3`
 
 * Finalmente, diríjase a `Administrar Jenkins -> Configurar Sistema` y realice la configuración del servidor SonarQube. Nota: El servidor se instalará posteriormente. 
 
