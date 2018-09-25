@@ -35,7 +35,7 @@ En este apartado vamos a crear una nueva tarea para la construcción y ejecució
         "lint": "ng lint",
         "e2e": "ng e2e",
         "compodoc": "./node_modules/.bin/compodoc -p src/tsconfig.app.json -w -s",
-"compodoc-jenkins": "./node_modules/.bin/compodoc -p src/tsconfig.app.json",
+        "compodoc-jenkins": "./node_modules/.bin/compodoc -p src/tsconfig.app.json",
         "cibuild": "ng test --code-coverage  && ng build --prod --no-progress"
     },
 ```  
