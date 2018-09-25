@@ -100,7 +100,7 @@ Guarde los cambios. El repositorio ya está listo.
 
 En el [tutorial de pruebas y cubrimiento del Front](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/jenkinsfront) se explicó cómo probar la aplicación en Angular. Lo que se va a explicar a continuación lo puede agregar a esa tarea, o crear una aparte.
 
-### npm run compodoc-jenkins
+### La primera tarea
 
 Dentro de la tarea que configuró para las pruebas o la que creó aparte, agregue este comando:
 
@@ -115,4 +115,90 @@ Si ejecuta esta tarea debería ver lo siguiente:
 ![ghpages-builddoc](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
 |:---:|
 |Figura 9: generación de la documentación en Jenkins |
- 
+
+### El Plugin
+
+Una vez se ha ejecutado la tarea anterior, la documentación ha sido generada y está disponible en el workspace de esa tarea. 
+
+Puesto que el repositorio donde vamos a albergar la documentación es diferente, debemos instalar el plugin `Copy Artifact Plugin`. Para ello, diríjase a la sección "Manage Jenkins" desde el tablero de control principal de Jenkins, y seleccione la opción "Manage Plugins".
+
+![ghpages-plugins](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 10: 'Manage plugins' |
+
+Allí, seleccione la pestaña "Available", escriba en la barra de búsqueda "Copy Artifact Plugin", selecciónelo y haga click en "Install without restart". Espere que la instalación termine y vuelva al tablero principal.
+
+### La segunda tarea
+
+El objetivo de esta tarea es copiar:
+
+- Copiar los archivos generados por Compodoc
+- Subirlos al repositorio dedicado a la documentación que funcionará en GitHub Pages
+
+Cee una nueva tarea de tipo "Freestyle project". Asígnele el nombre que prefiera.
+
+Configure el repositorio. Esta vez es importante especificar un nombre para este repositorio, así como la rama sobre la que se va a publicar la documentación:
+
+* Debe hacer click en "Advanced" y definir un nombre para el repositorio. En este caso se definió 'gh-pages'
+* Debe definir el "Branch Specifier". En este caso, puesto que la documentación va a estar alojada en la rama 'gh-pages' se especifica ese nombre.
+
+![ghpages-git](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 11: configuración del repositorio de la tarea 2 |
+
+Luego, en la configuración del Build, agregue un paso de tipo "Copy artifacts from another project" 
+
+![ghpages-copy](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 12: nuevo paso Copy Artifacts |
+
+Configúre este paso como en la imagen a continuación:
+
+![ghpages-copyconf](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 13: configuración del paso Copy artifacts |
+
+Agregue otro paso de tipo "Shell" o "Comando de windows" según sistema operativo y copie los siguientes comandos:
+
+`git add .`
+
+`git commit -m "Update from Jenkins"` (El mensaje del commit lo puede definir usted)
+
+![ghpages-commit](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 14: comandos para el commit |
+
+Finalmente, agregue una "Post-build action" de tipo "Git publisher" y configúrela de esta forma:
+
+![ghpages-gitpush](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 15: configuración del Git Publisher |
+
+Debe prestar atención a los nombres de la rama a publicar y del repositorio de destino. Estos fueron los nombres que se definieron más arriba en la configuración del Git de la tarea.
+
+### Enlance entre las dos tareas
+
+Regrese a la primera tarea y agregue una "Post-build action" de tipo "Build other projects". Allí escriba y seleccione el nombre que le asignó a la segunda tarea.
+
+![ghpages-postbuildtarea1](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 16: Post-build action de la tarea 1 |
+
+### Ejecución
+
+Ahora, cuando se ejecute la tarea que genera la documentación, automáticamente después se ejecutara la tarea que se encarga de publicar la documentación en GitHub Pages.
+
+La ejecución de esta última tarea debería verse así:
+
+![ghpages-postbuildtarea1](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 17: ejecución de la tarea que publica la documentación|
+
+Después de esto, la documentación estará disponible en su repositorio y, unos minutos después, disponible en el link de GitHub Pages de su repositorio.
+
+
+![ghpages-gitpush](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 18: documentación publicada por Jenkins en GitHub|
+
+**Nota**: el push no va a funcionar si no hay cambios, así que no puede probar varias veces hacer push si no hay ningún cambio
