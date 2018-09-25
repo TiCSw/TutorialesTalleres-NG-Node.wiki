@@ -30,12 +30,6 @@ En el archivo `package.json`, agregue los siguientes scripts:
 |:---:|
 |Figura 1: scripts para correr Compodoc |
 
-Estos scripts le permitirán ejecutar los comandos:
-
-`npm run compodoc` para generar la documentación de su código y correrla en local
-
-`npm run compodoc-jenkins` para generar la documentación sin correrla automáticamente (para no bloquear la consola de Jenkins)
-
 ### ¿Cómo documentar el código?
 
 Compodoc reconoce la documentación del código que está ÚNICAMENTE en este formato:
@@ -58,5 +52,18 @@ Para ver ejemplos de la documentación puede ver [este link](https://github.com/
 |:---:|
 |Figura 2: ejemplo de la documentación del código |
 
+### ¿Cómo generar la documentación?
+
+Para generar la documentación utilizando Compodoc, se utilizan los scripts que se agregaron al `package.json`:
+
+`npm run compodoc` -> Compodoc creará/actualizará la carpeta /documentation con la documentación del código, y la correrá en local (es decir que si accede a `localhost:8080` (por defecto) podrá verla
+
+![compodoclocal](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/ci-gitfront.png)
+|:---:|
+|Figura 3: documentación corriendo en local |
+
+`npm run compodoc-jenkins` -> Compodoc creará/actualizará la carpeta /documentation con la documentación del código (Se utilizará en Jenkins ya que genera la documentación, mas no bloquea la consola)
+
+### ¿Qué documenta?
 
 
