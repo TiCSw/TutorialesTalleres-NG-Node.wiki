@@ -63,9 +63,9 @@ Para crear un autor es necesario hacer uso de los formularios de Angular.
 
 Para que un formulario pueda representar a un objeto, es necesario tener en cuenta:
 
-1. El formulario debe tener un identificador (name) y se le debe asignar un nombre y un tipo al objeto que lo representa. También se debe definir la acción a realizar cuando se envía el formulario (ngSubmit).
+1. El formulario debe tener un identificador (**name**) y se le debe asignar un nombre y un tipo al objeto que lo representa. También se debe definir la acción a realizar cuando se envía el formulario **(ngSubmit)**.
 
-`<form **name="author"** (ngSubmit)="f.form.valid && createAuthor()" **#f="ngForm"** novalidate>`
+`<form name="author" (ngSubmit)="f.form.valid && createAuthor()" #f="ngForm" novalidate>`
 
 El `ngSubmit` define en este caso que **únicamente** si el formulario es válido (la validación se abordará más adelante en esta guía), se debe llamar la función `createAuthor()`.
 
@@ -73,18 +73,18 @@ El `ngSubmit` define en este caso que **únicamente** si el formulario es válid
 
 Por ejemplo, para el nombre del autor:
 
-`<input type="text" **name="authorName"** class="form-control" id="authorName" **[(ngModel)]="author.name"** #authorName="ngModel" [ngClass]="{ 'is-invalid': f.submitted && authorName.invalid }" **required**>`
+`<input type="text" name="authorName" class="form-control" id="authorName" [(ngModel)]="author.name" #authorName="ngModel" [ngClass]="{ 'is-invalid': f.submitted && authorName.invalid }" required>`
 
-* Name: define el nombre/identificador del campo
-* [(ngModel)]: asigna el atributo que representa el campo
-* required: si está presente, quiere decir que es un campo que no es opcional y debe ser completado por el usuario
+* **Name**: define el nombre/identificador del campo
+* **[(ngModel)]**: asigna el atributo que representa el campo
+* **required**: si está presente, quiere decir que es un campo que no es opcional y debe ser completado por el usuario
 
 Los otros elementos están relacionados con la validación y serán explicados más adelante.
 
 3. Debe tener por lo menos un botón `submit`, pero se pueden agregar otros botones que realizan diferentes acciones especificando que son de tipo `button` y no `submit`.
 
-`<button **type="submit"** class="btn btn-primary">Create</button>`
-`<button **type="button"** class="btn btn-danger" (click)="cancelCreation()">Cancel</button>`
+`<button type="submit" class="btn btn-primary">Create</button>`
+`<button type="button" class="btn btn-danger" (click)="cancelCreation()">Cancel</button>`
 
 Al boton de `type="submit"` no es necesario definirle una acción ya que ejecutará lo definido en el `ngSubmit`.
 En el caso de los botones adicionales, como es el caso del botón cancelar, se le debe especificar que es tipo `button` (si no se especifica, el formulario asumirá que también es un botón submit y en este caso crearía un autor), y definir una acción en `(click)` (el nombre de la función a llamar).
