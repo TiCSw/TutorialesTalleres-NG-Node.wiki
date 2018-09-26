@@ -13,6 +13,7 @@
 * [Paso 1c: listar libros, autores, editoriales (con back con BD)](bookpaso1c)
 * [Paso 2:  mostrar el detalle de un libro, un autor y una editorial](paso2)
 * [Paso 3:  listar las críticas de un libro, paginar y cambiar el navbar y el footer](paso3)
+* [Paso 4:  CRUD de libros, autores, editoriales y agregar una crítica](paso4)
 
 ## Taller Sports
 
