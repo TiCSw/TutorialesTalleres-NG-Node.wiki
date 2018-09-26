@@ -169,4 +169,27 @@ Este mensaje de error es enseguida mostrado al usuario para informarle por qué 
 
 ### Validación de los formularios
 
+Un elemento importante de los formularios es su validación. Este constituye un primer control y contribuye a asegurar que los datos que ingresan a la base de datos son los que se esperaría que ingresaran.
+
+|![book4-9-authorsvalidateerror](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-9-rechazovalidarautor.png)|
+|:---:|
+|Figura 10: Validación de un formulario |
+
+La validación implementada en este ejemplo es básica, pero se encarga de revisar que todos los campos necesarios hayan sido completados antes de enviar la petición desde el front al API REST.
+
+Para lograrlo se tuvieron en cuenta los siguientes elementos:
+
+1. En el (ngSubmit) del tag del formulario se debe especificar que la función solo debe ejecutarse si el formulario es válido (**f.form.valid**):
+
+`(ngSubmit)="f.form.valid && createAuthor()"`
+
+2. En cada uno de los campos se deben especificar dos cosas:
+
+`<input type="text" name="authorImage" class="form-control" id="authorImage" [(ngModel)]="author.image" #authorImage="ngModel" [ngClass]="{ 'is-invalid': f.submitted && authorImage.invalid }" required>`
+
+`<div class="invalid-feedback">`
+   `<div>The author's description is missing</div>`
+`</div>`
+
+
 ### Comunicación entre componentes @Output()
