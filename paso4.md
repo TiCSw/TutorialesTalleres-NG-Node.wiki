@@ -84,6 +84,7 @@ Los otros elementos están relacionados con la validación y serán explicados m
 3. Debe tener por lo menos un botón `submit`, pero se pueden agregar otros botones que realizan diferentes acciones especificando que son de tipo `button` y no `submit`.
 
 `<button type="submit" class="btn btn-primary">Create</button>`
+
 `<button type="button" class="btn btn-danger" (click)="cancelCreation()">Cancel</button>`
 
 Al boton de `type="submit"` no es necesario definirle una acción ya que ejecutará lo definido en el `ngSubmit`.
