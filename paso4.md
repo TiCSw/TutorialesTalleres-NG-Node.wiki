@@ -2,12 +2,12 @@
 
 Los requerimientos de este nuevo paso son los siguientes:
 
-1. Crear/editar/eliminar un libro
-2. Crear/editar/eliminar un autor
-3. Crear/editar/eliminar una editorial
+1. Crear/editar/eliminar un autor
+2. Crear/editar/eliminar una editorial
+3. Crear/editar/eliminar un libro
 4. Crear una crítica de un libro
 
-Para cumplir con estos requerimientos se abordan varios temas:
+Para cumplir con estos requerimientos se abordarán varios temas que se listan a continuación:
 
 * ¿Cómo utilizar los formularios de Angular6 (binding, validación y reinicio)?
 * ¿Cómo agregar a la barra de navegación un item dropdown?
@@ -34,3 +34,21 @@ Y el front:
 
 `ng serve`
 
+## 1. Crear, editar y eliminar un autor
+
+|![book4-lista-autores-1](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-dropschema.png)|
+|:---:|
+|Figura 1: la lista de autores |
+
+### Front
+
+Del lado del front, para comenzar es necesario crear los componentes necesarios para este requerimiento.
+
+Estos componentes son:
+
+* AuthorCreateComponent
+* AuthorEditComponent
+
+La eliminación de un autor se hace directamente desde la lista de autores (es decir el componente AuthorListComponent.
+
+#### AuthorCreateComponent
