@@ -171,9 +171,9 @@ Este mensaje de error es enseguida mostrado al usuario para informarle por qué 
 
 Un elemento importante de los formularios es su validación. Este constituye un primer control y contribuye a asegurar que los datos que ingresan a la base de datos son los que se esperaría que ingresaran.
 
-|![book4-9-authorsvalidateerror](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-9-rechazovalidarautor.png)|
+|![book4-10-validateform](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-9-rechazovalidarautor.png)|
 |:---:|
-|Figura 10: Validación de un formulario |
+|Figura 10: validación de un formulario |
 
 La validación implementada en este ejemplo es básica, pero se encarga de revisar que todos los campos necesarios hayan sido completados antes de enviar la petición desde el front al API REST.
 
@@ -183,7 +183,7 @@ Para lograrlo se tuvieron en cuenta los siguientes elementos:
 
 `(ngSubmit)="f.form.valid && createAuthor()"`
 
-2. En cada uno de los campos se deben especificar dos cosas:
+2. En cada uno de los campos se deben especificar tres cosas:
 
 `<input type="text" name="authorImage" class="form-control" id="authorImage" [(ngModel)]="author.image" #authorImage="ngModel" [ngClass]="{ 'is-invalid': f.submitted && authorImage.invalid }" required>`
 
@@ -193,5 +193,22 @@ Para lograrlo se tuvieron en cuenta los siguientes elementos:
 
 `</div>`
 
+* **"ngModel"**: debe definirse un nombre para el campo y especificar que es de tipo ngModel
+* **[ngClass]**: la clase css que se encarga de hacer que el borde del campo sea rojo es `is-invalid`. En la especificación del ngClass se activa esta clase si el formulario ha intentado ser enviado (_f.submitted_) y el campo ngModel es inválido (ej. _authorImage.invalid_)
+* **El mensaje de error**: el mensaje de error en caso de que la validación arroje un error se define inmediatamente después del campo y su clase css es `invalid-feedback`.
+
+En el caso del campo del _datepicker_ el tratamiento es un poco diferente:
+
+|![book4-11-validatebirthdate](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-9-rechazovalidarautor.png)|
+|:---:|
+|Figura 11: validación del campo de la fecha de nacimiento (datepicker) |
+
+Aquí es necesario incluir tanto el `input` como el mensaje de error dentro de un div que tenga la clase `is-invalid`. 
+
+El campo a su vez, es `is-invalid` si:
+
+`[ngClass]="{'is-invalid': f.submitted && (authorBirthDate.untouched || authorBirthDate.invalid) }"`
+
+Es decir si el formulario ha intentado ser enviado y el campo se encuentra vacío. Debido al _datepicker_ se debe validar si el campo es `untouched` (no se ha escrito o hecho click).
 
 ### Comunicación entre componentes @Output()
