@@ -171,7 +171,7 @@ Este mensaje de error es enseguida mostrado al usuario para informarle por qué 
 
 Un elemento importante de los formularios es su validación. Este constituye un primer control y contribuye a asegurar que los datos que ingresan a la base de datos son los que se esperaría que ingresaran.
 
-|![book4-10-validateform](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-9-rechazovalidarautor.png)|
+|![book4-10-validateform](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-10-validacion.png)|
 |:---:|
 |Figura 10: validación de un formulario |
 
@@ -199,7 +199,7 @@ Para lograrlo se tuvieron en cuenta los siguientes elementos:
 
 En el caso del campo del _datepicker_ el tratamiento es un poco diferente:
 
-|![book4-11-validatebirthdate](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-9-rechazovalidarautor.png)|
+|![book4-11-validatebirthdate](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-11-validacionbirthdate.png)|
 |:---:|
 |Figura 11: validación del campo de la fecha de nacimiento (datepicker) |
 
