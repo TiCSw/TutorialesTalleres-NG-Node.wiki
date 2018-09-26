@@ -188,9 +188,11 @@ Para lograrlo se tuvieron en cuenta los siguientes elementos:
 `<input type="text" name="authorImage" class="form-control" id="authorImage" [(ngModel)]="author.image" #authorImage="ngModel" [ngClass]="{ 'is-invalid': f.submitted && authorImage.invalid }" required>`
 
 `
+
 <div class="invalid-feedback">
    <div>The author's description is missing</div>
 </div>
+
 `
 
 
