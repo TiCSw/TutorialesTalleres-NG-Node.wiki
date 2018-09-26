@@ -36,7 +36,7 @@ Y el front:
 
 ## 1. Crear, editar y eliminar un autor
 
-|![book4-lista-autores](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-dropschema.png)|
+|![book4-lista-autores](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-1-listaautores.png)|
 |:---:|
 |Figura 1: la lista de autores |
 
@@ -53,7 +53,7 @@ La eliminación de un autor se hace directamente desde la lista de autores (es d
 
 #### AuthorCreateComponent
 
-|![book4-2-crearautor](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-dropschema.png)|
+|![book4-2-crearautor](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-2-crearautor.png)|
 |:---:|
 |Figura 2: crear un autor |
 
@@ -93,13 +93,13 @@ En el caso de los botones adicionales, como es el caso del botón cancelar, se l
 
 `ngbDatepicker #d="ngbDatepicker" (click)="d.toggle()"` 
 
-|![book4-3-authorcreatecomponenthtml](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-dropschema.png)|
+|![book4-3-authorcreatecomponenthtml](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-3-formulariocrearautor.png)|
 |:---:|
 |Figura 3: AuthorCreateComponent - html |
 
 **El binding en el Typescript del componente**
 
-|![book4-4-authorcreatecomponenttype](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-dropschema.png)|
+|![book4-4-authorcreatecomponenttype](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-4-authorcreatets.png)|
 |:---:|
 |Figura 4: AuthorCreateComponent - TypeScript |
 
@@ -115,7 +115,7 @@ Es necesario crear este objeto intermedio porque modificar directamente `author.
 
 **El servicio**
 
-|![book4-5-authorcreatesrv](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-dropschema.png)|
+|![book4-5-authorcreatesrv](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-5-authorcreatesrv.png)|
 |:---:|
 |Figura 5: servicio para crear un autor |
 
@@ -127,7 +127,7 @@ El servicio en este caso realiza una petición de tipo `post`. Ésta recibe como
 
 Del lado del controlador basta con definir la ruta, y especificar que es una petición de tipo **post**.
 
-|![book4-6-authorsctrl](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-dropschema.png)|
+|![book4-6-authorsctrl](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-6-authorsctrl.png)|
 |:---:|
 |Figura 6: AuthorsCtrl |
 
@@ -141,13 +141,13 @@ Este objeto es el que se envía al servicio para poder proceder a la creación e
 
 Del lado de los servicios, se creó la función createAuthor que recibe por parámetro el autor a crear.
 
-|![book4-7-authorssrvcreate](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-dropschema.png)|
+|![book4-7-authorssrvcreate](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-7-crearautor.png)|
 |:---:|
 |Figura 7: AuthorsSrv - createAuthor() |
 
 Debido a las reglas de negocio, como por ejemplo que un autor no se puede registrar más de una vez, antes de crearlo se debe validar.
 
-|![book4-8-authorssrvvalidate](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-dropschema.png)|
+|![book4-8-authorssrvvalidate](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-8-validarautor.png)|
 |:---:|
 |Figura 8: AuthorsSrv - validateAuthor() |
 
@@ -162,7 +162,7 @@ error({
 
 Que se muestra al usuario de esta forma:
 
-|![book4-9-authorsvalidateerror](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-dropschema.png)|
+|![book4-9-authorsvalidateerror](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-9-rechazovalidarautor.png)|
 |:---:|
 |Figura 9: AuthorsSrv - validateAuthor() |
 
