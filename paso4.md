@@ -121,4 +121,49 @@ Es necesario crear este objeto intermedio porque modificar directamente `author.
 
 El servicio en este caso realiza una petición de tipo `post`. Ésta recibe como primer parámetro la URL del API Rest destinada a esta petición, y en segundo lugar el objeto a crear. En tercer lugar se envían los `headers` de la petición para no tener problemas de tipo `CORS`.
 
+### API REST
+
+#### Controlador
+
+Del lado del controlador basta con definir la ruta, y especificar que es una petición de tipo **post**.
+
+|![book4-6-authorsctrl](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-dropschema.png)|
+|:---:|
+|Figura 6: AuthorsCtrl |
+
+El JSON enviado por el front que contiene el objeto que representa al autor se obtiene directamente de la petición:
+
+`var author = req.body;`
+
+Este objeto es el que se envía al servicio para poder proceder a la creación en la base de datos.
+
+#### Servicio
+
+Del lado de los servicios, se creó la función createAuthor que recibe por parámetro el autor a crear.
+
+|![book4-7-authorssrvcreate](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-dropschema.png)|
+|:---:|
+|Figura 7: AuthorsSrv - createAuthor() |
+
+Debido a las reglas de negocio, como por ejemplo que un autor no se puede registrar más de una vez, antes de crearlo se debe validar.
+
+|![book4-8-authorssrvvalidate](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-dropschema.png)|
+|:---:|
+|Figura 8: AuthorsSrv - validateAuthor() |
+
+En este caso se valida que no se encuentre otro autor con el mismo nombre y fecha de nacimiento en la base de datos. En el caso de que sí lo haya, se envía un error con el código 405:
+
+`
+error({
+       errorCode: 405,
+       errorMessage: 'There\'s already an author in the system with that name and birthdate. Check and try again.'
+});
+`
+
+Que se muestra al usuario de esta forma:
+
+|![book4-9-authorsvalidateerror](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book3-dropschema.png)|
+|:---:|
+|Figura 9: AuthorsSrv - validateAuthor() |
+
 
