@@ -1,4 +1,4 @@
-## Documentación del Front en Angular 6 (Jenkins + Compodoc + Github Pages)
+# Documentación del Front en Angular 6 (Jenkins + Compodoc + Github Pages)
 
 La generación y la documentación del código hacen parte del proceso de integración continua.
 
