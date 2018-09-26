@@ -161,10 +161,12 @@ error({
 });
 `
 
-Que se muestra al usuario de esta forma:
+Este mensaje de error es enseguida mostrado al usuario para informarle por qué el autor no fue creado:
 
 |![book4-9-authorsvalidateerror](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-9-rechazovalidarautor.png)|
 |:---:|
 |Figura 9: AuthorsSrv - validateAuthor() |
 
+### Validación de los formularios
 
+### Comunicación entre componentes @Output()
