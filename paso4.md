@@ -215,4 +215,34 @@ Es decir si el formulario ha intentado ser enviado y el campo se encuentra vací
 
 Hasta este punto, ya hemos utilizado los @Input() para transmitir información de un componente "padre" a un componente hijo. Lo mismo puede lograrse en el sentido contrario al utilizar @Output().
 
-El ejemplo más sencillo es el botón de cancelar en el formato de creación del 
+El ejemplo más sencillo es el botón de cancelar en el formato de creación de un autor. Cuando un usuario hace click en este botón, es necesario informarle al componente padre (AuthorListComponent) que el usuario ya no quiere crear un autor, y por tanto debe esconder este componente.
+
+El botón "Cancel" es de tipo `button`, es decir que al ser presionado no ejecuta la función especificada en `(click)` y no la del `ngSubmit`.
+
+|![book4-12-cancelhtml](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-12-htmlcancel.png)|
+|:---:|
+|Figura 12: código HTML del botón cancelar |
+
+Esta función `cancel()` utiliza el @Output() de tipo EventEmitter que se convierte en el canal de comunicación del componente hijo al componente padre. De esta forma cuando el usuario presiona el botón cancelar, la función se encarga de emitir el evento a través del @Output()
+
+|![book4-13-outputchild](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-13-outputchild.png)|
+|:---:|
+|Figura 13: el @Output() |
+
+|![book4-14-cancelCreation](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-14-cancelCreation.png)|
+|:---:|
+|Figura 14: la función cancel() |
+
+Este @Output() está ligado con una función del componente padre por medio de una anotación en el HTML del componente AuthorListComponent.
+
+|![book4-15-outputparent](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-15-outputparent.png)|
+|:---:|
+|Figura 15: la anotación en el componente padre que hace referencia al @Output() |
+
+La anotación `(cancel)="showHideCreate()"` quiere decir que el @Output() cuando se emite el @Output() `cancel` del componente hijo, se debe ejecutar la función `showHideCreate()` que es la que se encarga de esconder el componente.
+
+|![book4-16.showHideCreate](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-16.showHideCreate.png)|
+|:---:|
+|Figura 16: función showHideCreate() en el AuthorListComponent |
+
+Esta misma lógica se utiliza en repetidas ocasiones en este caso. Por ejemplo, el AuthorCreateComponent tiene dos @Output(): uno para cancelar, y otro para informarle al componente padre que un autor ha sido creado y que debe refrescar la lista de autores para incorporarlo.
