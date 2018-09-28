@@ -212,3 +212,7 @@ El campo a su vez, es `is-invalid` si:
 Es decir si el formulario ha intentado ser enviado y el campo se encuentra vacío. Debido al _datepicker_ se debe validar si el campo es `untouched` (no se ha escrito o hecho click).
 
 ### Comunicación entre componentes @Output()
+
+Hasta este punto, ya hemos utilizado los @Input() para transmitir información de un componente "padre" a un componente hijo. Lo mismo puede lograrse en el sentido contrario al utilizar @Output().
+
+El ejemplo más sencillo es el botón de cancelar en el formato de creación del 
