@@ -167,7 +167,7 @@ Este mensaje de error es enseguida mostrado al usuario para informarle por qué 
 |:---:|
 |Figura 9: AuthorsSrv - validateAuthor() |
 
-### Validación de los formularios
+## Validación de los formularios
 
 Un elemento importante de los formularios es su validación. Este constituye un primer control y contribuye a asegurar que los datos que ingresan a la base de datos son los que se esperaría que ingresaran.
 
@@ -211,7 +211,7 @@ El campo a su vez, es `is-invalid` si:
 
 Es decir si el formulario ha intentado ser enviado y el campo se encuentra vacío. Debido al _datepicker_ se debe validar si el campo es `untouched` (no se ha escrito o hecho click).
 
-### Comunicación entre componentes @Output()
+## Comunicación entre componentes @Output()
 
 Hasta este punto, ya hemos utilizado los @Input() para transmitir información de un componente "padre" a un componente hijo. Lo mismo puede lograrse en el sentido contrario al utilizar @Output().
 
@@ -246,3 +246,5 @@ La anotación `(cancel)="showHideCreate()"` quiere decir que el @Output() cuando
 |Figura 16: función showHideCreate() en el AuthorListComponent |
 
 Esta misma lógica se utiliza en repetidas ocasiones en este caso. Por ejemplo, el AuthorCreateComponent tiene dos @Output(): uno para cancelar, y otro para informarle al componente padre que un autor ha sido creado y que debe refrescar la lista de autores para incorporarlo.
+
+## Edición de un autor
