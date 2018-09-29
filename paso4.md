@@ -287,7 +287,7 @@ Cuando se ha recuperado la información del autor, ésta se pasa al servicio qui
 
 ### El nuevo componente compartido
 
-|![book4-22-listswapcomponent](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-21-updateAuthorSrv.png)|
+|![book4-22-listswapcomponent](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-22-booksInAuthorEdit.png)|
 |:---:|
 |Figura 22: el nuevo componente compartido ListSwapComponent | 
 
@@ -297,11 +297,11 @@ Este componente compartido, ListSwapComponent, se comunica con el componente pad
 
 Para lograr esto, hay un ligero cambio en la especificación de la función que está atada en el componente padre y el EventEmitter. La función debe recibir como parámetro un objeto $event. Este objeto en este caso es la lista actualizada de libros del autor, la cual es asignada al autor que se está editando.
 
-|![books4-23-listswaptag](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-21-updateAuthorSrv.png)|
+|![books4-23-listswaptag](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-23-listswaptag.png)|
 |:---:|
 |Figura 23: el nuevo componente compartido ListSwapComponent | 
 
-|![books4-24-updateBook](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-21-updateAuthorSrv.png)|
+|![books4-24-updateBook](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-24-updateBook.png)|
 |:---:|
 |Figura 24: la función que actualiza los libros del autor de acuerdo con la información recibida del ListSwapComponent | 
 
@@ -314,13 +314,13 @@ Para que el componente sea genérico se especificó que reciba cuatro elementos:
 3. La lista inicial de elementos de la izquierda `left`
 4. La lista inicial de elementos de la derecha `right`
 
-|![book4-25-basicelementslsc](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-21-updateAuthorSrv.png)|
+|![book4-25-basicelementslsc](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-25-basicelementslsc.png)|
 |:---:|
 |Figura 25: elementos básicos del ListSwapComponent | 
 
 Siempre que se presiona en un elemento, se actualiza el elemento seleccionado `selectedItem`. Esto para modificar la clase css del elemento y habilitar el botón correspondiente para mover el elemento a la otra lista.
 
-|![book4-26-selecteditem](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-21-updateAuthorSrv.png)|
+|![book4-26-selecteditem](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-26-selecteditem.png)|
 |:---:|
 |Figura 26: el usuario selecciona un elemento de una de las listas |
 
@@ -334,7 +334,7 @@ Lo que esto quiere decir es que la clase css del elemento es `active` si el id d
 
 (click)="select(item)"
 
-|![book4-27-selectitem](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-21-updateAuthorSrv.png)|
+|![book4-27-selectitem](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-27-selectitem.png)|
 |:---:|
 |Figura 27: select(item) |
 
@@ -347,3 +347,8 @@ Para lograr mostrar únicamente el botón que mueve de izquierda a derecha si el
 `<button type="button" class="btn btn-outline-primary" *ngIf="right.includes(selectedItem)"(click)="addToLeft()"><span class="fa fa-chevron-left"></span></button>`
 
 De esta forma se valida que solo se active el botón que cumpla con la condición de que la lista que le corresponde incluye el elemento seleccionado. Es decir que si la lista de la izquierda `left` incluye el elemento seleccionado `selectedItem` (`*ngIf="left.includes(selectedItem)" `), el usuario tiene la posibilidad de mover ese elemento a la lista de la derecha y por lo tanto la condición se cumple, el botón se vuelve visible y si el usuario lo presiona se ejecuta la función `addToLeft()` (`(click)="addToRight()"`).
+
+
+|![books4-28-lschtml](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-28-lschtml.png)|
+|:---:|
+|Figura 28: el código HTML del ListSwapComponent |
