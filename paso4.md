@@ -456,11 +456,15 @@ Luego, se define el botón que mostrará o esconderá las opciones:
 
 Y finalmente se definen las opciones del menú con sus respectivos links:
 
-`<div class="dropdown-menu" aria-labelledby="navbarDropdown">
- <a class="dropdown-item"class="nav-item nav-link" routerLink="/books/list">See all</a>
- <div class="dropdown-divider"></div>
- <a class="dropdown-item"class="nav-item nav-link" routerLink="/books/add">Add new book</a>
-</div>`
+`<div class="dropdown-menu" aria-labelledby="navbarDropdown">`
+
+` <a class="dropdown-item"class="nav-item nav-link" routerLink="/books/list">See all</a>`
+
+` <div class="dropdown-divider"></div>`
+
+` <a class="dropdown-item"class="nav-item nav-link" routerLink="/books/add">Add new book</a>`
+
+`</div>`
 
 ## 4. Crear una crítica de un libro
 
