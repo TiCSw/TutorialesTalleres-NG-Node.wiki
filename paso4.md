@@ -359,3 +359,35 @@ Las funciones `addToLeft()` y `addToRight()` se encargan de mover el elemento a 
 |Figura 29: la función addToLeft() del ListSwapComponent |
 
 **Nota**: el componente fue pensado para que **la columna de la izquierda** sea siempre la de interés. Esto se verá en el otro uso que se le da en la edición de un libro.
+
+## Eliminar un autor
+
+Para eliminar un autor se agrego el botón rojo al lado del nombre de cada autor en el AuthorListComponent.
+
+Cuando un usuario presiona este botón se ejecuta la función `deleteAuthor()`. En esta función se introduce un nuevo elemento a la aplicación que son los `modalDialogService` para crear ventanas de confirmación.
+
+|![book4-30-deleteAuthor](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-28-lschtml.png)|
+|:---:|
+|Figura 30: el diálogo de confirmación para eliminar un autor y todos sus libros del BookStore |
+
+Para agregarlos fue necesario instalar una nueva dependencia: [ngx-modal-dialog](https://www.npmjs.com/package/ngx-modal-dialog).
+
+Con `ngx-modal-dialog` se puede crear cualquier tipo de ventana de diálogo. Para abrir una ventana se utiliza el código que se encuentra en la función deleteAuthor():
+
+|![book4-31-confirmdelete](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-28-lschtml.png)|
+|:---:|
+|Figura 31: la función deleteAuthor() |
+
+Entre los parámetros necesarios para mostrar la ventana se encuentra `childComponent`. En este caso, puesto que la ventana era de confirmación y no requería nada especial, se utilizó el componente que viene por defecto en `ngx-modal-dialog` (`SimpleModalComponent`), pero usted puede crear su propio componente y ubicarlo allí para que sea eso lo que se muestre.
+
+Esto quiere decir que allí se puede mostrar tanto una galería de imágenes, como una encuesta, etc. en función del componente que se asigne a la ventana.
+
+En el caso del `SimpleModalComponent`, se puede especificar qué botones tiene el diálogo, su clase css (si no se especifica, la clase por defecto es `btn-primary`) y la acción que se debe realizar cuando cada uno es presionado. 
+
+En este caso hay dos opciones. El botón "No" que cierra la ventana, y el botón "Yes" de tipo `btn-danger` que procede a eliminar al autor y a sus libros.
+
+Para esto se utiliza el nuevo servicio. Este a diferencia de los otros métodos de HTTP que ya se han utilizado (GET, POST y PUT) hace uso de DELETE.
+
+|![book4-32-deleteAuthorSrv](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-28-lschtml.png)|
+|:---:|
+|Figura 32: el servicio para borrar un autor |
