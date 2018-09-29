@@ -391,3 +391,17 @@ Para esto se utiliza el nuevo servicio. Este a diferencia de los otros métodos 
 |![book4-32-deleteAuthorSrv](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-28-lschtml.png)|
 |:---:|
 |Figura 32: el servicio para borrar un autor |
+
+Del lado del Back, se definió en el controlador la ruta para borrar un autor:
+
+|![book4-33-deleteAuthorCtrl](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-28-lschtml.png)|
+|:---:|
+|Figura 33: la ruta para borrar un autor en el API REST |
+
+Y en los servicios la lógica para borrarlo:
+
+|![book4-33-deleteAuthorSrvBack](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-28-lschtml.png)|
+|:---:|
+|Figura 34: el servicio que se encarga de borrar a un autor de la base de datos |
+
+Primero se borran los libros (no es necesario borrar de la tabla AUTHOR_BOOK puesto que por la referencia que tiene book_id a id, las filas se borrarán automáticamente de esa tabla) y finalmente el autor.
