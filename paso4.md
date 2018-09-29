@@ -400,8 +400,21 @@ Del lado del Back, se definió en el controlador la ruta para borrar un autor:
 
 Y en los servicios la lógica para borrarlo:
 
-|![book4-33-deleteAuthorSrvBack](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-34-deleteAuthorSrvBack.png)|
+|![book4-34-deleteAuthorSrvBack](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-34-deleteAuthorSrvBack.png)|
 |:---:|
 |Figura 34: el servicio que se encarga de borrar a un autor de la base de datos |
 
 Primero se borran los libros (no es necesario borrar de la tabla AUTHOR_BOOK puesto que por la referencia que tiene book_id a id, las filas se borrarán automáticamente de esa tabla) y finalmente el autor.
+
+## 2. Crear, editar y eliminar una editorial
+
+El desarrollo de este requerimiento es igual al de un autor.
+
+La única diferencia es la validación de las reglas de negocio pues en este caso se espera que dos editoriales nunca tengan el mismo nombre:
+
+|![book4-35-validateEditorial](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-34-deleteAuthorSrvBack.png)|
+|:---:|
+|Figura 35: la función que valida la creación/edición de una editorial |
+
+## 3. Crear, editar y eliminar un libro
+
