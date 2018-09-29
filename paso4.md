@@ -440,7 +440,7 @@ En el caso de la creación, la lista de la izquierda se inicializa vacía, mient
 
 Para crear un libro, se decidió agregar al nav bar de la aplicación un menú.
 
-|![book4-37a-lscbook](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-38-addReview.png)|
+|![book4-37a-lscbook](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-37a-dropdownMenu.png)|
 |:---:|
 |Figura 37a: el dropdown menu del navbar |
 
@@ -465,6 +465,10 @@ Y finalmente se definen las opciones del menú con sus respectivos links:
 ` <a class="dropdown-item"class="nav-item nav-link" routerLink="/books/add">Add new book</a>`
 
 `</div>`
+
+|![book4-37b-dropDownMenu](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-37b-dropdownMenu.png)|
+|:---:|
+|Figura 37b: código HTML del dropdown menu del NavBar |
 
 ## 4. Crear una crítica de un libro
 
