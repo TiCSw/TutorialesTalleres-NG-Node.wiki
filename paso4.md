@@ -418,3 +418,21 @@ La única diferencia es la validación de las reglas de negocio pues en este cas
 
 ## 3. Crear, editar y eliminar un libro
 
+La implementación de este requerimiento también es igual al caso de los autores y las editoriales.
+
+En este caso, las reglas de negocio que se validan es que dos libros no puedan tener el mismo ISBN:
+
+|![book4-36-validateBook](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-34-deleteAuthorSrvBack.png)|
+|:---:|
+|Figura 36: la función que valida la creación/edición de un libro |
+
+También, tanto para la creación como para la edición de un libro se utiliza el componente compartido `ListSwapComponent` para asignarle los autores:
+
+|![book4-37-lscbook](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-34-deleteAuthorSrvBack.png)|
+|:---:|
+|Figura 37: el componente ListSwapComponent reutilizado para la creación/edición de un libro |
+
+En este caso, los elementos de las listas son los autores en el BookStore. En la lista de la izquierda están los autores de un libro, mientras que en la lista de la derecha todos los otros autores del BookStore.
+
+En el caso de la creación, la lista de la izquierda se inicializa vacía, mientras que la lista de la derecha inicia con todos los autores que han sido creados.
+
