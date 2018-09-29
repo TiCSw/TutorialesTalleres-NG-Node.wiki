@@ -354,7 +354,7 @@ De esta forma se valida que solo se active el botón que cumpla con la condició
 
 Las funciones `addToLeft()` y `addToRight()` se encargan de mover el elemento a la nueva lista, y en el caso de `addToLeft()` de emitir el cambio para que el componente padre pueda actualizar la lista que le interesa `this.updateLeft.emit(this.left);`.
 
-|![books4-29-addToLeft](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-28-lschtml.png)|
+|![books4-29-addToLeft](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-29-addToLeft.png)|
 |:---:|
 |Figura 29: la función addToLeft() del ListSwapComponent |
 
@@ -366,7 +366,7 @@ Para eliminar un autor se agrego el botón rojo al lado del nombre de cada autor
 
 Cuando un usuario presiona este botón se ejecuta la función `deleteAuthor()`. En esta función se introduce un nuevo elemento a la aplicación que son los `modalDialogService` para crear ventanas de confirmación.
 
-|![book4-30-deleteAuthor](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-28-lschtml.png)|
+|![book4-30-deleteAuthor](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-30-deleteAuthor.png)|
 |:---:|
 |Figura 30: el diálogo de confirmación para eliminar un autor y todos sus libros del BookStore |
 
@@ -374,7 +374,7 @@ Para agregarlos fue necesario instalar una nueva dependencia: [ngx-modal-dialog]
 
 Con `ngx-modal-dialog` se puede crear cualquier tipo de ventana de diálogo. Para abrir una ventana se utiliza el código que se encuentra en la función deleteAuthor():
 
-|![book4-31-confirmdelete](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-28-lschtml.png)|
+|![book4-31-confirmdelete](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-31-confirmdelete.png)|
 |:---:|
 |Figura 31: la función deleteAuthor() |
 
@@ -388,19 +388,19 @@ En este caso hay dos opciones. El botón "No" que cierra la ventana, y el botón
 
 Para esto se utiliza el nuevo servicio. Este a diferencia de los otros métodos de HTTP que ya se han utilizado (GET, POST y PUT) hace uso de DELETE.
 
-|![book4-32-deleteAuthorSrv](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-28-lschtml.png)|
+|![book4-32-deleteAuthorSrv](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-32-deleteAuthorSrv.png)|
 |:---:|
 |Figura 32: el servicio para borrar un autor |
 
 Del lado del Back, se definió en el controlador la ruta para borrar un autor:
 
-|![book4-33-deleteAuthorCtrl](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-28-lschtml.png)|
+|![book4-33-deleteAuthorCtrl](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-33-deleteAuthorCtrl.png)|
 |:---:|
 |Figura 33: la ruta para borrar un autor en el API REST |
 
 Y en los servicios la lógica para borrarlo:
 
-|![book4-33-deleteAuthorSrvBack](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-28-lschtml.png)|
+|![book4-33-deleteAuthorSrvBack](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-34-deleteAuthorSrvBack.png)|
 |:---:|
 |Figura 34: el servicio que se encarga de borrar a un autor de la base de datos |
 
