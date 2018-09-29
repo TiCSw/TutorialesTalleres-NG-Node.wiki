@@ -10,8 +10,8 @@ Los requerimientos de este nuevo paso son los siguientes:
 Para cumplir con estos requerimientos se abordarán varios temas que se listan a continuación:
 
 * ¿Cómo utilizar los formularios de Angular6 (binding, validación y reinicio)?
-* ¿Cómo agregar a la barra de navegación un item dropdown?
 * ¿Cómo crear componentes compartidos más complejos (que no solo reciben datos, pero pueden informar e iniciar acciones en los componentes padres)?
+* ¿Cómo agregar a la barra de navegación un item dropdown?
 * ¿Cómo hacer pruebas unitarias a los servicios y al API?
 
 ## Checkout del paso 4
