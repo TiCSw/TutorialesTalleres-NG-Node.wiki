@@ -436,6 +436,34 @@ En este caso, los elementos de las listas son los autores en el BookStore. En la
 
 En el caso de la creación, la lista de la izquierda se inicializa vacía, mientras que la lista de la derecha inicia con todos los autores que han sido creados.
 
+### Dropdown menu en el navbar
+
+Para crear un libro, se decidió agregar al nav bar de la aplicación un menú.
+
+|![book4-37a-lscbook](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-38-addReview.png)|
+|:---:|
+|Figura 37a: el dropdown menu del navbar |
+
+Esto es posible utilizando las clases de Bootstrap 4 relacionadas con el dropdown.
+
+Primero es necesario especificar que la pestaña del navbar será de tipo `dropdown`:
+
+`li class="nav-item dropdown"`
+
+Luego, se define el botón que mostrará o esconderá las opciones:
+
+`<a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"> Books` </a>`
+
+Y finalmente se definen las opciones del menú con sus respectivos links:
+
+`
+<div class="dropdown-menu" aria-labelledby="navbarDropdown">
+ <a class="dropdown-item"class="nav-item nav-link" routerLink="/books/list">See all</a>
+ <div class="dropdown-divider"></div>
+ <a class="dropdown-item"class="nav-item nav-link" routerLink="/books/add">Add new book</a>
+</div>
+`
+
 ## 4. Crear una crítica de un libro
 
 Para crear una crítica de un libro se creó el componente BookAddReviewComponent el cual se insertó en el componente padre BookDetailsComponent:
