@@ -348,7 +348,14 @@ Para lograr mostrar únicamente el botón que mueve de izquierda a derecha si el
 
 De esta forma se valida que solo se active el botón que cumpla con la condición de que la lista que le corresponde incluye el elemento seleccionado. Es decir que si la lista de la izquierda `left` incluye el elemento seleccionado `selectedItem` (`*ngIf="left.includes(selectedItem)" `), el usuario tiene la posibilidad de mover ese elemento a la lista de la derecha y por lo tanto la condición se cumple, el botón se vuelve visible y si el usuario lo presiona se ejecuta la función `addToLeft()` (`(click)="addToRight()"`).
 
-
 |![books4-28-lschtml](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-28-lschtml.png)|
 |:---:|
 |Figura 28: el código HTML del ListSwapComponent |
+
+Las funciones `addToLeft()` y `addToRight()` se encargan de mover el elemento a la nueva lista, y en el caso de `addToLeft()` de emitir el cambio para que el componente padre pueda actualizar la lista que le interesa `this.updateLeft.emit(this.left);`.
+
+|![books4-29-addToLeft](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/books4-28-lschtml.png)|
+|:---:|
+|Figura 29: la función addToLeft() del ListSwapComponent |
+
+**Nota**: el componente fue pensado para que **la columna de la izquierda** sea siempre la de interés. Esto se verá en el otro uso que se le da en la edición de un libro.
