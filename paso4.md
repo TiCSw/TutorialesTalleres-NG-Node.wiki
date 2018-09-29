@@ -284,3 +284,66 @@ Cuando se ha recuperado la información del autor, ésta se pasa al servicio qui
 |![book4-21-updateAuthorSrv](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-21-updateAuthorSrv.png)|
 |:---:|
 |Figura 21: el servicio que se encarga de actualizar la información del autor | 
+
+### El nuevo componente compartido
+
+|![book4-22-listswapcomponent](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-21-updateAuthorSrv.png)|
+|:---:|
+|Figura 22: el nuevo componente compartido ListSwapComponent | 
+
+Un nuevo componente compartido ha sido creado en este paso. Este componente corresponde a dos listas entre las cuales se pueden intercambiar elementos y se utiliza tanto para la edición de un autor, como para la creación de un libro (esto se explicará más adelante).
+
+Este componente compartido, ListSwapComponent, se comunica con el componente padre que la utiliza a través de los @Output() que se explicaron en la sección anterior, pero no solo informa algo sino que también transmite propiamente información. En este caso, cada vez que los elementos de la columna izquierda cambian, la nueva lista es enviada al componente padre.
+
+Para lograr esto, hay un ligero cambio en la especificación de la función que está atada en el componente padre y el EventEmitter. La función debe recibir como parámetro un objeto $event. Este objeto en este caso es la lista actualizada de libros del autor, la cual es asignada al autor que se está editando.
+
+|![books4-23-listswaptag](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-21-updateAuthorSrv.png)|
+|:---:|
+|Figura 23: el nuevo componente compartido ListSwapComponent | 
+
+|![books4-24-updateBook](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-21-updateAuthorSrv.png)|
+|:---:|
+|Figura 24: la función que actualiza los libros del autor de acuerdo con la información recibida del ListSwapComponent | 
+
+#### ¿Cómo funciona?
+
+Para que el componente sea genérico se especificó que reciba cuatro elementos:
+
+1. El título de la columna de la izquierda `leftTitle`
+2. El título de la columna de la derecha `rightTitle`
+3. La lista inicial de elementos de la izquierda `left`
+4. La lista inicial de elementos de la derecha `right`
+
+|![book4-25-basicelementslsc](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-21-updateAuthorSrv.png)|
+|:---:|
+|Figura 25: elementos básicos del ListSwapComponent | 
+
+Siempre que se presiona en un elemento, se actualiza el elemento seleccionado `selectedItem`. Esto para modificar la clase css del elemento y habilitar el botón correspondiente para mover el elemento a la otra lista.
+
+|![book4-26-selecteditem](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-21-updateAuthorSrv.png)|
+|:---:|
+|Figura 26: el usuario selecciona un elemento de una de las listas |
+
+Este efecto se logra especificando dentro del tag de los elementos y de los botones un [ngClass].
+
+En el caso de los elementos de la lista, el tag incluye:
+
+`[ngClass]="{ 'active': selectedItem.id == item.id }"` 
+
+Lo que esto quiere decir es que la clase css del elemento es `active` si el id del `item` es igual al id del `selectedItem`. Puesto que cuando un usuario selecciona un item el valor del `selectedItem` cambia, esto asegura que la clase css del elemento activo cambie también:
+
+(click)="select(item)"
+
+|![book4-27-selectitem](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-21-updateAuthorSrv.png)|
+|:---:|
+|Figura 27: select(item) |
+
+En el caso de los botones, el tag es diferente. El código HTML especifica que hay dos botones: uno para mover un element de la lista de la derecha a la lista de la izquierda, y el otro para mover un elemento de la lista de la derecha a la lista de la izquierda.
+
+Para lograr mostrar únicamente el botón que mueve de izquierda a derecha si el elemento seleccionado está en la columna de la izquierda, o el botón de derecha a izquierda si el elemento seleccionado está en la columna de la derecha, se utilizan un `*ngIf`:
+
+`<button type="button" class="btn btn-outline-primary" *ngIf="left.includes(selectedItem)" `(click)="addToRight()"><span class="fa fa-chevron-right"></span></button>`
+
+`<button type="button" class="btn btn-outline-primary" *ngIf="right.includes(selectedItem)"(click)="addToLeft()"><span class="fa fa-chevron-left"></span></button>`
+
+De esta forma se valida que solo se active el botón que cumpla con la condición de que la lista que le corresponde incluye el elemento seleccionado. Es decir que si la lista de la izquierda `left` incluye el elemento seleccionado `selectedItem` (`*ngIf="left.includes(selectedItem)" `), el usuario tiene la posibilidad de mover ese elemento a la lista de la derecha y por lo tanto la condición se cumple, el botón se vuelve visible y si el usuario lo presiona se ejecuta la función `addToLeft()` (`(click)="addToRight()"`).
