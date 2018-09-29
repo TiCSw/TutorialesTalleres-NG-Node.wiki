@@ -436,3 +436,17 @@ En este caso, los elementos de las listas son los autores en el BookStore. En la
 
 En el caso de la creación, la lista de la izquierda se inicializa vacía, mientras que la lista de la derecha inicia con todos los autores que han sido creados.
 
+## 4. Crear una crítica de un libro
+
+Para crear una crítica de un libro se creó el componente BookAddReviewComponent el cual se insertó en el componente padre BookDetailsComponent:
+
+|![book4-38-lscbook](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-34-deleteAuthorSrvBack.png)|
+|:---:|
+|Figura 38: el nuevo componente BookAddReviewComponent |
+
+Cuando un usuario agrega una crítica, el componente que muestra la lista de críticas debe actualizarse para reflejar los cambios. 
+
+Puesto que en este caso ya no se habla únicamente de comunicación entre dos componentes sino entre tres (el componente padre BookDetailComponent y los componentes BookAddReviewComponent y BookReviewListComponent), se acude a utilizar otro tipo adicional de comunicación entre componentes.
+
+### Comunicación entre un componente padre y un componente hijo a través de @ViewChild()
+
