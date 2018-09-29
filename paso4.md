@@ -412,7 +412,7 @@ El desarrollo de este requerimiento es igual al de un autor.
 
 La única diferencia es la validación de las reglas de negocio pues en este caso se espera que dos editoriales nunca tengan el mismo nombre:
 
-|![book4-35-validateEditorial](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-34-deleteAuthorSrvBack.png)|
+|![book4-35-validateEditorial](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-35-validateEditorial.png)|
 |:---:|
 |Figura 35: la función que valida la creación/edición de una editorial |
 
@@ -422,13 +422,13 @@ La implementación de este requerimiento también es igual al caso de los autore
 
 En este caso, las reglas de negocio que se validan es que dos libros no puedan tener el mismo ISBN:
 
-|![book4-36-validateBook](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-34-deleteAuthorSrvBack.png)|
+|![book4-36-validateBook](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-36-validateBook.png)|
 |:---:|
 |Figura 36: la función que valida la creación/edición de un libro |
 
 También, tanto para la creación como para la edición de un libro se utiliza el componente compartido `ListSwapComponent` para asignarle los autores:
 
-|![book4-37-lscbook](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-34-deleteAuthorSrvBack.png)|
+|![book4-37-lscbook](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-37-lscbook.png)|
 |:---:|
 |Figura 37: el componente ListSwapComponent reutilizado para la creación/edición de un libro |
 
@@ -440,7 +440,7 @@ En el caso de la creación, la lista de la izquierda se inicializa vacía, mient
 
 Para crear una crítica de un libro se creó el componente BookAddReviewComponent el cual se insertó en el componente padre BookDetailsComponent:
 
-|![book4-38-lscbook](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-34-deleteAuthorSrvBack.png)|
+|![book4-38-lscbook](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-38-addReview.png)|
 |:---:|
 |Figura 38: el nuevo componente BookAddReviewComponent |
 
@@ -450,3 +450,28 @@ Puesto que en este caso ya no se habla únicamente de comunicación entre dos co
 
 ### Comunicación entre un componente padre y un componente hijo a través de @ViewChild()
 
+Hasta ahora la comunicación entre componentes padres y componentes hijos se ha basado en los @Output() de tipo EventEmitter. 
+
+A través de estos elementos se pueden emitir señales entre componentes, e incluso información como se vio en el caso del componente compartido de las dos listas. Sin embargo, este elemento no ejerce un control directo de un componente a otro.
+
+Para eso se pueden definir los elementos @ViewChild(). Basta con que el componente padre cree una variable así sobre uno de sus componentes hijos. En este ejemplo, en el componente BookDetailComponent se creó una variable de este tipo sobre el BookReviewListComponent.
+
+|![book4-39-viewChild](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-39-viewChild.png)|
+|:---:|
+|Figura 39: el componente BookReviewListComponent como una variable del BookDetailComponent |
+
+Cuando un usuario crea una crítica, el @Output() del BookAddReviewComponent emite una señal que le informa al BookDetailComponent que el libro tiene una nueva crítica. La función que se ejecuta en ese caso es updateReviews().
+
+|![book4-40-updateReviews](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-40-updateReviews.png)|
+|:---:|
+|Figura 40: la funcion updateReviews() del BookDetailComponent |
+
+Esta función utiliza la variable @ViewChild() que se definió para el BookReviewListComponent y ejecuta la función de ese componente que se encarga de actualizar las críticas `this.reviewListComponent.getReviews();`
+
+|![book4-41-postReview](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-41-postReview.png)|
+|:---:|
+|Figura 41: un usuario quiere agregar una crítica |
+
+|![book4-42-reviewAdded](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-42-reviewAdded.png)|
+|:---:|
+|Figura 42: la crítica ha sido agregada |
