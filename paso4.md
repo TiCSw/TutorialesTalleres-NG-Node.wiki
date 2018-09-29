@@ -241,10 +241,46 @@ Este @Output() está ligado con una función del componente padre por medio de u
 
 La anotación `(cancel)="showHideCreate()"` quiere decir que el @Output() cuando se emite el @Output() `cancel` del componente hijo, se debe ejecutar la función `showHideCreate()` que es la que se encarga de esconder el componente.
 
-|![book4-16.showHideCreate](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-16.showHideCreate.png)|
+|![book4-16-showHideCreate](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-16.showHideCreate.png)|
 |:---:|
 |Figura 16: función showHideCreate() en el AuthorListComponent |
 
 Esta misma lógica se utiliza en repetidas ocasiones en este caso. Por ejemplo, el AuthorCreateComponent tiene dos @Output(): uno para cancelar, y otro para informarle al componente padre que un autor ha sido creado y que debe refrescar la lista de autores para incorporarlo.
 
 ## Edición de un autor
+
+### Front
+
+|![book4-17-authoredit](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-17-editauthor.png)|
+|:---:|
+|Figura 17: la edición de un autor |
+
+Para editar un autor el proceso es el mismo que para crearlo. Se maneja el formulario y se utiliza un `binding` para que represente la información del autor tal como en la creación.
+
+Lo que cambia es que ahora el formulario ya está lleno porque tiene la información inicial del autor. Esto se logra ya que cuando el componente se inicializa, lo primero que hace es recuperar la información del autor y se la asigna a la variable que representa al autor y que está en el `binding` del formulario.
+
+|![book4-18-getauthor](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-18-getauthor.png)|
+|:---:|
+|Figura 18: la función que recupera la información del autor y se la asigna a la variable que lo representa |
+
+**Nota**: se debe realizar convertir de formato la fecha de nacimiento puesto que el `datepicker` solo entiende objetos con tres atributos (día, mes y fecha), mientras que el atributo `birthdate` del autor es traído de la base de datos en el formato recuperado por ésta (Una cadena de texto YYYY-mm-dd).
+
+Una vez el usuario ha hecho las modificaciones pertinentes, se llama al nuevo servicio que se encarga de modificar al autor. Recordemos que este servicio es de tipo PUT que quiere decir que se va a hacer una modificación sobre datos que ya están en la base de datos, a diferencia de POST que quiere decir que se van a crear por primera vez esos datos. Los datos del autor son enviados, al igual que en el POST de creación, en el segundo parámetro de la petición para 
+
+|![book4-19-updateauthor](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-19-updateauthor.png)|
+|:---:|
+|Figura 19: el servicio updateAuthor(author) | 
+
+### Back
+
+Del lado del back, primero se definió en el API REST la ruta correspondiente. La información del autor se recupera del body del request.
+
+|![book4-20-updateAuthorCtrl](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-20-updateAuthorCtrl.png)|
+|:---:|
+|Figura 20: la ruta en el API REST para la actualización de un autor | 
+
+Cuando se ha recuperado la información del autor, ésta se pasa al servicio quien se encarga de validar las reglas de negocio (la misma de la creación del autor y que evita poder crear dos veces a un mismo autor). Si todo sale bien, se actualizan la información.
+
+|![book4-21-updateAuthorSrv](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-21-updateAuthorSrv.png)|
+|:---:|
+|Figura 21: el servicio que se encarga de actualizar la información del autor | 
