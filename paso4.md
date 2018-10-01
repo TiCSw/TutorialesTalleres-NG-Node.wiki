@@ -509,3 +509,23 @@ Esta función utiliza la variable @ViewChild() que se definió para el BookRevie
 |![book4-42-reviewAdded](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-42-reviewAdded.png)|
 |:---:|
 |Figura 42: la crítica ha sido agregada |
+
+### Reiniciar un formulario
+
+Cuando la crítica ha sido enviada, los campos del formulario deben reiniciarse y quedar listos para escribir otra crítica. 
+
+Si el formulario no se reinicia correctamente, y se borra el contenido de los campos, la validación va a asumir que es un error y que los campos no son válidos pues están vacíos.
+
+Para reiniciarlo, es necesario hacer dos cosas:
+
+1. En el tag del form, en la especificación del (ngSubmit), se pasa por parámetro a la función postReview() el formulario
+
+`<form name="post" (ngSubmit)="reviewForm.form.valid && postReview(reviewForm)" #reviewForm="ngForm" novalidate>`
+
+La función recibe el formulario de tipo ngForm, y cuando la crítica ha sido agregada reinicia el formulario:
+
+`reviewForm.resetForm();`
+
+|![book4-43-postReview](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-43-postReview.png)|
+|:---:|
+|Figura 43: reinicialización del formulario |
