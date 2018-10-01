@@ -530,4 +530,142 @@ Para reiniciarlo, es necesario hacer dos cosas:
 |:---:|
 |Figura 43: reinicialización del formulario |
 
-## Las pruebas unitarias de los servicios del back
+## Las pruebas unitarias de los servicios del `back`
+
+Cada capa del proyecto debe tener un conjunto de pruebas definido. 
+
+En el caso del proyecto del front se encuentran las pruebas unitarias de los componentes que se ejecutan al correr `ng test`.
+
+Para el API REST (los controladores del back) están las pruebas de Postman.
+
+Hacen falta las pruebas unitarias de los servicios del back.
+
+Para ello se utilizan dos paquetes: [mocha](https://www.npmjs.com/package/mocha) y [chai](https://www.npmjs.com/package/chai). Estas "librerías" de pruebas permiten escribir las pruebas en un lenguaje casi natural (ej. "it should return a list of books).
+
+Los dos paquetes fueron instalados con los comandos:
+
+`npm install chai`
+
+`npm install mocha`
+
+El archivo `package.json` fue modificado para que incluyera un script para ejecutar las pruebas, y otro script para ejecutar las pruebas y generar un archivo de cubrimiento de las mismas a través de otro paquete: [istanbul](https://www.npmjs.com/package/istanbul).
+
+El script que ejecuta las pruebas es `"test": "NODE_ENV=test nyc mocha --exit"`
+
+Este script especifica que el `NODE_ENV` es `test` para que las pruebas se ejecuten sobre la base de datos de pruebas (ya se explicará qué es) y nyc mocha ejecuta las pruebas. La anotación "--exit" se agrega para que el proceso termine, de lo contrario se seguirá ejecutando en consola.
+
+|![book4-44-scriptNPMTEST](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-44-scriptnpmtest.png)|
+|:---:|
+|Figura 44: script `npm test` |
+
+El segundo script que fue agregado es `coverage`.
+
+`"coverage": "nyc --reporter=lcov --reporter=text-lcov npm test"`
+
+En este se especifica que se quiere generar un archivo de cubrimiento de pruebas de tipo `lcov` que es el que reconoce SonarQube (para más información sobre la integración continua de las pruebas, haga click [aquí](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/jenkinsback).
+
+### La base de datos para las pruebas
+
+Al ejecutar las pruebas es conveniente que la base de datos sobre las que se ejecutan sea una específica para este proceso. 
+
+Esta base de datos es una copia exacta de la base que se utiliza para el desarrollo de la aplicación, pero se encuentra vacía.
+
+Puede crearla en `MySQLWorkbench` a partir del dump `bookstore_test` que se encuentra en la carpeta `assets` del proyecto. El proceso para crear la base de datos es el mismo que se explicó en el [paso-1c](https://github.com/TiCSw/TutorialesTalleres-NG-Node/wiki/bookpaso1c).
+
+Cuando la base datos de pruebas ha sido creada, debe configurarse en el proyecto del back. Para ello se siguieron los siguientes pasos:
+
+1. Agregarla al archivo `config/config.json`
+
+|![book4-45-configjson](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-45-configjson.png)|
+|:---:|
+|Figura 45: el archivo `config.json` |
+
+2. Modificar el archivo `db.js` para que en función del `NODE_ENV` elija cuál base de datos utilizar:
+
+|![book4-46-dbjs](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-46-dbjs.png)|
+|:---:|
+|Figura 46: el archivo `db.js` |
+
+Ya con esto, al correr el comando `npm test` podemos estar seguros que las pruebas se ejecutarán sobre la base de datos `bookstore_test`.
+
+### La escritura de las pruebas
+
+Los archivos de las pruebas se encuentran dentro de la carpeta `test`. Allí encontrará tres archivos, uno por cada servicio. Las pruebas se escriben en JavaScript.
+
+Primero, verá que los tres archivos de pruebas inician con la importación de `assert` de `chai` (para poder hacer las validaciones de las pruebas), y de los servicios que se utilizarán en las pruebas.
+
+A partir de ahí, las pruebas se encuentran en bloques.
+
+Comienza por `describe`.
+
+`describe('Book\'s service unit tests', function () {`
+
+El primer parámetro es el texto que aparecerá en la consola cuando se están ejecutando las pruebas. En este caso este bloque tendrá el título "Book's service unit tests".
+
+Puede crear tantos bloques `describe` dentro de otros bloques `describe` como quiera.
+
+En el caso del `books.js` verá que dentro del bloque inicial se encuentran dos bloques: `Initial state` y `Creating books`.
+
+Dentro de esos bloques, dentro de las funciones que comienzan por `it` es donde se escriben propiamente las pruebas.
+
+En el caso de `Initial state` se quiere validar que la base de datos se encuentre vacía, por eso:
+
+`it('should return the list of books', function (done) {`
+
+|![book4-47-pruebasestadoinicial](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-47-initalstate.png)|
+|:---:|
+|Figura 47: las pruebas del estado inicial |
+
+Como se puede ver, se utiliza el servicio `getAllBooks`, y se valida con `assert` que no haya libros en el BookStore:
+
+`assert.equal(list.length, 0);`
+
+La función equal arrojará un error en caso de que esto no sea así.
+
+**Nota**: el primer parámetro de la función corresponde a lo que se va a evaluar, mientras que el segundo parámetro es el valor que se espera que arroje la prueba. Por eso el 0.
+
+#### done()
+
+La promesa `done()` sirve para que mocha sepa cuando una prueba ha terminado. Por eso es un parámetro de la función de la prueba, y se llama una vez se han hecho las validaciones correspondientes.
+
+Esta promesa puede recibir un parámetro que se utiliza cuando hay errores en las pruebas `done(err);`
+
+#### before() y after()
+
+Existen varias funciones que pueden ejecutarse en un momento específico.
+
+* before -> al comienzo de la ejecución de las pruebas `it` dentro de un bloque `describe`
+* after -> al finalizar la ejecución de las pruebas `it` dentro de un bloque `describe`
+* beforeEach -> antes de ejecutar **cada una** de las pruebas `it` dentro de un bloque `describe`
+* afterEach -> al finalizar la ejecución de **cada una** las pruebas `it` dentro de un bloque `describe`
+
+En este caso se definió una función `before` y otra `after`. La función before inicializa las variables que se van a utilizar en las pruebas, y la función after borra todo el contenido de la base de datos.
+
+|![book4-48-before](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-48-before.png)|
+|:---:|
+|Figura 48: ejemplo de una función before() (Books.js) |
+
+|![book4-49-after](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-49-after.png)|
+|:---:|
+|Figura 49: ejemplo de una función after() (Books.js) |
+
+#### assert
+
+Verá que en las pruebas escritas hay varias validaciones utilizadas:
+
+* assert.equal(actual, expected) que se explicó un poco más arriba
+* assert.notEqual(actual, expected) que valida que los dos objetos no sean iguales
+* assert.isNotOk(boolean, string) cuando se quiere mostrar que algo no está bien
+* assert.isOk(boolean, string) cuando se quiere mostrar que algo sí está bien
+
+Se recomienda revisar con más detalle la documentación de [chai](https://www.chaijs.com/guide/styles/#assert) para conocer todas las validaciones que ofrece la herramienta.
+
+### Ejecución de las pruebas
+
+Para ejecutar las pruebas en local basta con ejecutar el comando `npm test`.
+
+Verá el resultado de las pruebas y del cubrimiento generado por Istanbul en la consola:
+
+|![book4-50-testresults](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-50-testresults.png)|
+|:---:|
+|Figura 49: ejecución de `npm test` |
