@@ -522,10 +522,12 @@ Para reiniciarlo, es necesario hacer dos cosas:
 
 `<form name="post" (ngSubmit)="reviewForm.form.valid && postReview(reviewForm)" #reviewForm="ngForm" novalidate>`
 
-La función recibe el formulario de tipo ngForm, y cuando la crítica ha sido agregada reinicia el formulario:
+2. La función recibe el formulario de tipo ngForm, y cuando la crítica ha sido agregada reinicia el formulario:
 
 `reviewForm.resetForm();`
 
 |![book4-43-postReview](https://github.com/TiCSw/TutorialesTalleres-NG-Node/blob/master/resources/img/book4-43-postReview.png)|
 |:---:|
 |Figura 43: reinicialización del formulario |
+
+## Las pruebas unitarias de los servicios del back
