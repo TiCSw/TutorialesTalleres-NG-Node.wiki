@@ -7,6 +7,7 @@
 ## Ejemplo Book
 
 * [Instalaciones Previas](instalaciones)
+* [Configurar el proyecto en Netbeans (Estudiantes pregrado)](netbeans) 
 * [Ejecutar BookStore](EjecutarBookStore) 
 * [Paso 1a: listar libros, autores, editoriales (sin back)](frontbookpaso1)
 * [Paso 1b: listar libros, autores, editoriales (con back sin BD)](bookpaso1b)
