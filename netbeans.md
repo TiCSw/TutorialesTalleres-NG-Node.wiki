@@ -4,8 +4,6 @@ Si va a usar el back desarrollado en Java, el repositorio del Front que debe clo
 
 https://github.com/Uniandes-isis2603/frontstepbystep-ng
 
-**Nota**: si clona el repositorio https://github.com/Uniandes-isis2603/frontstepbystep **la ejecución no va a funcionar correctamente**.
-
 Para desplegar el proyecto del Front en Netbeans debe realizar los siguientes pasos:
 
 1. Clonar el repositorio
