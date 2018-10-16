@@ -6,7 +6,7 @@ Abra la ventana de comandos o el terminal y diríjase al directorio donde desea 
 
 Una vez allí, ejecute el siguiente comando:
 
-`git clone https://github.com/Uniandes-isis2603/frontstepbystep.git`
+`git clone https://github.com/TiCSw/frontstepbystep.git`
 
 Una vez haya terminado de clonar el repositorio, abra el proyecto en Visual Studio Code y active la consola `Ver -> Terminal`.
 
